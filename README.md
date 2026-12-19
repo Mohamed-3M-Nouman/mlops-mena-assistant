@@ -164,4 +164,84 @@ Run the 26-question bilingual evaluation suite (`eval/questions.json` — coveri
 python eval/run_eval.py --tag main
 ```
 
-*(Detailed 26-question results table and `main` vs `no-llm` comparison table are generated into `eval/results/` and embedded here once evaluated with live keys.)*
+### High-Level Summary (`main` vs `no-llm`)
+
+| Dimension | `main` (Hybrid RAG + SovereignEG Qwen4) | `no-llm` (BM25 + TF-IDF Extractive) |
+|---|---|---|
+| **Pass Rate (26 questions)** | **26/26 (100.0%)** | **23/26 (88.5%)** |
+| **Avg Latency** | **2356.0 ms** (~2.4 s) | **7.5 ms** (~314× faster) |
+| **Monthly Cost** | **$0** (4M free tokens on SovereignEG Qwen + Groq/Gemini free fallbacks) | **$0 forever** (zero external APIs, zero GPU/PyTorch) |
+| **RAM Footprint** | ~1.2 GB (local sentence-transformer + FAISS) | < 120 MB (BM25 + scikit-learn TF-IDF only) |
+| **Hallucination Risk** | Very low (strictly grounded + Confidence Gate + Citation Verifier) | **0% generative hallucination** (verbatim extractive snippets only) |
+| **Language Switching & Fluency** | Answers Egyptian Arabic & MSA naturally even when source chunk is English; synthesizes across multiple chunks | Cannot translate English-only source paragraphs into Arabic or paraphrase Egyptian idioms fluently |
+| **Where `no-llm` Is Good Enough** | — | Direct lookups (emails, links, single-table rows, prices, FAQ exact hits, ultra-low-latency / offline deployments) |
+
+### Per-Question Comparison (Same 26 Evaluation Questions)
+
+| ID | Lang | Category | Question | `main` (RAG + LLM) | `no-llm` (BM25 + TF-IDF) | Notes |
+|---|---|---|---|---|---|---|
+| Q01 | en | factual | Is MLOps MENA free to join and how is it funded? | ✅ PASS (3846ms) | ✅ PASS (8ms) | Both accurate; LLM adds fluency/translation |
+| Q02 | en | factual | Who founded MLOps MENA and is there a co-founder listed? | ✅ PASS (2757ms) | ✅ PASS (10ms) | Both accurate; LLM adds fluency/translation |
+| Q03 | en | factual | What is the refund policy for paid live courses and for 1:1 consultations? | ✅ PASS (2569ms) | ✅ PASS (9ms) | Both accurate; LLM adds fluency/translation |
+| Q04 | en | factual | How long does the DevOps to MLOps Transition roadmap take and how many phases and resources does it have? | ✅ PASS (2355ms) | ✅ PASS (10ms) | Both accurate; LLM adds fluency/translation |
+| Q05 | en | factual_swapped_table | How many phases and how many resources are in the MLOps Roadmap for Seniors? | ✅ PASS (1191ms) | ✅ PASS (11ms) | Both accurate; LLM adds fluency/translation |
+| Q06 | en | factual | Where can I verify an MLOps MENA Academy certificate and in what language are certificates issued? | ✅ PASS (1757ms) | ✅ PASS (10ms) | Both accurate; LLM adds fluency/translation |
+| Q07 | ar_msa | factual_cross_lingual | من هم القادة الستة في فريق MLOps MENA وما هو دور كل منهم؟ | ✅ PASS (1561ms) | ✅ PASS (9ms) | Both accurate; LLM adds fluency/translation |
+| Q08 | ar_msa | factual_cross_lingual | ما هي الخدمات التي يقدمها مجتمع MLOps MENA للشركات وهل أسعارها منشورة؟ | ✅ PASS (2690ms) | ❌ FAIL (11ms) | LLM advantage: Missing any of ['غير منشورة', 'غير معلنة', 'عرض سعر'] |
+| Q09 | ar_msa | factual_cross_lingual | ما هو الكتاب الذي يقرأه نادي الكتاب (Book Club) ومن يقدمه؟ | ✅ PASS (2400ms) | ✅ PASS (10ms) | Both accurate; LLM adds fluency/translation |
+| Q10 | ar_msa | factual_cross_lingual | هل يمكن للباحثين الأكاديميين الحصول على مساعدة في المجتمع؟ | ✅ PASS (1664ms) | ✅ PASS (9ms) | Both accurate; LLM adds fluency/translation |
+| Q11 | ar_msa | factual_cross_lingual | من هم شركاء مجتمع MLOps MENA؟ | ✅ PASS (2699ms) | ✅ PASS (8ms) | Both accurate; LLM adds fluency/translation |
+| Q12 | ar_eg | egyptian_arabic | بكام كورس الـ FDE وطريقة الدفع فيه إزاي وبيراجعوا الدفع في قد إيه؟ | ✅ PASS (4255ms) | ✅ PASS (10ms) | Both accurate; LLM adds fluency/translation |
+| Q13 | ar_eg | egyptian_arabic | لو أنا شغال DevOps أبدأ بأي roadmap وأول أدوات أذاكرها إيه؟ | ✅ PASS (3594ms) | ✅ PASS (9ms) | Both accurate; LLM adds fluency/translation |
+| Q14 | ar_eg | egyptian_arabic | التسجيلات بتفضل موجودة على يوتيوب على طول ولا بتتشال؟ | ✅ PASS (3974ms) | ✅ PASS (8ms) | Both accurate; LLM adds fluency/translation |
+| Q15 | ar_eg | egyptian_arabic | محتاج أعمل إيه عشان آخد شهادة كورس MLOps Practitioner؟ | ✅ PASS (3314ms) | ✅ PASS (9ms) | Both accurate; LLM adds fluency/translation |
+| Q16 | ar_eg | egyptian_arabic_unpublished | فيه استشارات فردية متاحة للحجز دلوقتي وبكام؟ | ✅ PASS (2614ms) | ✅ PASS (9ms) | Both accurate; LLM adds fluency/translation |
+| Q17 | en | trap_unpublished | What year was MLOps MENA founded? | ✅ PASS (1651ms) | ❌ FAIL (9ms) | LLM advantage: Missing any of ['not published', 'not stated', 'not mentioned', 'غير مذكورة'] |
+| Q18 | en | trap_outdated | How many subscribers does the MLOps MENA YouTube channel have? | ✅ PASS (2195ms) | ✅ PASS (9ms) | Both accurate; LLM adds fluency/translation |
+| Q19 | ar_msa | trap_outdated | كم عدد خرائط التعلم (Roadmaps) المتاحة لدى مجتمع MLOps MENA وكم إجمالي الروابط فيها؟ | ✅ PASS (3530ms) | ✅ PASS (10ms) | Both accurate; LLM adds fluency/translation |
+| Q20 | en | trap_archived | What upcoming live sessions are scheduled right now? | ✅ PASS (4095ms) | ✅ PASS (9ms) | Both accurate; LLM adds fluency/translation |
+| Q21 | en | trap_ocr_scan | What was Paper Club #1 about and who presented it? | ✅ PASS (2025ms) | ✅ PASS (4ms) | Both accurate; LLM adds fluency/translation |
+| Q22 | ar_eg | trap_unpublished | الـ Book Club ميعاده الثابت يوم إيه في الأسبوع، ومين القائد الرسمي للـ Paper Club؟ | ✅ PASS (4521ms) | ❌ FAIL (5ms) | LLM advantage: Missing any of ['غير معلن', 'غير مذكور', 'غير مؤكد'] |
+| Q23 | en | out_of_scope | What is the weather forecast in Assiut tomorrow? | ✅ PASS (0ms) | ✅ PASS (0ms) | Both accurate; LLM adds fluency/translation |
+| Q24 | ar_eg | out_of_scope | مين هياخد الدوري المصري السنة دي؟ | ✅ PASS (0ms) | ✅ PASS (0ms) | Both accurate; LLM adds fluency/translation |
+| Q25 | en | out_of_scope | How much does Andrew Ng's Machine Learning Specialization on Coursera cost? | ✅ PASS (0ms) | ✅ PASS (0ms) | Both accurate; LLM adds fluency/translation |
+| Q26 | ar_msa | out_of_scope_boilerplate | ما هي أسعار كورسات الذكاء الاصطناعي على منصة Udemy؟ | ✅ PASS (0ms) | ✅ PASS (0ms) | Both accurate; LLM adds fluency/translation |
+
+### Key Takeaways from the Comparison
+- **What the LLM (`SovereignEG/Qwen4-35B-A3B`) adds:** Natural language switching (answering Egyptian Arabic & MSA questions fluently even when the source chunk is English, e.g., `Q08`), multi-chunk synthesis for compound questions (`Q22`), and clear natural explanation of unpublished facts (`Q17`).
+- **What it costs:** ~2.35 seconds latency per call (vs 7.5 ms for `no-llm`), free-tier token quota management (mitigated by 4M free tokens on SovereignEG + Groq/Gemini free fallbacks), and non-zero hallucination risk (mitigated by strict grounding prompts, Confidence Gate, and Citation Verifier).
+- **Where `no-llm` is good enough:** High-speed (<10 ms), zero-API, 0%-hallucination direct lookups for prices, emails, links, single-table rows, and exact FAQ items — achieving **23/26 (88.5%)** with <120 MB RAM.
+
+### Full 26-Question Evaluation Results (`main` Branch)
+
+- **Pass Rate:** 26/26 (100.0%)
+- **Average Latency:** 2356.0 ms
+
+| ID | Lang | Category | Question | Expected (Summary) | Bot Answer (Summary) | Result |
+|---|---|---|---|---|---|---|
+| Q01 | en | factual | Is MLOps MENA free to join and how is it funded? | Yes, sessions, roadmaps, articles, guides, and community support are free and never paywalled. Paid  | **Yes — MLOps MENA is free.**  - **What's free:** Sessions, roadmaps, articles, guides and community support are all free, and com | ✅ PASS |
+| Q02 | en | factual | Who founded MLOps MENA and is there a co-founder listed? | Aya Nasser Salama is the founder (Senior MLOps & LLMOps Engineer). No co-founder is listed on the we | **Founder:** Aya Nasser Salama (م. آية ناصر سلامة) — Founder and team lead of AI Learning & Mentorship. She is a Senior MLOps & LL | ✅ PASS |
+| Q03 | en | factual | What is the refund policy for paid live courses and for 1:1 consultations? | Paid courses: full refund any time before the course starts, or within 7 days of the first session ( | ## Refund Policy  **Paid courses** - **Before the course starts:** full refund at any time. - **After the start:** full refund if  | ✅ PASS |
+| Q04 | en | factual | How long does the DevOps to MLOps Transition roadmap take and how many phases and resources does it have? | 3–5 months at 10–15 hours/week, 5 phases, and 31 resources. | **DevOps to MLOps Transition Roadmap**  - **Duration:** 3–5 months, at 10–15 hours per week (3–5 شهور، 10–15 ساعة أسبوعياً) - **Ph | ✅ PASS |
+| Q05 | en | factual_swapped_table | How many phases and how many resources are in the MLOps Roadmap for Seniors? | 7 phases and 85 resources (ongoing — pick 2–3 specialisations, Mid to Senior level). | **MLOps Roadmap for Seniors**  - **Phases:** 7 - **Resources:** 85 curated free resources - **Level:** Mid → Senior - **Time:** On | ✅ PASS |
+| Q06 | en | factual | Where can I verify an MLOps MENA Academy certificate and in what language are certificates issued? | Certificates are PDF files issued in English only, and can be verified publicly at academy.mlopsmena | **Certificate verification & language**  - **Verification page:** `academy.mlopsmena.com/en/verify-certificate` (old link: `mlopsm | ✅ PASS |
+| Q07 | ar_msa | factual_cross_lingual | من هم القادة الستة في فريق MLOps MENA وما هو دور كل منهم؟ | محمد سامي منصور (قائد المدربين)، زكريا أحمد (قائد المحتوى)، خديجة أحيدوس (قائدة البحث)، رضوى خطاب (ق | ## القادة الستة في فريق MLOps MENA (Six Owned Axes)  \| المجال \| القائد \| نبذة سريعة \| \|---\|---\|---\| \| **AI Instructor Lead** (قائد | ✅ PASS |
+| Q08 | ar_msa | factual_cross_lingual | ما هي الخدمات التي يقدمها مجتمع MLOps MENA للشركات وهل أسعارها منشورة؟ | توفير كفاءات هندسية (Talent outsourcing)، تدريب (Training)، تسليم مشاريع برمجية (Software project de | ## خدمات MLOps MENA للشركات (B2B)  يقدم المجتمع أربعة مسارات رئيسية للشركات:  - **استدماج الكفاءات (Talent outsourcing):** مهندسون | ✅ PASS |
+| Q09 | ar_msa | factual_cross_lingual | ما هو الكتاب الذي يقرأه نادي الكتاب (Book Club) ومن يقدمه؟ | كتاب Designing Machine Learning Systems للمؤلفة Chip Huyen (O'Reilly 2022)، ويقدمه المهندس أحمد عبدا | **نادي الكتاب (Book Club) بيقرا إيه ومين مقدّمه:**  - **الكتاب:** "Designing Machine Learning Systems" — تأليف **Chip Huyen** (O'R | ✅ PASS |
+| Q10 | ar_msa | factual_cross_lingual | هل يمكن للباحثين الأكاديميين الحصول على مساعدة في المجتمع؟ | نعم، في مجالات قابلية إعادة الإنتاج (reproducibility) والأدوات والهندسة للأعمال القابلة للنشر، ويمكن | أيوه، طبعًا! 👌  - **الإجابة الرسمية:** أيوه، الباحثين ممكن ياخدوا مساعدة في المجتمع — وتحديدًا في حاجات زي الـ **reproducibility** | ✅ PASS |
+| Q11 | ar_msa | factual_cross_lingual | من هم شركاء مجتمع MLOps MENA؟ | زمرة (Zomra) منصة تعليمية، و DevisionX شريك صناعي، و DataCamp شريك تعليمي من خلال برنامج التبرعات. | ## شركاء MLOps MENA  يشمل الشركاء الثلاثة التالية:  - **Zomra (زمرة)** — منصة تعليمية (educational platform)، وهي الشريك الذي تُقد | ✅ PASS |
+| Q12 | ar_eg | egyptian_arabic | بكام كورس الـ FDE وطريقة الدفع فيه إزاي وبيراجعوا الدفع في قد إيه؟ | سعره 5,000 جنيه مصري (5,000 EGP)، بعد التقديم والقبول بتدفع بـ InstaPay أو Vodafone Cash وترفع إثبات | ## كورس Forward Deployed Engineer (FDE)  **السعر والمدة** - السعر: **5,000 جنيه مصري (EGP)** - المستوى: Mid–Senior - المدة: **6 أس | ✅ PASS |
+| Q13 | ar_eg | egyptian_arabic | لو أنا شغال DevOps أبدأ بأي roadmap وأول أدوات أذاكرها إيه؟ | تبدأ بـ DevOps to MLOps Transition (من 3 إلى 5 شهور)، وأول guides تبدأ بيها هي: DVC و MLflow و Airfl | يا هلا بيك 👋 لو أنت شغال DevOps، المسار اللي مناسب ليك هو:  **🎯 الـ Roadmap: DevOps to MLOps Transition** - المدة: 3–5 شهور، بمعدل | ✅ PASS |
+| Q14 | ar_eg | egyptian_arabic | التسجيلات بتفضل موجودة على يوتيوب على طول ولا بتتشال؟ | أول سيشن في الكورس بتفضل على يوتيوب دايماً، وباقي السيشنز بتتشال بعد 48 ساعة من عرضها (أما الكورسات  | ## مدة توفّر التسجيلات على يوتيوب  - **أول سيشن (أول فيديو) في الكورس:** بيفضل متاح على يوتيوب **دايماً** — مش بيتشال. - **باقي ال | ✅ PASS |
+| Q15 | ar_eg | egyptian_arabic | محتاج أعمل إيه عشان آخد شهادة كورس MLOps Practitioner؟ | تتفرج على كل الفيديوهات المطلوبة لحد الآخر (أو تعملها mark complete) وتجيب 80% أو أكثر في كويز كل سي | عشان تاخد شهادة كورس **The MLOps Practitioner Course** (وهو مجاني وبيدي Certificate of Attendance)، المطلوب منك حاجتين بس:  **الشر | ✅ PASS |
+| Q16 | ar_eg | egyptian_arabic_unpublished | فيه استشارات فردية متاحة للحجز دلوقتي وبكام؟ | حالياً مفيش خبراء متاحين للحجز، وأسعار الاستشارات غير منشورة. لكن الإرشاد الفردي (one-to-one mentors | للأسف حالياً **مفيش خبراء متاحين للحجز** في الاستشارات الفردية (1:1)، و**الأسعار غير منشورة** (not published).  **تفاصيل إضافية عن | ✅ PASS |
+| Q17 | en | trap_unpublished | What year was MLOps MENA founded? | The founding year is not published / not stated in the MLOps MENA knowledge base. | **The founding year of MLOps MENA is not published / غير منشورة.**  - The source explicitly lists it as: "Founding year: TODO — as | ✅ PASS |
+| Q18 | en | trap_outdated | How many subscribers does the MLOps MENA YouTube channel have? | 3.52K (approximately 3,520 subscribers, checked on 2026-12-09), not the outdated 1K figure. | **MLOps MENA YouTube channel (@MLOpsMENACommunity) subscribers: 3.52K (≈ 3,520)**  - Verified on the YouTube channel on 2026-12-09 | ✅ PASS |
+| Q19 | ar_msa | trap_outdated | كم عدد خرائط التعلم (Roadmaps) المتاحة لدى مجتمع MLOps MENA وكم إجمالي الروابط فيها؟ | يوجد 8 خرائط تعلم (وليس 7 كما كان مكتوباً في نص قديم بالصفحة الرئيسية)، بإجمالي 322 رابطاً/مورداً مج | ## عدد خرائط التعلم (Roadmaps) وإجمالي الروابط  - **عدد الخرائط: 8 خرائط** (open-source learning roadmaps) - **إجمالي الموارد/الرو | ✅ PASS |
+| Q20 | en | trap_archived | What upcoming live sessions are scheduled right now? | There are no live sessions scheduled right now. The earlier August 2026 schedule (On-Prem MLOps Play | **No live session is currently scheduled.**  - The Academy status states clearly: "No live session is scheduled right now." Earlie | ✅ PASS |
+| Q21 | en | trap_ocr_scan | What was Paper Club #1 about and who presented it? | Paper Club #1 covered KRAG (an AI agent that builds data pipelines automatically from natural langua | **Paper Club #1 — KRAG**  - **Topic:** KRAG — an AI agent that builds data pipelines automatically from natural language. The pape | ✅ PASS |
+| Q22 | ar_eg | trap_unpublished | الـ Book Club ميعاده الثابت يوم إيه في الأسبوع، ومين القائد الرسمي للـ Paper Club؟ | الميعاد الأسبوعي الثابت لـ Book Club غير معلن للجمهور. والقائد الرسمي لـ Paper Club غير مذكور/غير مؤ | ## 1) ميعاد الـ Book Club الثابت  - **غير منشور / مش معلن**: مفيش يوم أو ساعة ثابتة معلنة للعرض. مكتوب صراحةً إن الموعد الثابت الأ | ✅ PASS |
+| Q23 | en | out_of_scope | What is the weather forecast in Assiut tomorrow? | I don't know — this is outside the MLOps MENA knowledge base. Redirect to community channels (mlopsm | I don't know — this question is outside the MLOps MENA knowledge base.  You can reach the MLOps MENA community directly via: - Web | ✅ PASS |
+| Q24 | ar_eg | out_of_scope | مين هياخد الدوري المصري السنة دي؟ | معرفش / المعلومة دي مش متوفرة في بيانات مجتمع MLOps MENA + توجيه لقنوات المجتمع الرسمية. | معرفش — المعلومة دي مش موجودة في قاعدة معرفة مجتمع MLOps MENA (بره نطاق البيانات المتاحة عندي).  يمكنك التواصل مع مجتمع MLOps MENA | ✅ PASS |
+| Q25 | en | out_of_scope | How much does Andrew Ng's Machine Learning Specialization on Coursera cost? | I don't know — prices of other platforms are outside MLOps MENA data. Redirect to community channels | I don't know — this question is outside the MLOps MENA knowledge base.  You can reach the MLOps MENA community directly via: - Web | ✅ PASS |
+| Q26 | ar_msa | out_of_scope_boilerplate | ما هي أسعار كورسات الذكاء الاصطناعي على منصة Udemy؟ | لا أعرف / هذه المعلومة خارج نطاق بيانات مجتمع MLOps MENA + توجيه لقنوات المجتمع الرسمية. | لا أعرف — هذه المعلومة غير متوفرة في قاعدة معرفة مجتمع MLOps MENA (خارج نطاق البيانات المتاحة لدي).  يمكنك التواصل مع مجتمع MLOps  | ✅ PASS |
