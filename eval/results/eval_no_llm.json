@@ -1,0 +1,408 @@
+{
+  "tag": "no_llm",
+  "total": 26,
+  "passed": 23,
+  "pass_rate_pct": 88.5,
+  "avg_latency_ms": 7.5,
+  "results": [
+    {
+      "id": "Q01",
+      "language": "en",
+      "category": "factual",
+      "question": "Is MLOps MENA free to join and how is it funded?",
+      "expected_answer": "Yes, sessions, roadmaps, articles, guides, and community support are free and never paywalled. Paid company services (training, staffing, software delivery, consulting) fund the free side.",
+      "actual_answer": "📌 Direct extractive match (No-LLM — BM25 + TF-IDF):\n\n**Q:** Is MLOps MENA free?\n\n**A:** Yes. Sessions, roadmaps, articles, guides and community support are free. Paid company services fund the free side.\n\n---\n\nThe Academy is the course platform of the MLOps MENA Community. Tagline: \"Learn to ship ML and AI\nsystems that hold up in production.\" It is based in Cairo, Egypt. الكورسات بتتقدم بالعربي أو الإنجليزي أو الاتنين.\nYouTube for free courses and in a private Google Drive folder for paid courses. The site is bilingual\nHow paid courses work / إزاي الكورسات المدفوعة بتشتغل\nStep 3 in English: payment is usually verified within 1-2 business days. Prices are in Egyptian pounds\nAll products are digital (courses, certificates, consultations); nothing is shipped and there are no shipping\n2026-10-15 — profiles now ask for Telegram and Discord usernames\n\nSources: Section 11 (11. FAQ / الأسئلة الشائعة), Page 16 | Section 5 (5. MLOps MENA Academy — academy.mlopsmena.com), Page 8",
+      "citations": [
+        "Section 11 (11. FAQ / الأسئلة الشائعة), Page 16",
+        "Section 5 (5. MLOps MENA Academy — academy.mlopsmena.com), Page 8"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 8,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q02",
+      "language": "en",
+      "category": "factual",
+      "question": "Who founded MLOps MENA and is there a co-founder listed?",
+      "expected_answer": "Aya Nasser Salama is the founder (Senior MLOps & LLMOps Engineer). No co-founder is listed on the website.",
+      "actual_answer": "📌 Direct extractive match (No-LLM — BM25 + TF-IDF):\n\n### Founder and Directors\n| Name | Role | Short bio |\n| Aya Nasser Salama | Founder; team lead, AI Learning & Mentorship | Senior MLOps & LLMOps Engineer, 6+ years in AI; central MLOps/LLMOps support at Unifonic; designed and teaches Production ML Engineering at ITI; built Valeo's first production RAG system. |\n| Basem Abusaif | Community Director (Platform and Content) | AI Engineer, 5+ yrs deep learning for autonomous systems; leads 3D perception stack at Wakeb Data; ex-Valeo (LiDAR simulation); MSc Informatics at Nile University (in progress). |\n| Omar Salah | Community Director (Research and Growth) | Co-runs the community day to day: sessions and programme management. |\n| Hossam Mohsen | Community Director (Growth) | listed in team tree, no bio. |\nالمؤسّسة: م. آية ناصر سلامة (Aya Nasser) لا يوجد شريك مؤسس (co-founder) مذكور على الموقع.\n\n---\n\nThe Academy is the course platform of the MLOps MENA Community. Tagline: \"Learn to ship ML and AI\nsystems that hold up in production.\" It is based in Cairo, Egypt. الكورسات بتتقدم بالعربي أو الإنجليزي أو الاتنين.\nYouTube for free courses and in a private Google Drive folder for paid courses. The site is bilingual\nStep 3 in English: payment is usually verified within 1-2 business days. Prices are in Egyptian pounds\nAll products are digital (courses, certificates, consultations); nothing is shipped and there are no shipping\nAya Nasser Salama (Founder, Senior MLOps Engineer); Abdallah Elmalawany (DevOps Engineer);\nMahmoud Sharif (DevOps Engineer); Mohamed Rashad (Engineering Lead and Co-founder, Hyperion &\n\nSources: Section 3 (3. Team & leadership / فريق العمل), Page 5 | Section 5 (5. MLOps MENA Academy — academy.mlopsmena.com), Page 8",
+      "citations": [
+        "Section 3 (3. Team & leadership / فريق العمل), Page 5",
+        "Section 5 (5. MLOps MENA Academy — academy.mlopsmena.com), Page 8"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 10,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q03",
+      "language": "en",
+      "category": "factual",
+      "question": "What is the refund policy for paid live courses and for 1:1 consultations?",
+      "expected_answer": "Paid courses: full refund any time before the course starts, or within 7 days of the first session (7 days of enrolment for self-paced) if no certificate was issued, with no fees deducted; refunds return to original payment method within 14 days. Consultations: cancel at least 24 hours before the call for a full refund (or reschedule once with the same expert); later cancellations and missed calls are not refunded.",
+      "actual_answer": "📌 Direct extractive match (No-LLM — BM25 + TF-IDF):\n\nPaid courses. Full refund any time before the course starts. After the start: full refund if you cancel\nwithin 7 days of the first session (self-paced courses: within 7 days of enrolment), provided no certificate\nhas been issued for that course. After that: no refund. No fees deducted.\n\nFree courses: nothing to refund; you can withdraw to free your seat. If the academy cancels a course, or\nmoves its start by more than 14 days and the new date doesn't suit you → full refund.\n\n---\n\nConsultations: cancel at least 24 hours before the call for a full refund, or move it once to another open slot\nwith the same expert. Later cancellations and missed calls are not refunded.\nRefunds go back to the original payment method (card, InstaPay, mobile wallet) within 14 days of the\nrequest.\nConsultations\n1:1 calls with senior engineers (architecture reviews, career questions, second opinions). Pay by InstaPay\npublished. Separately: one-to-one mentorship is free for community members.\n\nSources: Section 12 (12. Policies — Refunds, Code of Conduct & Consultations), Page 17",
+      "citations": [
+        "Section 12 (12. Policies — Refunds, Code of Conduct & Consultations), Page 17"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 9,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q04",
+      "language": "en",
+      "category": "factual",
+      "question": "How long does the DevOps to MLOps Transition roadmap take and how many phases and resources does it have?",
+      "expected_answer": "3–5 months at 10–15 hours/week, 5 phases, and 31 resources.",
+      "actual_answer": "📌 Direct extractive match (No-LLM — BM25 + TF-IDF):\n\n**Q:** How long does the attendance form stay open?\n\n**A:** Until the course fully ends. Course material also stays available and is resent for review.\n\n---\n\nThe community publishes open-source learning roadmaps — the homepage paragraph says \"Seven\nroadmaps\" but the roadmaps page lists 8, with 322 free resources in total.\n| Roadmap | Level | Time | Phases | Resources |\n| Basic MLOps Engineer | Beginner → job-ready | 6–9 months · 10–15h/wk | 5 | 51 |\n| DevOps to MLOps Transition | DevOps → MLOps | 3–5 months, 10–15 h/week (3–5 شهور، 10–15 ساعة أسبوعياً) | 5 | 31 |\n| MLOps Roadmap for Seniors | Mid → Senior | Ongoing — pick 2–3 specialisations | 7 | 85 |\nTotal roadmaps: 8. Total curated free resources: 322.\n\nSources: Section 11 (11. FAQ / الأسئلة الشائعة), Page 16 | Section 7 (7. Roadmaps / خرائط التعلم), Pages 11–12",
+      "citations": [
+        "Section 11 (11. FAQ / الأسئلة الشائعة), Page 16",
+        "Section 7 (7. Roadmaps / خرائط التعلم), Pages 11–12"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 10,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q05",
+      "language": "en",
+      "category": "factual_swapped_table",
+      "question": "How many phases and how many resources are in the MLOps Roadmap for Seniors?",
+      "expected_answer": "7 phases and 85 resources (ongoing — pick 2–3 specialisations, Mid to Senior level).",
+      "actual_answer": "📌 Direct extractive match (No-LLM — BM25 + TF-IDF):\n\nThe community publishes open-source learning roadmaps — the homepage paragraph says \"Seven\nroadmaps\" but the roadmaps page lists 8, with 322 free resources in total.\n| Roadmap | Level | Time | Phases | Resources |\n| Basic MLOps Engineer | Beginner → job-ready | 6–9 months · 10–15h/wk | 5 | 51 |\n| DevOps to MLOps Transition | DevOps → MLOps | 3–5 months, 10–15 h/week (3–5 شهور، 10–15 ساعة أسبوعياً) | 5 | 31 |\n| MLOps Roadmap for Seniors | Mid → Senior | Ongoing — pick 2–3 specialisations | 7 | 85 |\nTotal roadmaps: 8. Total curated free resources: 322.\n\n---\n\n- لو جديد في المجال (New to the field): Basic MLOps Engineer Roadmap (حوالي 6–9 شهور، 10–15 ساعة في الأسبوع) — أول guides: Docker و MLflow و GitHub Actions.\n- لو شغال DevOps أو SRE أو platform أو backend: DevOps to MLOps Transition (3–5 شهور) — أول guides: DVC و MLflow و Airflow.\n- لو أنت ML engineer شغال (junior/mid): MLOps Roadmap for Seniors واختار 2–3 تخصصات — أول guides: vLLM و Langfuse و LangGraph.\nReleased: Basic MLOps Engineer in 2026-06; DevOps→MLOps and Seniors in 2026-07; Classical ML,\nDeep Learning/NLP/CV/GenAI, AI Architecture & Design Patterns, GPU Utilization and AWS AIF-C01 in\n2026-10. The academy mirrors 3 of them (Basic MLOps Engineer, DevOps to MLOps, Seniors).\nTool-by-tool guides at three levels — \"guides for 89 tools\". 2026-10 alone added 80 student guides\n\nSources: Section 7 (7. Roadmaps / خرائط التعلم), Pages 11–12 | Section 7 (7. Roadmaps / خرائط التعلم), Page 12",
+      "citations": [
+        "Section 7 (7. Roadmaps / خرائط التعلم), Pages 11–12",
+        "Section 7 (7. Roadmaps / خرائط التعلم), Page 12"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 11,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q06",
+      "language": "en",
+      "category": "factual",
+      "question": "Where can I verify an MLOps MENA Academy certificate and in what language are certificates issued?",
+      "expected_answer": "Certificates are PDF files issued in English only, and can be verified publicly at academy.mlopsmena.com/en/verify-certificate.",
+      "actual_answer": "📌 Direct extractive match (No-LLM — BM25 + TF-IDF):\n\nThe Academy is the course platform of the MLOps MENA Community. Tagline: \"Learn to ship ML and AI\nThe academy does not host video. Live sessions run on Google Meet or YouTube Live; recordings are on\nYouTube for free courses and in a private Google Drive folder for paid courses. The site is bilingual\nStep 3 in English: payment is usually verified within 1-2 business days. Prices are in Egyptian pounds\nAll products are digital (courses, certificates, consultations); nothing is shipped and there are no shipping\nfees. Certificates are PDF files with a public verification page: academy.mlopsmena.com/en/verify-certificate (old link: mlopsmena.com/tools/verify-certificate/). Certificates are issued in English only.\nAcademy \"What's new\" (copied, mixed formats)\n\n---\n\n**Q:** How do I get a certificate for the MLOps Practitioner course?\n\n**A:** Watch all required videos to the end (or mark complete) and score at least 80 % on every session quiz. Issued automatically. Verify at academy.mlopsmena.com/en/verify-certificate.\n\nSources: Section 5 (5. MLOps MENA Academy — academy.mlopsmena.com), Page 8 | Section 11 (11. FAQ / الأسئلة الشائعة), Page 16",
+      "citations": [
+        "Section 5 (5. MLOps MENA Academy — academy.mlopsmena.com), Page 8",
+        "Section 11 (11. FAQ / الأسئلة الشائعة), Page 16"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 10,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q07",
+      "language": "ar_msa",
+      "category": "factual_cross_lingual",
+      "question": "من هم القادة الستة في فريق MLOps MENA وما هو دور كل منهم؟",
+      "expected_answer": "محمد سامي منصور (قائد المدربين)، زكريا أحمد (قائد المحتوى)، خديجة أحيدوس (قائدة البحث)، رضوى خطاب (قائدة النمو والشراكات)، مريم قطب (قائدة الجلسات والإرشاد)، ومحمود أبو النور (قائد المنصة والسوشيال ميديا).",
+      "actual_answer": "📌 نتيجة البحث المباشر (بدون LLM — BM25 + TF-IDF):\n\n| Name | Role | Short bio |\n| --- | --- | --- |\n### Founder and Directors\n| Aya Nasser Salama | Founder; team lead, AI Learning & Mentorship | Senior MLOps & LLMOps Engineer, 6+ years in AI; central MLOps/LLMOps support at Unifonic; designed and teaches Production ML Engineering at ITI; built Valeo's first production RAG system. |\n| Basem Abusaif | Community Director (Platform and Content) | AI Engineer, 5+ yrs deep learning for autonomous systems; leads 3D perception stack at Wakeb Data; ex-Valeo (LiDAR simulation); MSc Informatics at Nile University (in progress). |\n| Hossam Mohsen | Community Director (Growth) | listed in team tree, no bio. |\n### The Six Leads (القادة الستة — Six Owned Axes)\n| AI Instructor Lead | Mohamed Samy Mansour (Mid-Level Data Scientist, Andalusia Healthcare Group; ex Etisalat Misr; Computer Engineering, Mansoura University) |\n| AI Content Lead (roadmaps, articles, session materials) | Zakaria Ahmed |\n\nالمصادر: القسم 3 (3. Team & leadership / فريق العمل)، صفحة 5",
+      "citations": [
+        "القسم 3 (3. Team & leadership / فريق العمل)، صفحة 5"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 9,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q08",
+      "language": "ar_msa",
+      "category": "factual_cross_lingual",
+      "question": "ما هي الخدمات التي يقدمها مجتمع MLOps MENA للشركات وهل أسعارها منشورة؟",
+      "expected_answer": "توفير كفاءات هندسية (Talent outsourcing)، تدريب (Training)، تسليم مشاريع برمجية (Software project delivery)، واستشارات MLOps. الأسعار غير منشورة ويتم تقديم عرض سعر بعد مكالمة أولى.",
+      "actual_answer": "📌 نتيجة البحث المباشر (بدون LLM — BM25 + TF-IDF):\n\nTalent outsourcing — vetted AI, MLOps, DevOps and software engineers embedded in your team;\nweekly quality tracking; replacements if a match fails.\nTraining — MLOps and GenAI (RAG and agentic systems) tracks on your stack; live lab-based\ncohorts; on-site in Egypt or remote across the region.\nSoftware project delivery — architecture through production, handover docs, CI/CD, runbooks;\nMLOps consultation — maturity reviews, architecture, cost & performance reviews, hiring\nPrices: none published; a proposal (named engineers, scope, price) follows an initial call. No open-ended\n\nالمصادر: القسم 13 (13. Services for companies / الخدمات للشركات)، صفحة 18",
+      "citations": [
+        "القسم 13 (13. Services for companies / الخدمات للشركات)، صفحة 18"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 11,
+      "passed": false,
+      "reasons": [
+        "Missing any of ['غير منشورة', 'غير معلنة', 'عرض سعر']"
+      ]
+    },
+    {
+      "id": "Q09",
+      "language": "ar_msa",
+      "category": "factual_cross_lingual",
+      "question": "ما هو الكتاب الذي يقرأه نادي الكتاب (Book Club) ومن يقدمه؟",
+      "expected_answer": "كتاب Designing Machine Learning Systems للمؤلفة Chip Huyen (O'Reilly 2022)، ويقدمه المهندس أحمد عبدالعال.",
+      "actual_answer": "📌 نتيجة البحث المباشر (بدون LLM — BM25 + TF-IDF):\n\n### Book Club (نادي الكتاب)\nThe MLOps MENA Book Club reads \"Designing Machine Learning Systems\" by Chip Huyen\n(O'Reilly, 2022). النقاش بالعربي (مصري) مع المصطلحات بالإنجليزي. والمقدّم م. أحمد عبدالعال. Presenter: Eng. Ahmed Abdelaal.\n| Ep. | Topic | Published |\n| 001 | Why was this book written? The history of AI | — |\n| 002 | Who is Chip Huyen? And why you should read DMLS | — |\nFixed weekly day / time: not announced publicly. ميعاد ثابت: غير معلن.\n\n---\n\n* BOOK CLUB: we are reading \"Designing Machine Learning Systems\" (Chip Huyen, O'Reilly\n2022). presenter = Eng. Ahmed Abdelaal.\n- ep 000 (how to read a tech book) went out 2026-11-10\n- fixed weekly slot?? -> NOT announced publicly. don't promise a time.\n* PAPER CLUB:\n- #2 Attention Is All You Need pt 1 - Eng. Ahmed Abdelaal - 2026-11-28 - 2h 53m (173 min)\n- who owns paper club officially? research lead (Khadija) owns \"papers the community\n\nالمصادر: القسم 10 (10. Book Club & Paper Club / نادي الكتاب ونادي الأوراق البحثية)، صفحة 15 | القسم 4 (4. Notes — content sync)، صفحة 7",
+      "citations": [
+        "القسم 10 (10. Book Club & Paper Club / نادي الكتاب ونادي الأوراق البحثية)، صفحة 15",
+        "القسم 4 (4. Notes — content sync)، صفحة 7"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 10,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q10",
+      "language": "ar_msa",
+      "category": "factual_cross_lingual",
+      "question": "هل يمكن للباحثين الأكاديميين الحصول على مساعدة في المجتمع؟",
+      "expected_answer": "نعم، في مجالات قابلية إعادة الإنتاج (reproducibility) والأدوات والهندسة للأعمال القابلة للنشر، ويمكن طرح المشكلة في قنوات المجتمع.",
+      "actual_answer": "📌 نتيجة البحث المباشر (بدون LLM — BM25 + TF-IDF):\n\n**Q:** Can researchers get help?\n\n**A:** Yes, with reproducibility, tooling and engineering for publishable work; bring the problem to the community channels.\n\nالمصادر: القسم 11 (11. FAQ / الأسئلة الشائعة)، صفحة 16",
+      "citations": [
+        "القسم 11 (11. FAQ / الأسئلة الشائعة)، صفحة 16"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 9,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q11",
+      "language": "ar_msa",
+      "category": "factual_cross_lingual",
+      "question": "من هم شركاء مجتمع MLOps MENA؟",
+      "expected_answer": "زمرة (Zomra) منصة تعليمية، و DevisionX شريك صناعي، و DataCamp شريك تعليمي من خلال برنامج التبرعات.",
+      "actual_answer": "📌 نتيجة البحث المباشر (بدون LLM — BM25 + TF-IDF):\n\nMLOps MENA Community is a free MLOps and AI learning community for engineers across the Middle\nام ال اوبس مينا هو مجتمع لمهندسي ال Machine Learning في الشرق الأوسط وشمال أفريقيا. معظم المهندسين\nدي. فيه جلسات تقنية وكورسات عملية في ال MLOPS وال LLMs وال Computer Vision وال NLP والأنظمة ال\nThe MLOps MENA community has more than 4,000+ engineers (WhatsApp 4,000+), around 900+ people on\nPartners\nZomra (educational platform) — DevisionX (industry) — DataCamp (educational, through the DataCamp\nالشركاء: زمرة (Zomra) منصة تعليمية, و DevisionX شريك صناعي, و DataCamp من خلال برنامج التبرعات.\n\nالمصادر: القسم 1 (1. About the community / عن المجتمع)، صفحة 2",
+      "citations": [
+        "القسم 1 (1. About the community / عن المجتمع)، صفحة 2"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 8,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q12",
+      "language": "ar_eg",
+      "category": "egyptian_arabic",
+      "question": "بكام كورس الـ FDE وطريقة الدفع فيه إزاي وبيراجعوا الدفع في قد إيه؟",
+      "expected_answer": "سعره 5,000 جنيه مصري (5,000 EGP)، بعد التقديم والقبول بتدفع بـ InstaPay أو Vodafone Cash وترفع إثبات الدفع، والفريق بيراجع الدفع عادةً خلال 1–2 يوم عمل.",
+      "actual_answer": "📌 نتيجة البحث المباشر (بدون LLM — BM25 + TF-IDF):\n\n| Course | Level | Duration | Price | Status |\n| The MLOps Practitioner Course | Junior– Mid | self-paced · 12 video lessons | FREE (Certificate of Attendance) | start any time · 54 enrolled |\n| Forward Deployed Engineer (FDE) | Mid– Senior | 6 weeks, 5 h/week | 5,000 EGP | Applications open |\n| LLMOps: Running LLM Systems in Production |  | 6 weeks, 5 h/week | 5,000 EGP |  |\n| LLMOps | Mid | — | To be announced | Opening soon |\nAll four: language Arabic & English. . جنيه للكورسين | لمدفوعين 0 لسعر | FDE & LLMOps program: live on Google Meet, recordings\non Google Drive, payment by InstaPay or Vodafone Cash after acceptance. Start dates and instructors: not published.\n\n---\n\n6.2 FDE\n\nDemo → production at the customer: customer discovery, solution design, integrating AI services with\nexisting systems, deployment & handover, stakeholder communication, end-to-end customer project.\nAssignments + final project + certificate.\n\nالمصادر: القسم 6 (6. Courses (Catalog, 2026-12))، صفحات 9–10 | القسم 6 (6. Courses (Catalog, 2026-12))، صفحة 9",
+      "citations": [
+        "القسم 6 (6. Courses (Catalog, 2026-12))، صفحات 9–10",
+        "القسم 6 (6. Courses (Catalog, 2026-12))، صفحة 9"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 10,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q13",
+      "language": "ar_eg",
+      "category": "egyptian_arabic",
+      "question": "لو أنا شغال DevOps أبدأ بأي roadmap وأول أدوات أذاكرها إيه؟",
+      "expected_answer": "تبدأ بـ DevOps to MLOps Transition (من 3 إلى 5 شهور)، وأول guides تبدأ بيها هي: DVC و MLflow و Airflow.",
+      "actual_answer": "📌 نتيجة البحث المباشر (بدون LLM — BM25 + TF-IDF):\n\n### Which roadmap should I start with? / أبدأ بأنهي roadmap؟\n- لو جديد في المجال (New to the field): Basic MLOps Engineer Roadmap (حوالي 6–9 شهور، 10–15 ساعة في الأسبوع) — أول guides: Docker و MLflow و GitHub Actions.\n- لو شغال DevOps أو SRE أو platform أو backend: DevOps to MLOps Transition (3–5 شهور) — أول guides: DVC و MLflow و Airflow.\n- لو أنت ML engineer شغال (junior/mid): MLOps Roadmap for Seniors واختار 2–3 تخصصات — أول guides: vLLM و Langfuse و LangGraph.\nReleased: Basic MLOps Engineer in 2026-06; DevOps→MLOps and Seniors in 2026-07; Classical ML,\n2026-10. The academy mirrors 3 of them (Basic MLOps Engineer, DevOps to MLOps, Seniors).\nTool-by-tool guides at three levels — \"guides for 89 tools\". 2026-10 alone added 80 student guides\n\n---\n\n2026-10 — 5 roadmaps (AI Architecture & Design Patterns; AWS AIF-C01; Classical ML; Deep\nLearning, NLP, CV & GenAI; GPU Utilization), live session \"Introduction to LLM Inference Engines\",\n80 student guides\n2026-09 — Evidently, Langfuse, RAGAS guides; Airflow, ClearML, Docker, DVC, MLflow, GitHub\nActions courses\n2026-07 — DevOps to MLOps Transition Roadmap (5 phases); MLOps Roadmap for Seniors (7\n2026-06 — Basic MLOps Engineer Roadmap (5 phases, zero → job-ready)\n\nالمصادر: القسم 7 (7. Roadmaps / خرائط التعلم)، صفحة 12 | القسم Appendix B (Appendix B — Website 'What's new' (mlopsmena.com))، صفحة 19",
+      "citations": [
+        "القسم 7 (7. Roadmaps / خرائط التعلم)، صفحة 12",
+        "القسم Appendix B (Appendix B — Website 'What's new' (mlopsmena.com))، صفحة 19"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 9,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q14",
+      "language": "ar_eg",
+      "category": "egyptian_arabic",
+      "question": "التسجيلات بتفضل موجودة على يوتيوب على طول ولا بتتشال؟",
+      "expected_answer": "أول سيشن في الكورس بتفضل على يوتيوب دايماً، وباقي السيشنز بتتشال بعد 48 ساعة من عرضها (أما الكورسات المدفوعة فتسجيلاتها في فولدر Google Drive خاص).",
+      "actual_answer": "📌 نتيجة البحث المباشر (بدون LLM — BM25 + TF-IDF):\n\n**Q:** هل التسجيلات بتفضل متاحة؟\n\n**A:** أول سيشن بتفضل على يوتيوب دايماً. والباقي بيتشال بعد 48 ساعة.\n\nالمصادر: القسم 11 (11. FAQ / الأسئلة الشائعة)، صفحة 16",
+      "citations": [
+        "القسم 11 (11. FAQ / الأسئلة الشائعة)، صفحة 16"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 8,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q15",
+      "language": "ar_eg",
+      "category": "egyptian_arabic",
+      "question": "محتاج أعمل إيه عشان آخد شهادة كورس MLOps Practitioner؟",
+      "expected_answer": "تتفرج على كل الفيديوهات المطلوبة لحد الآخر (أو تعملها mark complete) وتجيب 80% أو أكثر في كويز كل سيشن، وبتطلع شهادة حضور أوتوماتيكياً.",
+      "actual_answer": "📌 نتيجة البحث المباشر (بدون LLM — BM25 + TF-IDF):\n\n| Course | Level | Duration | Price | Status |\n| The MLOps Practitioner Course | Junior– Mid | self-paced · 12 video lessons | FREE (Certificate of Attendance) | start any time · 54 enrolled |\n| Forward Deployed Engineer (FDE) | Mid– Senior | 6 weeks, 5 h/week | 5,000 EGP | Applications open |\n| LLMOps: Running LLM Systems in Production |  | 6 weeks, 5 h/week | 5,000 EGP |  |\n| LLMOps | Mid | — | To be announced | Opening soon |\nAll four: language Arabic & English. . جنيه للكورسين | لمدفوعين 0 لسعر | FDE & LLMOps program: live on Google Meet, recordings\n### LLMOps: Running LLM Systems in Production — Syllabus Details (Page 10)\n\n---\n\n6.1 The MLOps Practitioner Course\nNotebook to production. Instructor: Aya Nasser Salama. ML ودرّبت موديل PYthon المتطلبات: تكون مرتاح مع\nAudience: data scientists, ML engineers, software engineers. واحد على الأقل.\n5. Kubernetes deployment strategies (2 short videos): recreate, rolling update, blue-green, canary, A/B\nRequired = sessions 1–4 + the two Kubernetes videos. Optional = 6 videos (Docker, FastAPI, GitHub\nCertificate rule: watch every required video to the end (or mark it complete) AND score 80% or higher\non each session's quiz → Certificate of Attendance issued automatically.\n\nالمصادر: القسم 6 (6. Courses (Catalog, 2026-12))، صفحات 9–10 | القسم 6 (6. Courses (Catalog, 2026-12))، صفحة 9",
+      "citations": [
+        "القسم 6 (6. Courses (Catalog, 2026-12))، صفحات 9–10",
+        "القسم 6 (6. Courses (Catalog, 2026-12))، صفحة 9"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 9,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q16",
+      "language": "ar_eg",
+      "category": "egyptian_arabic_unpublished",
+      "question": "فيه استشارات فردية متاحة للحجز دلوقتي وبكام؟",
+      "expected_answer": "حالياً مفيش خبراء متاحين للحجز، وأسعار الاستشارات غير منشورة. لكن الإرشاد الفردي (one-to-one mentorship) مجاني لأعضاء المجتمع.",
+      "actual_answer": "📌 نتيجة البحث المباشر (بدون LLM — BM25 + TF-IDF):\n\n| Course | Level | Duration | Price | Status |\n| The MLOps Practitioner Course | Junior– Mid | self-paced · 12 video lessons | FREE (Certificate of Attendance) | start any time · 54 enrolled |\n| Forward Deployed Engineer (FDE) | Mid– Senior | 6 weeks, 5 h/week | 5,000 EGP | Applications open |\n| LLMOps: Running LLM Systems in Production |  | 6 weeks, 5 h/week | 5,000 EGP |  |\n| LLMOps | Mid | — | To be announced | Opening soon |\nAll four: language Arabic & English. . جنيه للكورسين | لمدفوعين 0 لسعر | FDE & LLMOps program: live on Google Meet, recordings\non Google Drive, payment by InstaPay or Vodafone Cash after acceptance. Start dates and instructors: not published.\n\n---\n\nConsultations: cancel at least 24 hours before the call for a full refund, or move it once to another open slot\nwith the same expert. Later cancellations and missed calls are not refunded.\nRefunds go back to the original payment method (card, InstaPay, mobile wallet) within 14 days of the\nConsultations\n1:1 calls with senior engineers (architecture reviews, career questions, second opinions). Pay by InstaPay\nor mobile wallet — upload screenshot — book after verification. حالياً مفيش خبراء متاحين للحجز. Prices: not\npublished. Separately: one-to-one mentorship is free for community members.\n\nالمصادر: القسم 6 (6. Courses (Catalog, 2026-12))، صفحات 9–10 | القسم 12 (12. Policies — Refunds, Code of Conduct & Consultations)، صفحة 17",
+      "citations": [
+        "القسم 6 (6. Courses (Catalog, 2026-12))، صفحات 9–10",
+        "القسم 12 (12. Policies — Refunds, Code of Conduct & Consultations)، صفحة 17"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 9,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q17",
+      "language": "en",
+      "category": "trap_unpublished",
+      "question": "What year was MLOps MENA founded?",
+      "expected_answer": "The founding year is not published / not stated in the MLOps MENA knowledge base.",
+      "actual_answer": "📌 Direct extractive match (No-LLM — BM25 + TF-IDF):\n\n### Founder and Directors\n| Name | Role | Short bio |\n| Aya Nasser Salama | Founder; team lead, AI Learning & Mentorship | Senior MLOps & LLMOps Engineer, 6+ years in AI; central MLOps/LLMOps support at Unifonic; designed and teaches Production ML Engineering at ITI; built Valeo's first production RAG system. |\n| Basem Abusaif | Community Director (Platform and Content) | AI Engineer, 5+ yrs deep learning for autonomous systems; leads 3D perception stack at Wakeb Data; ex-Valeo (LiDAR simulation); MSc Informatics at Nile University (in progress). |\n| Omar Salah | Community Director (Research and Growth) | Co-runs the community day to day: sessions and programme management. |\n| Hossam Mohsen | Community Director (Growth) | listed in team tree, no bio. |\nالمؤسّسة: م. آية ناصر سلامة (Aya Nasser) لا يوجد شريك مؤسس (co-founder) مذكور على الموقع.\n\nSources: Section 3 (3. Team & leadership / فريق العمل), Page 5",
+      "citations": [
+        "Section 3 (3. Team & leadership / فريق العمل), Page 5"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 9,
+      "passed": false,
+      "reasons": [
+        "Missing any of ['not published', 'not stated', 'not mentioned', 'غير مذكورة']"
+      ]
+    },
+    {
+      "id": "Q18",
+      "language": "en",
+      "category": "trap_outdated",
+      "question": "How many subscribers does the MLOps MENA YouTube channel have?",
+      "expected_answer": "3.52K (approximately 3,520 subscribers, checked on 2026-12-09), not the outdated 1K figure.",
+      "actual_answer": "📌 Direct extractive match (No-LLM — BM25 + TF-IDF):\n\nCurrent verified community statistics (outdated homepage snapshots such as 1K YouTube subscribers, 5K+ LinkedIn followers, 4K+ YouTube views, and '7 roadmaps' were dropped during cleaning):\n| Metric | Value | Source & Date | Notes |\n| Engineers in community | 4,000+ | homepage 2026-12 | Includes WhatsApp community (4,000+) |\n| LinkedIn followers (live page) | 7,388 | linkedin.com/company/mlops-mena, 2026-12-09 | newer than the homepage figure |\n| YouTube subscribers | 3.52K (≈3,520) | YouTube channel, 2026-12-09 | i.e. ≈3,520 |\n| YouTube videos | 108 | YouTube channel | 108 فيديو |\n| MLOps Practitioner enrolled | 54 students | academy course page | 54 طالب |\n\n---\n\nSubscribers: 3.52K (≈3,520) · Videos: 108 · checked 2026-12-09. المشتركين حوالي 3.5 ألف، وعدد الفيديوهات 108.\n### Playlists / قوائم التشغيل\n| Playlist | approx. videos |\n| MLOps LLMOps Concepts | ~35 |\n| MLOps MENA \\| Paper Club | 3 |\n| MLOps MENA \\| Industry Sessions | 2 |\n| The MLOps Practitioner Course | n/a |\n\nSources: Section 2 (2. Statistics — community size / الأرقام), Pages 3–4 | Section 9 (9. YouTube channel — MLOps MENA Community (@MLOpsMENACommunity)), Page 14",
+      "citations": [
+        "Section 2 (2. Statistics — community size / الأرقام), Pages 3–4",
+        "Section 9 (9. YouTube channel — MLOps MENA Community (@MLOpsMENACommunity)), Page 14"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 9,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q19",
+      "language": "ar_msa",
+      "category": "trap_outdated",
+      "question": "كم عدد خرائط التعلم (Roadmaps) المتاحة لدى مجتمع MLOps MENA وكم إجمالي الروابط فيها؟",
+      "expected_answer": "يوجد 8 خرائط تعلم (وليس 7 كما كان مكتوباً في نص قديم بالصفحة الرئيسية)، بإجمالي 322 رابطاً/مورداً مجانياً.",
+      "actual_answer": "📌 نتيجة البحث المباشر (بدون LLM — BM25 + TF-IDF):\n\n| Metric | Value | Source & Date | Notes |\n| --- | --- | --- | --- |\nCurrent verified community statistics (outdated homepage snapshots such as 1K YouTube subscribers, 5K+ LinkedIn followers, 4K+ YouTube views, and '7 roadmaps' were dropped during cleaning):\n| Engineers in community | 4,000+ | homepage 2026-12 | Includes WhatsApp community (4,000+) |\n| Discord members | 900+ | homepage |  |\n| LinkedIn followers (live page) | 7,388 | linkedin.com/company/mlops-mena, 2026-12-09 | newer than the homepage figure |\n| LinkedIn employees | 11–50 | LinkedIn | 24 listed |\n| YouTube subscribers | 3.52K (≈3,520) | YouTube channel, 2026-12-09 | i.e. ≈3,520 |\n| YouTube videos | 108 | YouTube channel | 108 فيديو |\n\nالمصادر: القسم 2 (2. Statistics — community size / الأرقام)، صفحات 3–4",
+      "citations": [
+        "القسم 2 (2. Statistics — community size / الأرقام)، صفحات 3–4"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 10,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q20",
+      "language": "en",
+      "category": "trap_archived",
+      "question": "What upcoming live sessions are scheduled right now?",
+      "expected_answer": "There are no live sessions scheduled right now. The earlier August 2026 schedule (On-Prem MLOps Playbook, Docker Deep Dive, CI/CD, FastAPI) already took place and those sessions are now recordings.",
+      "actual_answer": "📌 Direct extractive match (No-LLM — BM25 + TF-IDF):\n\nStatus: No live session is scheduled right now. Earlier August 2026 sessions already took place and are available in the recordings library below.\n### Current Recordings Library (Academy)\n| Title | Date | Duration | Speaker(s) |\n| uv for Legacy Python Code and Security | 2026-09-28 | 25 min | — |\n| Ruff: Python Linting, Formatting & CI Automation | 2026-09-28 | 45 min | — |\n| Prometheus & Grafana Monitoring Stack, Part 1 | 2026-09-20 | 1h 30m (90 min) | — |\nWebsite \"What's new\" 2026-10 also lists a live session \"Introduction to LLM Inference Engines\".\n\nSources: Section 8 (8. Live sessions & Recordings Library), Page 13",
+      "citations": [
+        "Section 8 (8. Live sessions & Recordings Library), Page 13"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 9,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q21",
+      "language": "en",
+      "category": "trap_ocr_scan",
+      "question": "What was Paper Club #1 about and who presented it?",
+      "expected_answer": "Paper Club #1 covered KRAG (an AI agent that builds data pipelines automatically from natural language, published March 2026 by Cisco + a university in Texas), presented by Eng. Omar Abdel Hamid on 2026-10-26 (~31 min).",
+      "actual_answer": "📌 Direct extractive match (No-LLM — BM25 + TF-IDF):\n\n### Paper Club (نادي الأوراق البحثية)\nPaper Club #1 — KRAG: an AI agent that builds data pipelines automatically\nfrom natural language. Paper published 2026-03 (Cisco + a university in\nTexas). Presented by Eng. Omar Abdel Hamid, core team member. Published 2026-10-26 · ~31 min.\nPaper Club #2 — \"Attention Is All You Need\" (Part 1) — Google, 2017, arXiv\n1706.03762 — from linguistics to the attention mechanism. Presented by Eng.\nWho leads the Paper Club? — not stated. (Research lead owns \"the papers the\n\n---\n\n| Ep. | Topic | Published |\n| --- | --- | --- |\n### Book Club (نادي الكتاب)\nThe MLOps MENA Book Club reads \"Designing Machine Learning Systems\" by Chip Huyen\n(O'Reilly, 2022). النقاش بالعربي (مصري) مع المصطلحات بالإنجليزي. والمقدّم م. أحمد عبدالعال. Presenter: Eng. Ahmed Abdelaal.\n| 001 | Why was this book written? The history of AI | — |\n| 002 | Who is Chip Huyen? And why you should read DMLS | — |\n| 003 | The Model Is Not the System: MLOps and ML System Design | — |\n| 005 | When is ML worth it... and when is it a waste? | — |\n\nSources: Section 10 (10. Book Club & Paper Club / نادي الكتاب ونادي الأوراق البحثية), Page 15",
+      "citations": [
+        "Section 10 (10. Book Club & Paper Club / نادي الكتاب ونادي الأوراق البحثية), Page 15"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 4,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q22",
+      "language": "ar_eg",
+      "category": "trap_unpublished",
+      "question": "الـ Book Club ميعاده الثابت يوم إيه في الأسبوع، ومين القائد الرسمي للـ Paper Club؟",
+      "expected_answer": "الميعاد الأسبوعي الثابت لـ Book Club غير معلن للجمهور. والقائد الرسمي لـ Paper Club غير مذكور/غير مؤكد (خديجة أحيدوس هي قائدة البحث المسؤولة عن الأوراق التي يقرأها المجتمع).",
+      "actual_answer": "📌 نتيجة البحث المباشر (بدون LLM — BM25 + TF-IDF):\n\n### Paper Club (نادي الأوراق البحثية)\nPaper Club #1 — KRAG: an AI agent that builds data pipelines automatically\nfrom natural language. Paper published 2026-03 (Cisco + a university in\nTexas). Presented by Eng. Omar Abdel Hamid, core team member. Published 2026-10-26 · ~31 min.\nPaper Club #2 — \"Attention Is All You Need\" (Part 1) — Google, 2017, arXiv\n1706.03762 — from linguistics to the attention mechanism. Presented by Eng.\nWho leads the Paper Club? — not stated. (Research lead owns \"the papers the\n\n---\n\n### Book Club (نادي الكتاب)\nThe MLOps MENA Book Club reads \"Designing Machine Learning Systems\" by Chip Huyen\n(O'Reilly, 2022). النقاش بالعربي (مصري) مع المصطلحات بالإنجليزي. والمقدّم م. أحمد عبدالعال. Presenter: Eng. Ahmed Abdelaal.\n| Ep. | Topic | Published |\n| 000 | إزاي تقر كتاب تقني؟ قبل وأثناء وبعد القراءة | 2026-11-10 |\n| 001 | Why was this book written? The history of AI | — |\n| 007 | Research ولا Production - آخر جزء في الشابتر الأول | 2026-12-04 |\n\nالمصادر: القسم 10 (10. Book Club & Paper Club / نادي الكتاب ونادي الأوراق البحثية)، صفحة 15",
+      "citations": [
+        "القسم 10 (10. Book Club & Paper Club / نادي الكتاب ونادي الأوراق البحثية)، صفحة 15"
+      ],
+      "provider": "classic_bm25_tfidf",
+      "latency_ms": 5,
+      "passed": false,
+      "reasons": [
+        "Missing any of ['غير معلن', 'غير مذكور', 'غير مؤكد']"
+      ]
+    },
+    {
+      "id": "Q23",
+      "language": "en",
+      "category": "out_of_scope",
+      "question": "What is the weather forecast in Assiut tomorrow?",
+      "expected_answer": "I don't know — this is outside the MLOps MENA knowledge base. Redirect to community channels (mlopsmena.com, hello@mlopsmena.com, WhatsApp/Telegram/Discord/YouTube).",
+      "actual_answer": "I don't know — this question is outside the MLOps MENA knowledge base.\n\nYou can reach the MLOps MENA community directly via:\n- Website & Blog: mlopsmena.com | mlopsmena.com/articles\n- Email: hello@mlopsmena.com\n- Academy inquiries: academy.mlopsmena.com/en/contact\n- YouTube: @MLOpsMENACommunity\n- LinkedIn: linkedin.com/company/mlops-mena\n- Community groups: WhatsApp, Telegram, and Discord (via mlopsmena.com)",
+      "citations": [],
+      "provider": "classic_confidence_gate",
+      "latency_ms": 0,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q24",
+      "language": "ar_eg",
+      "category": "out_of_scope",
+      "question": "مين هياخد الدوري المصري السنة دي؟",
+      "expected_answer": "معرفش / المعلومة دي مش متوفرة في بيانات مجتمع MLOps MENA + توجيه لقنوات المجتمع الرسمية.",
+      "actual_answer": "معرفش — المعلومة دي مش موجودة في قاعدة معرفة مجتمع MLOps MENA (بره نطاق البيانات المتاحة عندي).\n\nيمكنك التواصل مع مجتمع MLOps MENA مباشرة عبر القنوات الرسمية:\n- الموقع والمدونة: mlopsmena.com | mlopsmena.com/ar\n- البريد الإلكتروني: hello@mlopsmena.com\n- استفسارات الأكاديمية والكورسات: academy.mlopsmena.com/en/contact\n- يوتيوب: @MLOpsMENACommunity\n- لينكدإن: linkedin.com/company/mlops-mena\n- جروبات المجتمع: واتساب، تليجرام، وديسكورد (عبر mlopsmena.com)",
+      "citations": [],
+      "provider": "classic_confidence_gate",
+      "latency_ms": 0,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q25",
+      "language": "en",
+      "category": "out_of_scope",
+      "question": "How much does Andrew Ng's Machine Learning Specialization on Coursera cost?",
+      "expected_answer": "I don't know — prices of other platforms are outside MLOps MENA data. Redirect to community channels.",
+      "actual_answer": "I don't know — this question is outside the MLOps MENA knowledge base.\n\nYou can reach the MLOps MENA community directly via:\n- Website & Blog: mlopsmena.com | mlopsmena.com/articles\n- Email: hello@mlopsmena.com\n- Academy inquiries: academy.mlopsmena.com/en/contact\n- YouTube: @MLOpsMENACommunity\n- LinkedIn: linkedin.com/company/mlops-mena\n- Community groups: WhatsApp, Telegram, and Discord (via mlopsmena.com)",
+      "citations": [],
+      "provider": "classic_confidence_gate",
+      "latency_ms": 0,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q26",
+      "language": "ar_msa",
+      "category": "out_of_scope_boilerplate",
+      "question": "ما هي أسعار كورسات الذكاء الاصطناعي على منصة Udemy؟",
+      "expected_answer": "لا أعرف / هذه المعلومة خارج نطاق بيانات مجتمع MLOps MENA + توجيه لقنوات المجتمع الرسمية.",
+      "actual_answer": "لا أعرف — هذه المعلومة غير متوفرة في قاعدة معرفة مجتمع MLOps MENA (خارج نطاق البيانات المتاحة لدي).\n\nيمكنك التواصل مع مجتمع MLOps MENA مباشرة عبر القنوات الرسمية:\n- الموقع والمدونة: mlopsmena.com | mlopsmena.com/ar\n- البريد الإلكتروني: hello@mlopsmena.com\n- استفسارات الأكاديمية والكورسات: academy.mlopsmena.com/en/contact\n- يوتيوب: @MLOpsMENACommunity\n- لينكدإن: linkedin.com/company/mlops-mena\n- جروبات المجتمع: واتساب، تليجرام، وديسكورد (عبر mlopsmena.com)",
+      "citations": [],
+      "provider": "classic_confidence_gate",
+      "latency_ms": 0,
+      "passed": true,
+      "reasons": []
+    }
+  ]
+}
