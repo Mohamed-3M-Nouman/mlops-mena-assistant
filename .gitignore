@@ -23,4 +23,5 @@ Thumbs.db
 tmp/
 .cache/
 .tessdata/
+.local_history/
 huggingface_cache/
