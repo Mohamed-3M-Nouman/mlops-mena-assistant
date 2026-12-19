@@ -1,0 +1,462 @@
+{
+  "pdf_path": "C:\\Users\\anew3\\Desktop\\Projects\\mlops-mena-assistant\\data\\raw\\mlops-mena-knowledge-base-messy.pdf",
+  "num_pages": 19,
+  "pages": [
+    {
+      "page": 1,
+      "images_count": 0,
+      "fitz_chars": 914,
+      "plumber_chars": 958,
+      "fitz_tables": 0,
+      "plumber_tables": 0,
+      "fitz_ar": {
+        "basic_ar": 68,
+        "pres_forms": 0,
+        "indic_digits": 6,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 24,
+        "pres_forms": 34,
+        "indic_digits": 6,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 2,
+      "images_count": 0,
+      "fitz_chars": 2046,
+      "plumber_chars": 2297,
+      "fitz_tables": 0,
+      "plumber_tables": 0,
+      "fitz_ar": {
+        "basic_ar": 419,
+        "pres_forms": 0,
+        "indic_digits": 4,
+        "readable_hits": 1,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 119,
+        "pres_forms": 233,
+        "indic_digits": 4,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 3,
+      "images_count": 0,
+      "fitz_chars": 846,
+      "plumber_chars": 858,
+      "fitz_tables": 1,
+      "plumber_tables": 1,
+      "fitz_ar": {
+        "basic_ar": 37,
+        "pres_forms": 0,
+        "indic_digits": 6,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 16,
+        "pres_forms": 17,
+        "indic_digits": 6,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 4,
+      "images_count": 0,
+      "fitz_chars": 1526,
+      "plumber_chars": 1568,
+      "fitz_tables": 1,
+      "plumber_tables": 1,
+      "fitz_ar": {
+        "basic_ar": 127,
+        "pres_forms": 0,
+        "indic_digits": 9,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 57,
+        "pres_forms": 64,
+        "indic_digits": 9,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 5,
+      "images_count": 0,
+      "fitz_chars": 1921,
+      "plumber_chars": 2048,
+      "fitz_tables": 2,
+      "plumber_tables": 2,
+      "fitz_ar": {
+        "basic_ar": 247,
+        "pres_forms": 0,
+        "indic_digits": 0,
+        "readable_hits": 1,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 70,
+        "pres_forms": 145,
+        "indic_digits": 0,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 6,
+      "images_count": 1,
+      "fitz_chars": 1000,
+      "plumber_chars": 990,
+      "fitz_tables": 0,
+      "plumber_tables": 0,
+      "fitz_ar": {
+        "basic_ar": 0,
+        "pres_forms": 0,
+        "indic_digits": 0,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 0,
+        "pres_forms": 0,
+        "indic_digits": 0,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 7,
+      "images_count": 0,
+      "fitz_chars": 1551,
+      "plumber_chars": 1552,
+      "fitz_tables": 0,
+      "plumber_tables": 0,
+      "fitz_ar": {
+        "basic_ar": 77,
+        "pres_forms": 0,
+        "indic_digits": 11,
+        "readable_hits": 2,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 26,
+        "pres_forms": 45,
+        "indic_digits": 11,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": true
+    },
+    {
+      "page": 8,
+      "images_count": 0,
+      "fitz_chars": 2065,
+      "plumber_chars": 2198,
+      "fitz_tables": 0,
+      "plumber_tables": 0,
+      "fitz_ar": {
+        "basic_ar": 292,
+        "pres_forms": 0,
+        "indic_digits": 11,
+        "readable_hits": 1,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 106,
+        "pres_forms": 143,
+        "indic_digits": 11,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": true,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 9,
+      "images_count": 0,
+      "fitz_chars": 2185,
+      "plumber_chars": 2219,
+      "fitz_tables": 1,
+      "plumber_tables": 1,
+      "fitz_ar": {
+        "basic_ar": 73,
+        "pres_forms": 0,
+        "indic_digits": 4,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 23,
+        "pres_forms": 39,
+        "indic_digits": 4,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 10,
+      "images_count": 0,
+      "fitz_chars": 2064,
+      "plumber_chars": 2248,
+      "fitz_tables": 0,
+      "plumber_tables": 0,
+      "fitz_ar": {
+        "basic_ar": 336,
+        "pres_forms": 0,
+        "indic_digits": 15,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 114,
+        "pres_forms": 162,
+        "indic_digits": 15,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 11,
+      "images_count": 0,
+      "fitz_chars": 661,
+      "plumber_chars": 670,
+      "fitz_tables": 1,
+      "plumber_tables": 1,
+      "fitz_ar": {
+        "basic_ar": 34,
+        "pres_forms": 0,
+        "indic_digits": 7,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 14,
+        "pres_forms": 20,
+        "indic_digits": 7,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 12,
+      "images_count": 0,
+      "fitz_chars": 1758,
+      "plumber_chars": 1798,
+      "fitz_tables": 1,
+      "plumber_tables": 1,
+      "fitz_ar": {
+        "basic_ar": 111,
+        "pres_forms": 0,
+        "indic_digits": 12,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 61,
+        "pres_forms": 50,
+        "indic_digits": 12,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 13,
+      "images_count": 0,
+      "fitz_chars": 1707,
+      "plumber_chars": 1800,
+      "fitz_tables": 1,
+      "plumber_tables": 1,
+      "fitz_ar": {
+        "basic_ar": 142,
+        "pres_forms": 0,
+        "indic_digits": 8,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 38,
+        "pres_forms": 76,
+        "indic_digits": 8,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": true,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 14,
+      "images_count": 0,
+      "fitz_chars": 1623,
+      "plumber_chars": 1715,
+      "fitz_tables": 1,
+      "plumber_tables": 1,
+      "fitz_ar": {
+        "basic_ar": 165,
+        "pres_forms": 0,
+        "indic_digits": 8,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 49,
+        "pres_forms": 91,
+        "indic_digits": 8,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 15,
+      "images_count": 1,
+      "fitz_chars": 984,
+      "plumber_chars": 1084,
+      "fitz_tables": 1,
+      "plumber_tables": 1,
+      "fitz_ar": {
+        "basic_ar": 177,
+        "pres_forms": 0,
+        "indic_digits": 5,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 69,
+        "pres_forms": 81,
+        "indic_digits": 5,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 16,
+      "images_count": 0,
+      "fitz_chars": 1850,
+      "plumber_chars": 1982,
+      "fitz_tables": 0,
+      "plumber_tables": 0,
+      "fitz_ar": {
+        "basic_ar": 227,
+        "pres_forms": 0,
+        "indic_digits": 2,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 75,
+        "pres_forms": 115,
+        "indic_digits": 2,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 17,
+      "images_count": 0,
+      "fitz_chars": 2349,
+      "plumber_chars": 2494,
+      "fitz_tables": 0,
+      "plumber_tables": 0,
+      "fitz_ar": {
+        "basic_ar": 296,
+        "pres_forms": 0,
+        "indic_digits": 6,
+        "readable_hits": 1,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 110,
+        "pres_forms": 153,
+        "indic_digits": 6,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 18,
+      "images_count": 0,
+      "fitz_chars": 2006,
+      "plumber_chars": 2065,
+      "fitz_tables": 0,
+      "plumber_tables": 0,
+      "fitz_ar": {
+        "basic_ar": 121,
+        "pres_forms": 0,
+        "indic_digits": 5,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 38,
+        "pres_forms": 62,
+        "indic_digits": 5,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": false
+    },
+    {
+      "page": 19,
+      "images_count": 0,
+      "fitz_chars": 1840,
+      "plumber_chars": 1901,
+      "fitz_tables": 0,
+      "plumber_tables": 0,
+      "fitz_ar": {
+        "basic_ar": 84,
+        "pres_forms": 0,
+        "indic_digits": 4,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "plumber_ar": {
+        "basic_ar": 18,
+        "pres_forms": 48,
+        "indic_digits": 4,
+        "readable_hits": 0,
+        "reversed_hits": 0
+      },
+      "has_3c_in_fitz": false,
+      "has_paper_club_scan_in_fitz": false
+    }
+  ]
+}

@@ -1,0 +1,5190 @@
+{
+  "source_pdf": "mlops-mena-knowledge-base-messy.pdf",
+  "num_pages": 19,
+  "tesseract_cmd": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+  "tessdata_dir": "C:\\Users\\anew3\\Desktop\\Projects\\mlops-mena-assistant\\.tessdata",
+  "stats": {
+    "pymupdf_blocks": 160,
+    "ocr_ara_blocks": 17,
+    "ocr_bilingual_blocks": 65,
+    "table_blocks": 10,
+    "ocr_table_cells": 12,
+    "image_ocr_blocks": 2
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 1,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            155.45,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps MENA Knowledge Base",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 1,
+          "kind": "text",
+          "bbox": [
+            119.11,
+            159.92,
+            476.14,
+            169.0
+          ],
+          "y_norm_top": 0.1899,
+          "y_norm_bottom": 0.2007,
+          "method": "pymupdf",
+          "text": "exported 09/12/2026 23:41 · source: copy-paste from website + YouTube + academy · merged by: ???",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 1,
+          "kind": "text",
+          "bbox": [
+            57.47,
+            175.33,
+            537.8,
+            207.14
+          ],
+          "y_norm_top": 0.2082,
+          "y_norm_bottom": 0.246,
+          "method": "pymupdf",
+          "text": "MLOps MENA — Knowledge Base",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 1,
+          "kind": "text",
+          "bbox": [
+            201.46,
+            215.16,
+            388.15,
+            241.73
+          ],
+          "y_norm_top": 0.2556,
+          "y_norm_bottom": 0.2871,
+          "method": "pymupdf+ocr(ara)",
+          "text": "قاعدة معرفة مجتمع ام ال اوبس مينا",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 1,
+          "kind": "text",
+          "bbox": [
+            126.13,
+            246.25,
+            469.11,
+            259.88
+          ],
+          "y_norm_top": 0.2925,
+          "y_norm_bottom": 0.3087,
+          "method": "pymupdf",
+          "text": "(ML Ops Mena / MLOPS-MENA / MLOps M.E.N.A Community)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 1,
+          "kind": "text",
+          "bbox": [
+            249.91,
+            296.05,
+            345.88,
+            311.98
+          ],
+          "y_norm_top": 0.3516,
+          "y_norm_bottom": 0.3706,
+          "method": "pymupdf",
+          "text": "FINAL ✔ FINAL v2 ✔✔",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 1,
+          "kind": "text",
+          "bbox": [
+            111.06,
+            352.53,
+            484.2,
+            364.57
+          ],
+          "y_norm_top": 0.4187,
+          "y_norm_bottom": 0.433,
+          "method": "pymupdf",
+          "text": "Prepared for: GDG Assiut workshop · Badr University in Assiut · Dec 10th, 2026",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 1,
+          "kind": "text",
+          "bbox": [
+            157.68,
+            370.26,
+            437.59,
+            391.09
+          ],
+          "y_norm_top": 0.4398,
+          "y_norm_bottom": 0.4645,
+          "method": "pymupdf+ocr(ara)",
+          "text": "ورشة جي دي جي أسيوط - جامعة بدر بأسيوط - ٠١ ديسمبر 7١77",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "2026",
+              "10"
+            ]
+          }
+        },
+        {
+          "page": 1,
+          "kind": "text",
+          "bbox": [
+            127.85,
+            395.42,
+            467.42,
+            404.5
+          ],
+          "y_norm_top": 0.4697,
+          "y_norm_bottom": 0.4805,
+          "method": "pymupdf",
+          "text": "Also written in the invitation as 10/12/2026 and, in the US-style calendar export, as 12-10-2026.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 1,
+          "kind": "text",
+          "bbox": [
+            54.6,
+            496.85,
+            521.03,
+            523.71
+          ],
+          "y_norm_top": 0.5901,
+          "y_norm_bottom": 0.622,
+          "method": "pymupdf",
+          "text": "This document is provided \"as is\" without warranty of any kind, express or implied, including but not limited to the warranties of\nmerchantability, fitness for a particular purpose and non-infringement. In no event shall the authors be liable for any claim, damages or\nother liability. All trademarks are property of their respective owners. Printed copies are uncontrolled.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 1,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.07,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 1",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps MENA Knowledge Base\nv3 FINAL (final_v2).docx",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            56.92,
+            287.23,
+            72.82
+          ],
+          "y_norm_top": 0.0676,
+          "y_norm_bottom": 0.0865,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "1. About the community / عن المجتمع",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "1. About the community /"
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            80.28,
+            532.28,
+            92.32
+          ],
+          "y_norm_top": 0.0954,
+          "y_norm_bottom": 0.1097,
+          "method": "pymupdf",
+          "text": "MLOps MENA Community is a free MLOps and AI learning community for engineers across the Middle",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            94.26,
+            543.82,
+            115.61
+          ],
+          "y_norm_top": 0.112,
+          "y_norm_bottom": 0.1373,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "الهدف إن مهارات ال production-grade ML تبقى متاحة لكل مهندس في المنطقة, ويشرحها East and North Africa.",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "East and North Africa.",
+              "production-grade",
+              "ML"
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            113.76,
+            530.45,
+            135.11
+          ],
+          "y_norm_top": 0.1351,
+          "y_norm_bottom": 0.1605,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "(practitioners) ناس شغالين فعلاً في المجال The community also runs a services business for companies;",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              ")practitioners(",
+              "The community also runs a services business for companies;"
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            134.28,
+            370.95,
+            146.32
+          ],
+          "y_norm_top": 0.1595,
+          "y_norm_bottom": 0.1738,
+          "method": "pymupdf",
+          "text": "that business funds the free side and never gates community content.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            78.5,
+            152.01,
+            547.07,
+            173.36
+          ],
+          "y_norm_top": 0.1805,
+          "y_norm_bottom": 0.2059,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "ام ال اوبس مينا هو مجتمع لمهندسي ال Machine Learning في الشرق الأوسط وشمال أفريقيا. معظم المهندسين",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "Machine",
+              "Learning"
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            63.18,
+            171.51,
+            544.69,
+            193.26
+          ],
+          "y_norm_top": 0.2037,
+          "y_norm_bottom": 0.2295,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "بيعرفوا يدرّبوا موديل, بس قليل جداً اللي بيعرف ينشره ويشغّله في ال Production — والمجتمع موجود عشان الفجوة",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "production"
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            76.8,
+            191.76,
+            547.07,
+            212.57
+          ],
+          "y_norm_top": 0.2278,
+          "y_norm_bottom": 0.2525,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "دي. فيه جلسات تقنية وكورسات عملية في ال MLOPS وال LLMs وال Computer Vision وال NLP والأنظمة ال",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "NLP",
+              "Computer",
+              "Vision",
+              "LLMs",
+              "MLOps"
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            504.01,
+            211.26,
+            547.07,
+            227.04
+          ],
+          "y_norm_top": 0.2509,
+          "y_norm_bottom": 0.2697,
+          "method": "pymupdf",
+          "text": ".agentic",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            235.53,
+            538.83,
+            276.82
+          ],
+          "y_norm_top": 0.2798,
+          "y_norm_bottom": 0.3288,
+          "method": "pymupdf",
+          "text": "Is it free? Yes. Sessions, roadmaps, articles, guides and community support are free; community content\nis never paywalled. Courses are delivered with partner Zomra. Paid company services (training, staffing,\nsoftware delivery, consulting) fund the free side.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            86.95,
+            282.51,
+            547.07,
+            303.43
+          ],
+          "y_norm_top": 0.3355,
+          "y_norm_bottom": 0.3604,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "المجتمع ثنائي اللغة (عربي + (English والموقع ليه نسخة عربي على /mlopsmena.com/ar . للتواصل العام:",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "mlopsmena",
+              "com/ar",
+              "English"
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            417.73,
+            302.76,
+            547.07,
+            318.54
+          ],
+          "y_norm_top": 0.3596,
+          "y_norm_bottom": 0.3783,
+          "method": "pymupdf",
+          "text": "hello@mlopsmena.com",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            327.03,
+            538.67,
+            354.07
+          ],
+          "y_norm_top": 0.3884,
+          "y_norm_bottom": 0.4206,
+          "method": "pymupdf",
+          "text": "The ML Ops Mena community has more than 4000+ engineers (WhatsApp 4K+), around 900+ people on\nDiscord and the course students are 1.2k+. [numbers copied from the homepage, see table in section 2]",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "4000"
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            363.71,
+            105.18,
+            376.77
+          ],
+          "y_norm_top": 0.432,
+          "y_norm_bottom": 0.4475,
+          "method": "pymupdf",
+          "text": "Founding",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            380.76,
+            339.13,
+            401.68
+          ],
+          "y_norm_top": 0.4522,
+          "y_norm_bottom": 0.4771,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "Founding year: TODO — ask someone. سنة التأسيس: غير مذكورة.",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "Founding year:",
+              "TODO – ask someone"
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            409.46,
+            141.82,
+            422.52
+          ],
+          "y_norm_top": 0.4863,
+          "y_norm_bottom": 0.5019,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "Channels / «isl",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "Channels /"
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            427.53,
+            532.59,
+            483.82
+          ],
+          "y_norm_top": 0.5078,
+          "y_norm_bottom": 0.5747,
+          "method": "pymupdf",
+          "text": "WhatsApp (community + channel) · Telegram community · Discord · LinkedIn\n(linkedin.com/company/mlops-mena) · YouTube @MLOpsMENACommunity · X · Instagram · TikTok ·\nGitHub (github.com/MLOpsMENACommunity) · Hugging Face · Brainsmingle space · blog:\nmlopsmena.com/articles",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            494.21,
+            100.03,
+            507.27
+          ],
+          "y_norm_top": 0.587,
+          "y_norm_bottom": 0.6025,
+          "method": "pymupdf",
+          "text": "Partners",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            511.53,
+            538.42,
+            538.57
+          ],
+          "y_norm_top": 0.6076,
+          "y_norm_bottom": 0.6397,
+          "method": "pymupdf",
+          "text": "Zomra (educational platform) — DevisionX (industry) — DataCamp (educational, through the DataCamp\ndonation program).",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            81.0,
+            544.26,
+            547.07,
+            566.01
+          ],
+          "y_norm_top": 0.6464,
+          "y_norm_bottom": 0.6723,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "الشركاء: زمرة (ZOMIa) منصة تعليمية, و DeVISIONX شريك صناعي, و DataCamp من خلال برنامج التبرعات.",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "DataCamp",
+              "DevisionX",
+              "Zomra("
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.07,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 2 / 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 3,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps MENA Knowledge Base\nv3 FINAL (final_v2).docx",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 3,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            56.92,
+            308.82,
+            72.82
+          ],
+          "y_norm_top": 0.0676,
+          "y_norm_bottom": 0.0865,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "2. Statistics — community size (الأرقام)",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "2. Statistics — community size ("
+            ]
+          }
+        },
+        {
+          "page": 3,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            80.42,
+            341.88,
+            89.5
+          ],
+          "y_norm_top": 0.0955,
+          "y_norm_bottom": 0.1063,
+          "method": "pymupdf",
+          "text": "Table merged from 3 sources. Units are not harmonised. \"snapshot\" rows are older.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 3,
+          "kind": "table",
+          "bbox": [
+            48.39,
+            96.5,
+            546.41,
+            324.37
+          ],
+          "y_norm_top": 0.1146,
+          "y_norm_bottom": 0.3853,
+          "method": "pdfplumber+ocr",
+          "text": "",
+          "rows": [
+            [
+              "Metric / المؤشر",
+              "Value",
+              "Source & date",
+              "notes"
+            ],
+            [
+              "Engineers in community",
+              "4,000+",
+              "homepage Dec 2026",
+              "WhatsApp members = 4K+ (same number?)"
+            ],
+            [
+              "أعضاء الواتساب",
+              "4K+",
+              "homepage",
+              ""
+            ],
+            [
+              "Discord members",
+              "900+",
+              "homepage",
+              ""
+            ],
+            [
+              "Course students",
+              "1.2k+",
+              "homepage",
+              "= 1,200+"
+            ],
+            [
+              "LinkedIn followers",
+              "",
+              "5K+ (homepage)",
+              "see next row ↓"
+            ],
+            [
+              "LinkedIn followers (live page)",
+              "7,388",
+              "linkedin.com/company/mlops-mena, 9 Dec 2026",
+              "newer than the homepage figure"
+            ],
+            [
+              "LinkedIn employees",
+              "11–50",
+              "LinkedIn",
+              "24 listed"
+            ],
+            [
+              "YouTube subscribers",
+              "1K",
+              "homepage (snapshot, older)",
+              "OUTDATED?"
+            ],
+            [
+              "YouTube subscribers",
+              "3.52K",
+              "YouTube channel, 9-12-2026",
+              "i.e. ≈3,520"
+            ],
+            [
+              "YouTube videos",
+              "108",
+              "YouTube channel",
+              "٠١8 فيديو"
+            ]
+          ],
+          "meta": {
+            "table_index": 0,
+            "cell_raw_digits": {
+              "10,3": [
+                "108"
+              ]
+            }
+          }
+        },
+        {
+          "page": 3,
+          "kind": "text",
+          "bbox": [
+            454.86,
+            438.92,
+            547.07,
+            448.0
+          ],
+          "y_norm_top": 0.5213,
+          "y_norm_bottom": 0.5321,
+          "method": "pymupdf",
+          "text": "continued on next page →",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 3,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.07,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 3 / 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 4,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps MENA Knowledge Base\nv3 FINAL (final_v2).docx",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 4,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            50.42,
+            258.76,
+            59.5
+          ],
+          "y_norm_top": 0.0599,
+          "y_norm_bottom": 0.0707,
+          "method": "pymupdf",
+          "text": "(table continued from previous page — header row missing)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 4,
+          "kind": "table",
+          "bbox": [
+            48.37,
+            66.37,
+            546.37,
+            189.37
+          ],
+          "y_norm_top": 0.0788,
+          "y_norm_bottom": 0.2249,
+          "method": "pdfplumber+ocr",
+          "text": "",
+          "rows": [
+            [
+              "YouTube views",
+              "4K+",
+              "homepage",
+              "clearly older than the channel"
+            ],
+            [
+              "Curated links in roadmaps",
+              "322",
+              "homepage + /roadmaps",
+              "7 رابط"
+            ],
+            [
+              "Roadmaps",
+              "7",
+              "homepage text (\"Seven roadmaps\")",
+              "homepage text says 7 but lists 8 names"
+            ],
+            [
+              "Roadmaps",
+              "8",
+              "/roadmaps + Start Here",
+              ""
+            ],
+            [
+              "Tool guides",
+              "89",
+              "Start Here",
+              "\"guides for 89 tools\""
+            ],
+            [
+              "MLOps Practitioner enrolled",
+              "54 students",
+              "academy course page",
+              "4 طالب"
+            ]
+          ],
+          "meta": {
+            "table_index": 0,
+            "cell_raw_digits": {
+              "1,3": [
+                "322"
+              ],
+              "5,3": [
+                "54"
+              ]
+            }
+          }
+        },
+        {
+          "page": 4,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            196.53,
+            442.48,
+            208.57
+          ],
+          "y_norm_top": 0.2334,
+          "y_norm_bottom": 0.2477,
+          "method": "pymupdf",
+          "text": "Countries represented: not published. Number of events held in total: not published.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 4,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            218.96,
+            289.1,
+            232.02
+          ],
+          "y_norm_top": 0.2601,
+          "y_norm_bottom": 0.2756,
+          "method": "pymupdf",
+          "text": "Interpretation (copied from a draft post)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 4,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            236.28,
+            541.24,
+            263.32
+          ],
+          "y_norm_top": 0.2806,
+          "y_norm_bottom": 0.3128,
+          "method": "pymupdf",
+          "text": "With 4000+ engineers, ~1200 course students and a YouTube channel at 3.52K subscribers / 108 videos,\nMLOps MENA is one of the larger bilingual ML communities in the region. (the \"one of the larger\" claim is opinion,",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "1200"
+            ]
+          }
+        },
+        {
+          "page": 4,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            267.92,
+            120.65,
+            277.0
+          ],
+          "y_norm_top": 0.3182,
+          "y_norm_bottom": 0.329,
+          "method": "pymupdf",
+          "text": "not a published fact)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 4,
+          "kind": "text",
+          "bbox": [
+            54.6,
+            295.1,
+            534.4,
+            330.96
+          ],
+          "y_norm_top": 0.3505,
+          "y_norm_bottom": 0.3931,
+          "method": "pymupdf",
+          "text": "Disclaimer. Statistics are provided for informational purposes only and may change without notice. The publisher makes no\nrepresentations as to the accuracy, completeness, currentness, suitability, or validity of any information and will not be liable for any errors,\nomissions, or delays, or any losses, injuries, or damages arising from its display or use. Reproduction of this material, in whole or in part, is\nsubject to the applicable terms of use. This paragraph intentionally left verbose.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 4,
+          "kind": "text",
+          "bbox": [
+            136.89,
+            351.01,
+            539.32,
+            365.5
+          ],
+          "y_norm_top": 0.4169,
+          "y_norm_bottom": 0.4341,
+          "method": "pymupdf+ocr(ara)",
+          "text": "إخلاء مسؤولية: المعلومات الواردة في هذا المستند لأغراض إعلامية فقط, ولا يتحمل الناشر أي مسؤولية عن أي أخطاء أو سهو. جميع الحقوق محفوظة.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 4,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.07,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 4 / 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 5,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps MENA Knowledge Base\nteam.md (pasted)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 5,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            56.92,
+            488.81,
+            72.82
+          ],
+          "y_norm_top": 0.0676,
+          "y_norm_bottom": 0.0865,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "3. Team & leadership (فريق العمل) — CURRENT, from /team page",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "3. Team & leadership (",
+              ") — CURRENT, from /team page"
+            ]
+          }
+        },
+        {
+          "page": 5,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            82.46,
+            181.46,
+            95.52
+          ],
+          "y_norm_top": 0.0979,
+          "y_norm_bottom": 0.1135,
+          "method": "pymupdf",
+          "text": "Founder and directors",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 5,
+          "kind": "table",
+          "bbox": [
+            48.4,
+            101.0,
+            546.4,
+            277.87
+          ],
+          "y_norm_top": 0.12,
+          "y_norm_bottom": 0.33,
+          "method": "pdfplumber+ocr",
+          "text": "",
+          "rows": [
+            [
+              "Name",
+              "Role",
+              "Short bio"
+            ],
+            [
+              "Aya Nasser Salama",
+              "Founder; team lead, AI Learning & Mentorship",
+              "Senior MLOps & LLMOps Engineer, 6+ years in AI; central MLOps/LLMOps support at Unifonic; designed and teaches Production ML Engineering at ITI; built Valeo's first production RAG system."
+            ],
+            [
+              "Basem Abusaif",
+              "Community Director (Platform and Content)",
+              "AI Engineer, 5+ yrs deep learning for autonomous systems; leads 3D perception stack at Wakeb Data; ex-Valeo (LiDAR simulation); MSc Informatics at Nile University (in progress)."
+            ],
+            [
+              "Omar Salah",
+              "Community Director (Research and Growth)",
+              "Co-runs the community day to day: sessions and programme management."
+            ],
+            [
+              "Hossam Mohsen",
+              "Community Director (Growth)",
+              "listed in team tree, no bio."
+            ]
+          ],
+          "meta": {
+            "table_index": 0
+          }
+        },
+        {
+          "page": 5,
+          "kind": "text",
+          "bbox": [
+            116.79,
+            283.26,
+            547.07,
+            303.7
+          ],
+          "y_norm_top": 0.3364,
+          "y_norm_bottom": 0.3607,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "المؤسّسة: م. آية ناصر سلامة (Aya Nasser) لا يوجد شريك مؤسس (co-founder) مذكور على الموقع.",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "co-founder(",
+              "Aya",
+              "Nasser("
+            ]
+          }
+        },
+        {
+          "page": 5,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            311.96,
+            293.88,
+            325.02
+          ],
+          "y_norm_top": 0.3705,
+          "y_norm_bottom": 0.386,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "The six leads — \"six owned axes\" / القادة الستة",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "The six leads — \"six owned axes\" /"
+            ]
+          }
+        },
+        {
+          "page": 5,
+          "kind": "table",
+          "bbox": [
+            48.4,
+            331.25,
+            546.4,
+            512.62
+          ],
+          "y_norm_top": 0.3934,
+          "y_norm_bottom": 0.6089,
+          "method": "pdfplumber",
+          "text": "",
+          "rows": [
+            [
+              "Area",
+              "Lead"
+            ],
+            [
+              "AI Instructor Lead",
+              "Mohamed Samy Mansour (Mid-Level Data Scientist, Andalusia Healthcare Group; ex Etisalat Misr; Computer Engineering, Mansoura University)"
+            ],
+            [
+              "AI Content Lead (roadmaps, articles, session materials)",
+              "Zakaria Ahmed"
+            ],
+            [
+              "AI Research Lead (research direction, papers the community reads & publishes, academic mentoring)",
+              "Khadija Ahaidous"
+            ],
+            [
+              "AI Community Growth & Partnerships Lead",
+              "Radwa Khattab (Senior AI Engineer 6+ yrs; 2 yrs at Microsoft as Applied & Data Scientist)"
+            ],
+            [
+              "AI Sessions & Mentorship Lead",
+              "Mariam Qotob (professional master's in AI, Queen's University)"
+            ],
+            [
+              "AI Platform & Social Media Lead",
+              "Mahmoud Abu Al-Nour (CS student)"
+            ]
+          ],
+          "meta": {
+            "table_index": 1
+          }
+        },
+        {
+          "page": 5,
+          "kind": "text",
+          "bbox": [
+            54.43,
+            518.76,
+            542.71,
+            539.68
+          ],
+          "y_norm_top": 0.6162,
+          "y_norm_bottom": 0.641,
+          "method": "pymupdf+ocr(ara)",
+          "text": "قائد فريق المحتوى: زكريا أحمد. قائدة فريق البحث: خديجة أحيدوس. قائدة النمو والشراكات: رضوى خطاب. قائدة الجلسات",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 5,
+          "kind": "text",
+          "bbox": [
+            126.5,
+            538.26,
+            547.08,
+            559.61
+          ],
+          "y_norm_top": 0.6393,
+          "y_norm_bottom": 0.6647,
+          "method": "pymupdf+ocr(ara)",
+          "text": "والإرشاد: مريم قطب. قائد المنصة والسوشيال ميديا: محمود أبو النور. قائد المدرّبين: محمد سامي منصور.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 5,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.07,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 5 / 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 6,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps MENA Knowledge Base\nteam.md (pasted)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 6,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            56.92,
+            392.17,
+            72.82
+          ],
+          "y_norm_top": 0.0676,
+          "y_norm_bottom": 0.0865,
+          "method": "pymupdf",
+          "text": "3b. Team (v1 — homepage block, older wording)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 6,
+          "kind": "text",
+          "bbox": [
+            54.11,
+            79.9,
+            111.01,
+            93.86
+          ],
+          "y_norm_top": 0.0949,
+          "y_norm_bottom": 0.1115,
+          "method": "pymupdf",
+          "text": "DUPLICATE?",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 6,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            80.19,
+            543.99,
+            152.32
+          ],
+          "y_norm_top": 0.0952,
+          "y_norm_bottom": 0.1809,
+          "method": "pymupdf",
+          "text": "Aya Nasser Salama — Founder: Senior MLOps and LLMOps engineer.  ·  Basem Abu Saif\n— Community Director: AI engineer focused on 3D perception and generative AI.  ·  Omar Salah —\nCommunity Director: runs sessions and day-to-day programming.  ·  \"Six additional leads across six areas:\nInstructor, Content, Research, Community Growth & Partnerships, Sessions & Mentorship, Platform &\nSocial Media\" (names not shown in this block).",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 6,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            159.17,
+            430.31,
+            168.25
+          ],
+          "y_norm_top": 0.1891,
+          "y_norm_bottom": 0.1998,
+          "method": "pymupdf",
+          "text": "note: v1 has no Hossam Mohsen; spelling \"Abu Saif\" vs \"Abusaif\"; \"Mohammed Samy\" also seen in chat logs.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 6,
+          "kind": "image_ocr",
+          "bbox": [
+            46.42,
+            174.85,
+            549.26,
+            378.66
+          ],
+          "y_norm_top": 0.2077,
+          "y_norm_bottom": 0.4498,
+          "method": "image_ocr",
+          "text": "3c. Tearn mernbers by tearn (scanned list, OCR)\n\nAI Learning & Mentor- ship: Abdallah Elma- lawany, Ahrned Abdelaal, Ahmed Mostafa\n\nDorra, Arnira Tantawy, Amr Adel, Eman Abdel- haleem, Enas Ragab, Fady Atia, Magda\n\nElromany, Mahmoud Sharif, Moharned Emad Zaky, Mohamed Fathy Makh- louf, Omar\n\nAbdelhamed, Omar Amir, Omar Farghaly, Ornar Hamdy, Omar Khalil, Rodina Dewedar ~\n\nAI Con- tent: Abdalrahrnan Sherif, Gehad Mo- hamed, Ibrahirn Mamdouh |\n\nAI Re- search: Ahmed Elnazer, Ahmed Kha- led 51 Adl, Ayman Abo Ghonim, Houda\n\nMout- talib, Ibrahim Ashraf ..\n\n21 Platform & Social| Media: Abdalrahman Sherif, Mohamed Emad Zaky, Rodina Dewedar\nفريق المنصة والسوشيال ميديا  (الأسماء أعلاه) ٠ فريق البحث ٠ فريق المحتوى ٠ والإرشاد alll فريق\n\n~~ end of scan ~~ 1111 ,, 7",
+          "rows": [],
+          "meta": {
+            "xref": 44,
+            "image_index": 0,
+            "width": 2088,
+            "height": 831
+          }
+        },
+        {
+          "page": 6,
+          "kind": "text",
+          "bbox": [
+            54.6,
+            390.35,
+            537.45,
+            417.21
+          ],
+          "y_norm_top": 0.4636,
+          "y_norm_bottom": 0.4955,
+          "method": "pymupdf",
+          "text": "Cookie notice: We use cookies and similar technologies to improve your browsing experience, analyse site traffic and personalise content. By\nclicking \"Accept all\" you consent to our use of cookies. You can manage your preferences at any time in \"Cookie settings\". [Accept all] [Reject\nnon-essential] [Cookie settings]",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 6,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.07,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 6 / 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 7,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "ML Ops Mena KB\nv3 FINAL (final_v2).docx",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 7,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            56.92,
+            497.98,
+            72.82
+          ],
+          "y_norm_top": 0.0676,
+          "y_norm_bottom": 0.0865,
+          "method": "pymupdf",
+          "text": "4. Notes — content sync (compiled notes, format: action items)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 7,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            79.76,
+            416.89,
+            90.63
+          ],
+          "y_norm_top": 0.0947,
+          "y_norm_bottom": 0.1077,
+          "method": "pymupdf",
+          "text": "----- notes compiled from public announcements, 2026-12-09 -----",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 7,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            97.01,
+            272.86,
+            107.88
+          ],
+          "y_norm_top": 0.1152,
+          "y_norm_bottom": 0.1281,
+          "method": "pymupdf",
+          "text": "attendees: content team (names omitted)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 7,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            114.26,
+            543.63,
+            191.13
+          ],
+          "y_norm_top": 0.1357,
+          "y_norm_bottom": 0.227,
+          "method": "pymupdf",
+          "text": "* BOOK CLUB: we are reading \"Designing Machine Learning Systems\" (Chip Huyen, O'Reilly\n2022). presenter = Eng. Ahmed Abdelaal.\n  - ep 000 (how to read a tech book) went out 10/11/2026\n  - ep 007 = end of chapter 1 (research vs production) -> 2026-12-04\n  - ep 008 = chapter 2 part 1 (business vs ML objectives) -> Dec 8th\n  - fixed weekly slot?? -> NOT announced publicly. don't promise a time.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 7,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            197.51,
+            514.82,
+            235.38
+          ],
+          "y_norm_top": 0.2346,
+          "y_norm_bottom": 0.2796,
+          "method": "pymupdf",
+          "text": "* PAPER CLUB:\n  - #1 KRAG (agent builds data pipelines from natural language) - Eng. Omar Abdel\nHamid - 26-10-2026, ~31 min",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 7,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            236.01,
+            514.19,
+            254.96
+          ],
+          "y_norm_top": 0.2803,
+          "y_norm_bottom": 0.3028,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "- #2 Attention Is All You Need pt 1 - Eng. Ahmed Abdelaal - ٠١71 نوفمبر YA - 2h53m",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "2026",
+              "28"
+            ],
+            "raw_latin_spans": [
+              "- #2 Attention Is All You Need pt 1 - Eng. Ahmed Abdelaal -"
+            ]
+          }
+        },
+        {
+          "page": 7,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            256.76,
+            543.63,
+            281.13
+          ],
+          "y_norm_top": 0.305,
+          "y_norm_bottom": 0.3339,
+          "method": "pymupdf",
+          "text": "- who owns paper club officially? research lead (Khadija) owns \"papers the community\nreads\" — not confirmed as club lead",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 7,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            287.51,
+            514.82,
+            324.63
+          ],
+          "y_norm_top": 0.3415,
+          "y_norm_bottom": 0.3856,
+          "method": "pymupdf",
+          "text": "* ACADEMY: FDE + LLMOps program applications open, EGP 5,000 each, 6 wks x 5h/wk.\nstart dates TBD (not on site).\n  MLOps Practitioner = free, self-paced, 54 enrolled.",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "54"
+            ]
+          }
+        },
+        {
+          "page": 7,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            331.01,
+            491.78,
+            341.88
+          ],
+          "y_norm_top": 0.3932,
+          "y_norm_bottom": 0.4061,
+          "method": "pymupdf",
+          "text": "* homepage still says YT 1K subs -> channel is 3.52K. homepage stat is stale.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 7,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            348.26,
+            509.06,
+            372.63
+          ],
+          "y_norm_top": 0.4136,
+          "y_norm_bottom": 0.4426,
+          "method": "pymupdf",
+          "text": "* capstone submission deadline: Sunday 13 December, 7:00 pm Cairo time (homepage\nbanner)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 7,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            379.01,
+            526.37,
+            389.88
+          ],
+          "y_norm_top": 0.4502,
+          "y_norm_bottom": 0.4631,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "* 606 Assiut workshop: Thu?? 10 Dec / ديسمبير ٠١, Badr Uni Assiut. bring the KB pdf.",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "10"
+            ],
+            "raw_latin_spans": []
+          }
+        },
+        {
+          "page": 7,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            396.26,
+            439.93,
+            407.13
+          ],
+          "y_norm_top": 0.4707,
+          "y_norm_bottom": 0.4836,
+          "method": "pymupdf",
+          "text": "AI: (1) fix homepage stats (2) dedupe this doc lol (3) translate FAQ",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 7,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            413.51,
+            134.6,
+            424.38
+          ],
+          "y_norm_top": 0.4911,
+          "y_norm_bottom": 0.5041,
+          "method": "pymupdf",
+          "text": "----- end -----",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 7,
+          "kind": "text",
+          "bbox": [
+            345.2,
+            429.56,
+            547.07,
+            443.77
+          ],
+          "y_norm_top": 0.5102,
+          "y_norm_bottom": 0.5271,
+          "method": "pymupdf+ocr(ara)",
+          "text": "ملاحظة: الملاحظات دي مجمعة ومش رسمية؛ المرجع هو صفحات الموقع.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 7,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.07,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "Internal-ish draft — do not quote ١ صفحة",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "7"
+            ],
+            "raw_latin_spans": []
+          }
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps MENA Knowledge Base\nacademy_export.txt",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            56.92,
+            443.93,
+            72.82
+          ],
+          "y_norm_top": 0.0676,
+          "y_norm_bottom": 0.0865,
+          "method": "pymupdf",
+          "text": "5. MLOps MENA Academy — academy.mlopsmena.com",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            79.53,
+            542.11,
+            91.57
+          ],
+          "y_norm_top": 0.0945,
+          "y_norm_bottom": 0.1088,
+          "method": "pymupdf",
+          "text": "The Academy is the course platform of the MLOps MENA Community. Tagline: \"Learn to ship ML and AI",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            93.51,
+            544.35,
+            114.86
+          ],
+          "y_norm_top": 0.1111,
+          "y_norm_bottom": 0.1364,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "systems that hold up in production.\" It is based in Cairo, Egypt. الكورسات بتتقدم بالعربي أو الإنجليزي أو الاتنين.",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "systems that hold up in production.\"",
+              "It is based in Cairo, Egypt."
+            ]
+          }
+        },
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            113.01,
+            204.02,
+            134.76
+          ],
+          "y_norm_top": 0.1342,
+          "y_norm_bottom": 0.1601,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "ويقدمها Practitioners من المنطقة.",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "practitioners"
+            ]
+          }
+        },
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            138.03,
+            531.44,
+            179.32
+          ],
+          "y_norm_top": 0.1639,
+          "y_norm_bottom": 0.213,
+          "method": "pymupdf",
+          "text": "The academy does not host video. Live sessions run on Google Meet or YouTube Live; recordings are on\nYouTube for free courses and in a private Google Drive folder for paid courses. The site is bilingual\n(EN/AR) with full right-to-left layout.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            188.96,
+            320.12,
+            202.02
+          ],
+          "y_norm_top": 0.2244,
+          "y_norm_bottom": 0.24,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "How paid courses work / إزاي الكورسات المدفوعة بتشتغل",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "How paid courses work /"
+            ]
+          }
+        },
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            82.83,
+            206.76,
+            547.07,
+            228.51
+          ],
+          "y_norm_top": 0.2456,
+          "y_norm_bottom": 0.2714,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": ")١ قدّم (APPLY) من صفحة الكورس — بعض الكورسات بتراجع الطلبات (Jo بعد القبول ادفع ب InstaPay أو",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "2",
+              "1"
+            ],
+            "raw_latin_spans": [
+              "InstaPay",
+              "Apply("
+            ]
+          }
+        },
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            48.38,
+            226.26,
+            547.07,
+            247.07
+          ],
+          "y_norm_top": 0.2687,
+          "y_norm_bottom": 0.2935,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "Vodafone Cash (محفظة موبايل) وارفع إثبات الدفع. “) الفريق بيراجع الدفع Bale خلال 7-١ يوم عمل. 4) الكورس بيظهر",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "4",
+              "2",
+              "1",
+              "3"
+            ],
+            "raw_latin_spans": [
+              "Vodafone",
+              "Cash"
+            ]
+          }
+        },
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            253.93,
+            246.51,
+            543.54,
+            267.43
+          ],
+          "y_norm_top": 0.2928,
+          "y_norm_bottom": 0.3176,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "في ال dashboard بتاعك ومعاه لينكات Google Meet والتسجيلات.",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "Google",
+              "Meet",
+              "dashboard"
+            ]
+          }
+        },
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            270.78,
+            519.73,
+            297.82
+          ],
+          "y_norm_top": 0.3216,
+          "y_norm_bottom": 0.3537,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "Step 3 in English: payment is usually verified within 1-2 business days. Prices are in Egyptian pounds\n(EGP / .(ج.م / جنيه",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "Step 3 in English: payment is usually verified within 1-2 business days. Prices are in Egyptian pounds",
+              "(EGP /"
+            ]
+          }
+        },
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            303.78,
+            540.16,
+            345.07
+          ],
+          "y_norm_top": 0.3608,
+          "y_norm_bottom": 0.4099,
+          "method": "pymupdf",
+          "text": "All products are digital (courses, certificates, consultations); nothing is shipped and there are no shipping\nfees. Certificates are PDF files with a public verification page: academy.mlopsmena.com/en/verify-\ncertificate (old link: mlopsmena.com/tools/verify-certificate/). Certificates are issued in English only.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            355.46,
+            330.92,
+            368.52
+          ],
+          "y_norm_top": 0.4222,
+          "y_norm_bottom": 0.4377,
+          "method": "pymupdf",
+          "text": "Academy \"What's new\" (copied, mixed formats)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            73.69,
+            373.53,
+            469.58,
+            432.82
+          ],
+          "y_norm_top": 0.4437,
+          "y_norm_bottom": 0.5141,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "15/10/2026 — profiles now ask for Telegram and Discord usernames\n\nOct 9th 2026 — lighter design, learning paths, new menu (Learn ٠ Live ٠ Community)\nزرار — ٠٠١776 أكتوبر \"Notify me\" للكورسات اللي لسه هتفتح\n\n2026-10-08 — recordings library and speaker pages",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "2026",
+              "9"
+            ],
+            "raw_latin_spans": [
+              "15/10/2026 — profiles now ask for Telegram and Discord usernames",
+              "Oct 9th 2026 — lighter design, learning paths, new menu (Learn · Live · Community)",
+              "\"Notify me\"",
+              "2026-10-08 — recordings library and speaker pages"
+            ]
+          }
+        },
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            442.46,
+            233.05,
+            455.52
+          ],
+          "y_norm_top": 0.5255,
+          "y_norm_bottom": 0.541,
+          "method": "pymupdf",
+          "text": "Speakers listed on the academy",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            460.53,
+            536.67,
+            516.07
+          ],
+          "y_norm_top": 0.547,
+          "y_norm_bottom": 0.613,
+          "method": "pymupdf",
+          "text": "Aya Nasser Salama (Founder, Senior MLOps Engineer); Abdallah Elmalawany (DevOps Engineer);\nMahmoud Sharif (DevOps Engineer); Mohamed Rashad (Engineering Lead and Co-founder, Hyperion &\nDevisionX); Mohamed Samy (AI Engineer and Data Scientist); Eng. Sameh Amin (Head of Artificial\nIntelligence, Unifonic).",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 8,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.07,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 8 / 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 9,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps MENA Knowledge Base\nacademy_export.txt",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 9,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            56.92,
+            312.68,
+            72.82
+          ],
+          "y_norm_top": 0.0676,
+          "y_norm_bottom": 0.0865,
+          "method": "pymupdf",
+          "text": "6. Courses (catalog, December 2026)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 9,
+          "kind": "table",
+          "bbox": [
+            48.41,
+            79.25,
+            546.41,
+            195.37
+          ],
+          "y_norm_top": 0.0941,
+          "y_norm_bottom": 0.2321,
+          "method": "pdfplumber",
+          "text": "",
+          "rows": [
+            [
+              "Course",
+              "Level",
+              "Duration",
+              "Price",
+              "Status"
+            ],
+            [
+              "The MLOps Practitioner Course",
+              "Junior– Mid",
+              "self-paced · 12 video lessons",
+              "FREE (Certificate of Attendance)",
+              "start any time · 54 enrolled"
+            ],
+            [
+              "Forward Deployed Engineer (FDE)",
+              "Mid– Senior",
+              "6 weeks, 5 h/week",
+              "EGP 5,000",
+              "Applications open"
+            ],
+            [
+              "LLMOps: Running LLM Systems in Production",
+              "",
+              "6 wks · 5hrs/wk",
+              "5000 EGP",
+              ""
+            ],
+            [
+              "LLMOps",
+              "Mid",
+              "—",
+              "To be announced",
+              "Opening soon"
+            ]
+          ],
+          "meta": {
+            "table_index": 0
+          }
+        },
+        {
+          "page": 9,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            200.76,
+            541.03,
+            222.11
+          ],
+          "y_norm_top": 0.2384,
+          "y_norm_bottom": 0.2638,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "All four: language Arabic & English. . جنيه للكورسين | لمدفوعين ٠ لسعر | FDE & LLMOps program: live on Google Meet, recordings",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "5000"
+            ],
+            "raw_latin_spans": [
+              "All four: language Arabic & English.",
+              "FDE & LLMOps program: live on Google Meet, recordings"
+            ]
+          }
+        },
+        {
+          "page": 9,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            222.17,
+            459.82,
+            231.25
+          ],
+          "y_norm_top": 0.2639,
+          "y_norm_bottom": 0.2747,
+          "method": "pymupdf",
+          "text": "on Google Drive, payment by InstaPay or Vodafone Cash after acceptance. Start dates and instructors: not published.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 9,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            240.71,
+            255.33,
+            253.77
+          ],
+          "y_norm_top": 0.2859,
+          "y_norm_bottom": 0.3014,
+          "method": "pymupdf",
+          "text": "6.1 The MLOps Practitioner Course",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 9,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            257.01,
+            543.62,
+            278.76
+          ],
+          "y_norm_top": 0.3053,
+          "y_norm_bottom": 0.3311,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "Notebook to production. Instructor: Aya Nasser Salama. ML ودرّبت موديل PYthon المتطلبات: تكون مرتاح مع",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "Notebook to production. Instructor: Aya Nasser Salama.",
+              "ML",
+              "Python"
+            ]
+          }
+        },
+        {
+          "page": 9,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            277.26,
+            398.16,
+            295.46
+          ],
+          "y_norm_top": 0.3293,
+          "y_norm_bottom": 0.3509,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "Audience: data scientists, ML engineers, software engineers. واحد على الأقل.",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "Audience: data scientists, ML engineers, software engineers."
+            ]
+          }
+        },
+        {
+          "page": 9,
+          "kind": "text",
+          "bbox": [
+            66.79,
+            308.28,
+            545.16,
+            453.82
+          ],
+          "y_norm_top": 0.3662,
+          "y_norm_bottom": 0.539,
+          "method": "pymupdf",
+          "text": "1. Session 1 — From notebook to production-ready ML code: project structure, uv & pyproject.toml,\nFastAPI & Pydantic, pytest, ONNX, Docker\n2. Session 2 — Experiment tracking & ML pipeline automation: MLflow tracking + Model Registry,\nDVC pipelines, GitHub Actions CI/CD\n3. Session 3 — Model serving at scale: BentoML, Triton, KServe, dynamic batching, quantization,\nvLLM, canary and shadow deployments\n4. Session 4 — Observability & drift detection: Prometheus, Grafana, data/concept drift, Langfuse\ntracing, guardrails, RAGAS\n5. Kubernetes deployment strategies (2 short videos): recreate, rolling update, blue-green, canary, A/B\nrouting, shadow traffic",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 9,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            466.53,
+            517.49,
+            493.57
+          ],
+          "y_norm_top": 0.5541,
+          "y_norm_bottom": 0.5862,
+          "method": "pymupdf",
+          "text": "Required = sessions 1–4 + the two Kubernetes videos. Optional = 6 videos (Docker, FastAPI, GitHub\nActions, Prometheus & Grafana, final project).",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 9,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            499.53,
+            537.28,
+            526.57
+          ],
+          "y_norm_top": 0.5933,
+          "y_norm_bottom": 0.6254,
+          "method": "pymupdf",
+          "text": "Certificate rule: watch every required video to the end (or mark it complete) AND score 80% or higher\non each session's quiz → Certificate of Attendance issued automatically.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 9,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            536.96,
+            95.13,
+            550.02
+          ],
+          "y_norm_top": 0.6378,
+          "y_norm_bottom": 0.6533,
+          "method": "pymupdf",
+          "text": "6.2 FDE",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 9,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            554.28,
+            525.75,
+            595.57
+          ],
+          "y_norm_top": 0.6584,
+          "y_norm_bottom": 0.7074,
+          "method": "pymupdf",
+          "text": "Demo → production at the customer: customer discovery, solution design, integrating AI services with\nexisting systems, deployment & handover, stakeholder communication, end-to-end customer project.\nAssignments + final project + certificate.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 9,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.07,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 9 / 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps MENA Knowledge Base\nacademy_export (1).txt",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            56.92,
+            449.23,
+            72.82
+          ],
+          "y_norm_top": 0.0676,
+          "y_norm_bottom": 0.0865,
+          "method": "pymupdf",
+          "text": "6. Courses (DUPLICATE paste — from the Arabic page?)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            61.61,
+            78.51,
+            547.08,
+            99.43
+          ],
+          "y_norm_top": 0.0932,
+          "y_norm_bottom": 0.1181,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "كورس ال :MLOPS Practitioner مجاني, بالسرعة اللي تناسبك VY (self-paced) درس فيديو, المستوى Junior",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "12"
+            ],
+            "raw_latin_spans": [
+              "Junior",
+              ")self-paced(",
+              "MLOps",
+              "Practitioner"
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            75.01,
+            98.01,
+            545.08,
+            118.82
+          ],
+          "y_norm_top": 0.1164,
+          "y_norm_bottom": 0.1411,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "إلى Mid شهادة حضور (Certificate of Attendance) بتطلع أوتوماتيك لما تتفرج على كل الفيديوهات المطلوبة",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              ")Certificate",
+              "of",
+              "Attendance(",
+              "Mid"
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            310.75,
+            118.26,
+            547.07,
+            139.61
+          ],
+          "y_norm_top": 0.1405,
+          "y_norm_bottom": 0.1658,
+          "method": "pymupdf+ocr(ara)",
+          "text": "وتجيب 18٠ أو أكتر في كويز كل سيشن. عدد المسجلين )ه.",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "54",
+              "80"
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            52.65,
+            141.51,
+            547.07,
+            161.92
+          ],
+          "y_norm_top": 0.1681,
+          "y_norm_bottom": 0.1923,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "كورس :Forward Deployed Engineer (FDE) 71 أسابيع. 0 ساعات في الأسبوع, Mid إلى Senior السعر 00000",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "5,000",
+              "5",
+              "6"
+            ],
+            "raw_latin_spans": [
+              "Senior",
+              "Mid",
+              "Forward",
+              "Deployed",
+              "Engineer",
+              "(FDE)"
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            465.52,
+            161.76,
+            539.7,
+            182.29
+          ],
+          "y_norm_top": 0.1921,
+          "y_norm_bottom": 0.2165,
+          "method": "pymupdf+ocr(ara)",
+          "text": "ج.م. التقديم مفتوح.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            76.84,
+            185.01,
+            547.07,
+            205.82
+          ],
+          "y_norm_top": 0.2197,
+          "y_norm_bottom": 0.2445,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "EGP ساعات أسبوعياًً السعر 0 X أسابيع 1:LLMOps: Running LLM Systems in Production كورس",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "5",
+              "6"
+            ],
+            "raw_latin_spans": [
+              "EGP",
+              "LLMOps",
+              "Running",
+              "LLM",
+              "Systems",
+              "in",
+              "Production"
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            67.08,
+            204.51,
+            547.08,
+            225.86
+          ],
+          "y_norm_top": 0.2429,
+          "y_norm_bottom": 0.2683,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "0 فيه labs أسبوعية ومشروع نهائي وشهادة. بيغطي: نشر تطبيق LLM ورا APL الاختيار بين hosted APIs و",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "hosted",
+              "APIs",
+              "API",
+              "LLM",
+              "labs"
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            65.84,
+            224.76,
+            547.07,
+            245.68
+          ],
+          "y_norm_top": 0.267,
+          "y_norm_bottom": 0.2918,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "self-hosted models, evaluation sets ال tracing وال monitoring وال alerting وتقدير وتقليل التكلفة.",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "alerting",
+              "monitoring",
+              "tracing",
+              "self-hosted",
+              "models",
+              "evaluation",
+              "sets"
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            249.03,
+            532.85,
+            276.07
+          ],
+          "y_norm_top": 0.2958,
+          "y_norm_bottom": 0.3279,
+          "method": "pymupdf",
+          "text": "The MLOps Practioner course — free, self paced, 12 lessons, cert of attendence when you finish required\nvideos + quiz >= 80 % . Instructor Aya Nasser.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            282.78,
+            446.89,
+            309.07
+          ],
+          "y_norm_top": 0.3359,
+          "y_norm_bottom": 0.3671,
+          "method": "pymupdf",
+          "text": "LLM Ops program — 6 weeks, 5 h / week, EGP 5000. Hosted vs self-hosted, eval sets,\ntracing/monitoring/alerting, cost.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            319.46,
+            336.96,
+            332.52
+          ],
+          "y_norm_top": 0.3794,
+          "y_norm_bottom": 0.395,
+          "method": "pymupdf",
+          "text": "Other courses mentioned around the community",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            337.53,
+            507.86,
+            369.55
+          ],
+          "y_norm_top": 0.4009,
+          "y_norm_bottom": 0.4389,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "AI Architecture Design — free live course by Eng. Sameh Amin, 6 live sessions. Session 6 \"RAG\nEvaluation & GPU Capacity Planning\" was published on YouTube on 08/12/2026. AI\" (سلسلة",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "AI Architecture Design",
+              "— free live course by Eng. Sameh Amin, 6 live sessions. Session 6 \"RAG",
+              "Evaluation & GPU Capacity Planning\" was published on YouTube on 08/12/2026.",
+              "AI\""
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            370.26,
+            289.61,
+            389.4
+          ],
+          "y_norm_top": 0.4398,
+          "y_norm_bottom": 0.4625,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "\"Architecture Design - Eng Sameh على يوتيوب)",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "Architecture",
+              "Design",
+              "Eng",
+              "Sameh"
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            395.28,
+            539.39,
+            421.57
+          ],
+          "y_norm_top": 0.4695,
+          "y_norm_bottom": 0.5007,
+          "method": "pymupdf",
+          "text": "Kubernetes Mastery — paid, \"coming soon\" on the academy; a \"K8s Mastery Course\" playlist exists on\nYouTube.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            431.96,
+            158.97,
+            445.02
+          ],
+          "y_norm_top": 0.5131,
+          "y_norm_bottom": 0.5286,
+          "method": "pymupdf",
+          "text": "6.3 Learning paths",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            450.03,
+            546.81,
+            520.57
+          ],
+          "y_norm_top": 0.5345,
+          "y_norm_bottom": 0.6183,
+          "method": "pymupdf",
+          "text": "MLOps Engineer path — 12 steps, all free recordings: (1) MLOps Course Guide (2) MLOps #1 From\nNotebook to Production-Ready ML Code (3) Hands-on FastAPI and backend for MLOps (4) Hands-on\nDocker (5) MLOps #2 MLflow, DVC & GitHub Actions (6) Hands-on CI/CD pipelines (7) MLOps #3 Model\nServing at Scale (8) K8s Deployment Strategies Part 1 (9) Part 2 (10) MLOps #4 Observability and Drift\nDetection (11) Prometheus & Grafana Part 1 (12) Final project submission.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            527.28,
+            432.26,
+            539.32
+          ],
+          "y_norm_top": 0.6263,
+          "y_norm_bottom": 0.6406,
+          "method": "pymupdf",
+          "text": "Kubernetes for ML path — 4 steps.   Production Python for MLOps path — 4 steps.",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "4"
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.08,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 10 / 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 11,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps MENA Knowledge Base\nroadmaps.csv",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 11,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            56.92,
+            208.97,
+            72.82
+          ],
+          "y_norm_top": 0.0676,
+          "y_norm_bottom": 0.0865,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "خرائط التعلم / Roadmaps .7",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "7. Roadmaps /"
+            ]
+          }
+        },
+        {
+          "page": 11,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            80.28,
+            508.24,
+            107.32
+          ],
+          "y_norm_top": 0.0954,
+          "y_norm_bottom": 0.1275,
+          "method": "pymupdf",
+          "text": "The community publishes open-source learning roadmaps — the homepage paragraph says \"Seven\nroadmaps\" but the roadmaps page lists 8, with 322 free resources in total.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 11,
+          "kind": "table",
+          "bbox": [
+            48.41,
+            115.0,
+            546.41,
+            250.87
+          ],
+          "y_norm_top": 0.1366,
+          "y_norm_bottom": 0.298,
+          "method": "pdfplumber+ocr",
+          "text": "",
+          "rows": [
+            [
+              "Roadmap",
+              "Level",
+              "Time",
+              "Phases",
+              "Resources"
+            ],
+            [
+              "Classical Machine Learning",
+              "Beginner → solid ML foundation",
+              "8 wks, 25-30 hrs/week",
+              "11",
+              "34"
+            ],
+            [
+              "Basic MLOps Engineer",
+              "Beginner → job-ready",
+              "6–9 months · 10–15h/wk",
+              "5",
+              "51"
+            ],
+            [
+              "DevOps to MLOps Transition",
+              "DevOps → MLOps",
+              "٠-ه شهور, ١9-٠١ ساعة",
+              "5",
+              "31"
+            ],
+            [
+              "Deep Learning, NLP, CV and Generative AI",
+              "Intermediate → Advanced",
+              "~8 mo, 2h/day (≈14 h/wk)",
+              "22",
+              "88"
+            ]
+          ],
+          "meta": {
+            "table_index": 0,
+            "cell_raw_digits": {
+              "3,2": [
+                "15",
+                "10",
+                "5",
+                "3"
+              ]
+            }
+          }
+        },
+        {
+          "page": 11,
+          "kind": "text",
+          "bbox": [
+            487.32,
+            591.92,
+            547.08,
+            601.0
+          ],
+          "y_norm_top": 0.7031,
+          "y_norm_bottom": 0.7138,
+          "method": "pymupdf",
+          "text": "(table continues)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 11,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.07,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 11 / 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 12,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps MENA Knowledge Base\nroadmaps.csv",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 12,
+          "kind": "table",
+          "bbox": [
+            48.41,
+            51.5,
+            546.41,
+            169.12
+          ],
+          "y_norm_top": 0.0612,
+          "y_norm_bottom": 0.2009,
+          "method": "pdfplumber",
+          "text": "",
+          "rows": [
+            [
+              "Roadmap (cont.)",
+              "Time",
+              "Level",
+              "Res.",
+              "Phases"
+            ],
+            [
+              "AI Architecture & Design Patterns",
+              "4 months, 5–6 hrs/week",
+              "Intermediate → Advanced",
+              "6",
+              "6"
+            ],
+            [
+              "GPU Utilization",
+              "6 months · 10-15 h/w",
+              "Intermediate → Senior",
+              "19",
+              "5"
+            ],
+            [
+              "AWS Certified AI Practitioner (AIF- C01)",
+              "8 weeks, 6–8 h/week",
+              "Beginner → Exam-ready",
+              "8",
+              "4"
+            ],
+            [
+              "MLOps Roadmap for Seniors",
+              "Ongoing — pick 2–3 specialisations",
+              "Mid → Senior",
+              "85",
+              "7"
+            ]
+          ],
+          "meta": {
+            "table_index": 0
+          }
+        },
+        {
+          "page": 12,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            175.67,
+            457.07,
+            184.75
+          ],
+          "y_norm_top": 0.2087,
+          "y_norm_bottom": 0.2194,
+          "method": "pymupdf",
+          "text": "!! column order changed on this page (Resources before Phases). Total resources: 34+51+31+88+6+19+8+85 = 322.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 12,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            194.21,
+            369.31,
+            207.27
+          ],
+          "y_norm_top": 0.2307,
+          "y_norm_bottom": 0.2462,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "Which roadmap should I start with? / بأنيي isi roadmap?",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "Which roadmap should I start with? /",
+              "roadmap"
+            ]
+          }
+        },
+        {
+          "page": 12,
+          "kind": "text",
+          "bbox": [
+            68.0,
+            212.01,
+            547.07,
+            232.45
+          ],
+          "y_norm_top": 0.2518,
+          "y_norm_bottom": 0.2761,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "لو جديد في المجال: Basic MLOps Engineer Roadmap (حوالي 9-7 شهور, 19-٠١ ساعة في الأسبوع) — أول",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "15",
+              "10",
+              "9",
+              "6"
+            ],
+            "raw_latin_spans": [
+              "Basic",
+              "MLOps",
+              "Engineer",
+              "Roadmap"
+            ]
+          }
+        },
+        {
+          "page": 12,
+          "kind": "text",
+          "bbox": [
+            76.28,
+            231.51,
+            547.07,
+            251.95
+          ],
+          "y_norm_top": 0.275,
+          "y_norm_bottom": 0.2993,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "backend: أو platform أو SRE أو DevOps لو شغال .GitHub Actions و MLflow و guides: Docker",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "backend",
+              "platform",
+              "SRE",
+              "DevOps",
+              "GitHub",
+              "Actions",
+              "MLflow",
+              "guides",
+              "Docker"
+            ]
+          }
+        },
+        {
+          "page": 12,
+          "kind": "text",
+          "bbox": [
+            81.75,
+            251.76,
+            547.08,
+            272.2
+          ],
+          "y_norm_top": 0.299,
+          "y_norm_bottom": 0.3233,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "ML لو أنت Airflow و MLflow و guides: DVC شهور) — أول ه١( DevOps to MLOps Transition",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "5",
+              "3"
+            ],
+            "raw_latin_spans": [
+              "ML",
+              "Airflow",
+              "MLflow",
+              "guides",
+              "DVC",
+              "DevOps",
+              "to",
+              "MLOps",
+              "Transition"
+            ]
+          }
+        },
+        {
+          "page": 12,
+          "kind": "text",
+          "bbox": [
+            75.35,
+            271.26,
+            547.07,
+            292.07
+          ],
+          "y_norm_top": 0.3222,
+          "y_norm_bottom": 0.3469,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "guides: تخصصات — أول ٠-٠ واختار MLOps Roadmap for Seniors :(junior/mid) شغال engineer",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "3",
+              "2"
+            ],
+            "raw_latin_spans": [
+              "guides",
+              "MLOps",
+              "Roadmap",
+              "for",
+              "Seniors",
+              ")junior/mid(",
+              "engineer"
+            ]
+          }
+        },
+        {
+          "page": 12,
+          "kind": "text",
+          "bbox": [
+            378.27,
+            290.76,
+            547.08,
+            306.54
+          ],
+          "y_norm_top": 0.3453,
+          "y_norm_bottom": 0.3641,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": ".LangGraph و Langfuse و VLLM",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "LangGraph",
+              "Langfuse",
+              "vLLM"
+            ]
+          }
+        },
+        {
+          "page": 12,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            315.78,
+            542.65,
+            357.07
+          ],
+          "y_norm_top": 0.3751,
+          "y_norm_bottom": 0.4241,
+          "method": "pymupdf",
+          "text": "Released: Basic MLOps Engineer in June 2026; DevOps→MLOps and Seniors in July 2026; Classical ML,\nDeep Learning/NLP/CV/GenAI, AI Architecture & Design Patterns, GPU Utilization and AWS AIF-C01 in\nOctober 2026. The academy mirrors 3 of them (Basic MLOps Engineer, DevOps to MLOps, Seniors).",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 12,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            367.46,
+            136.19,
+            380.52
+          ],
+          "y_norm_top": 0.4365,
+          "y_norm_bottom": 0.452,
+          "method": "pymupdf",
+          "text": "Student guides",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 12,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            384.78,
+            537.9,
+            441.07
+          ],
+          "y_norm_top": 0.457,
+          "y_norm_bottom": 0.5239,
+          "method": "pymupdf",
+          "text": "Tool-by-tool guides at three levels — \"guides for 89 tools\". October 2026 alone added 80 student guides\n(agents & LLM apps, training, serving, vector search, data & pipelines, monitoring & evaluation, ML\nplatforms, infra & DevOps, security). Sept 2026: Evidently, Langfuse, RAGAS, Airflow, ClearML, Docker,\nDVC, MLflow, GitHub Actions. Aug 2026: articles \"Tokenization\" and \"Introduction to LLMs\".",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 12,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            447.03,
+            282.66,
+            459.07
+          ],
+          "y_norm_top": 0.531,
+          "y_norm_bottom": 0.5453,
+          "method": "pymupdf",
+          "text": "Contribute: write a guide, give a talk, or fix a page.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 12,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.08,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 12 / 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 13,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOPS-MENA KB\nv3 FINAL (final_v2).docx",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 13,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            56.92,
+            160.04,
+            72.82
+          ],
+          "y_norm_top": 0.0676,
+          "y_norm_bottom": 0.0865,
+          "method": "pymupdf",
+          "text": "8. Live sessions",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 13,
+          "kind": "text",
+          "bbox": [
+            54.6,
+            90.69,
+            515.54,
+            118.57
+          ],
+          "y_norm_top": 0.1077,
+          "y_norm_bottom": 0.1408,
+          "method": "pymupdf",
+          "text": "\"Upcoming sessions\" — schedule as published in August 2026 (last edited\n05/08/2026)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 13,
+          "kind": "text",
+          "bbox": [
+            60.85,
+            90.73,
+            108.44,
+            104.04
+          ],
+          "y_norm_top": 0.1078,
+          "y_norm_bottom": 0.1236,
+          "method": "pymupdf",
+          "text": "ARCHIVED",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 13,
+          "kind": "text",
+          "bbox": [
+            80.1,
+            125.28,
+            532.45,
+            213.07
+          ],
+          "y_norm_top": 0.1488,
+          "y_norm_bottom": 0.2531,
+          "method": "pymupdf",
+          "text": "UPCOMING — The On-Prem MLOps Playbook — 6 Aug 2026 — Mohamed Rashad & Aya Nasser\nSalama\nUPCOMING — Docker Deep Dive — 22/08/2026 — Mahmoud Sharif & Aya\nUPCOMING — Hands-on CI/CD and GitHub Actions — 29-08-2026 — Abdallah Elmalawany &\nAya\nUPCOMING — Hands-on FastAPI — Sept 12th — Mohamed Samy & Aya",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 13,
+          "kind": "text",
+          "bbox": [
+            54.6,
+            219.17,
+            270.18,
+            228.25
+          ],
+          "y_norm_top": 0.2603,
+          "y_norm_bottom": 0.2711,
+          "method": "pymupdf",
+          "text": "(all of these took place; they are now recordings — see below)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 13,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            248.21,
+            500.63,
+            261.27
+          ],
+          "y_norm_top": 0.2948,
+          "y_norm_bottom": 0.3103,
+          "method": "pymupdf",
+          "text": "Current: recordings library (academy) — no live session scheduled right now",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 13,
+          "kind": "table",
+          "bbox": [
+            48.37,
+            266.75,
+            546.4,
+            534.37
+          ],
+          "y_norm_top": 0.3168,
+          "y_norm_bottom": 0.6347,
+          "method": "pdfplumber+ocr",
+          "text": "",
+          "rows": [
+            [
+              "Title",
+              "Date",
+              "Duration",
+              "Speaker(s)"
+            ],
+            [
+              "uv for Legacy Python Code and Security",
+              "28 Sep 2026",
+              "25 min",
+              "—"
+            ],
+            [
+              "Ruff: Python Linting, Formatting & CI Automation",
+              "28/09/2026",
+              "45 min",
+              "—"
+            ],
+            [
+              "Prometheus & Grafana Monitoring Stack, Part 1",
+              "2026-09-20",
+              "1 h 30 min",
+              "—"
+            ],
+            [
+              "Redis for Semantic Caching",
+              "20 Sept",
+              "35 min",
+              "Omar Khalil"
+            ],
+            [
+              "Hands-on FastAPI and Backend for MLOps",
+              "12 Sep 2026",
+              "3h50",
+              "Mohamed Samy, Aya Nasser Salama"
+            ],
+            [
+              "K8s Deployment Strategies Part 2 (Canary, A/B, Shadow)",
+              "10.09.2026",
+              "25 min",
+              "—"
+            ],
+            [
+              "K8s Deployment Strategies Part 1 (Recreate, Rolling, Blue-Green)",
+              "09/09/2026",
+              "45 min",
+              "—"
+            ],
+            [
+              "Hands-on CI/CD and GitHub Actions",
+              "Aug 29, 2026",
+              "185 min",
+              "Abdallah Elmalawany, Aya Nasser Salama"
+            ],
+            [
+              "Docker Deep Dive",
+              "٠ أغسطير 71",
+              "3 h 5 min",
+              "Mahmoud Sharif, Aya Nasser Salama"
+            ],
+            [
+              "The On-Prem MLOps Playbook",
+              "6/8/2026",
+              "1h25m",
+              "Mohamed Rashad, Aya Nasser Salama"
+            ]
+          ],
+          "meta": {
+            "table_index": 0,
+            "cell_raw_digits": {
+              "9,1": [
+                "22",
+                "2026"
+              ]
+            }
+          }
+        },
+        {
+          "page": 13,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            540.78,
+            501.92,
+            552.82
+          ],
+          "y_norm_top": 0.6423,
+          "y_norm_bottom": 0.6566,
+          "method": "pymupdf",
+          "text": "Website \"What's new\" Oct 2026 also lists a live session \"Introduction to LLM Inference Engines\".",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 13,
+          "kind": "text",
+          "bbox": [
+            69.51,
+            558.51,
+            547.07,
+            579.86
+          ],
+          "y_norm_top": 0.6634,
+          "y_norm_bottom": 0.6887,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "مدة التسجيلات (FAQ) أول سيشن في الكورس بتفضل على يوتيوب على طول؛ باقي السيشنز بتتشال بعد A ساعة من",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "48"
+            ],
+            "raw_latin_spans": [
+              "FAQ("
+            ]
+          }
+        },
+        {
+          "page": 13,
+          "kind": "text",
+          "bbox": [
+            205.58,
+            578.01,
+            547.08,
+            598.54
+          ],
+          "y_norm_top": 0.6865,
+          "y_norm_bottom": 0.7109,
+          "method": "pymupdf+ocr(ara)",
+          "text": "عرضها -- فاحضر لايف لو تقدر. فورم الحضور بيفضل مفتوح لحد ما الكورس يخلص.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 13,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.08,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 13 / 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 14,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps MENA Knowledge Base\nyoutube_scrape.json → pasted",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 14,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            56.92,
+            401.64,
+            88.57
+          ],
+          "y_norm_top": 0.0676,
+          "y_norm_bottom": 0.1052,
+          "method": "pymupdf",
+          "text": "9. YouTube channel — MLOps MENA Community\n(@MLOpsMENACommunity)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 14,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            94.26,
+            527.6,
+            115.61
+          ],
+          "y_norm_top": 0.112,
+          "y_norm_bottom": 0.1373,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "Subscribers: 3.52K )3,520( ٠ Videos: 108 ٠ checked 9 Dec 2026. .) +A وعدد الفيديوهات wai المشتركين حوالي م",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "108",
+              "3.5"
+            ],
+            "raw_latin_spans": [
+              "Subscribers: 3.52K (≈3,520) · Videos: 108 ·",
+              "checked 9 Dec 2026"
+            ]
+          }
+        },
+        {
+          "page": 14,
+          "kind": "text",
+          "bbox": [
+            54.07,
+            120.95,
+            73.72,
+            132.31
+          ],
+          "y_norm_top": 0.1437,
+          "y_norm_bottom": 0.1571,
+          "method": "pymupdf",
+          "text": "OLD",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 14,
+          "kind": "text",
+          "bbox": [
+            80.02,
+            122.32,
+            315.5,
+            131.41
+          ],
+          "y_norm_top": 0.1453,
+          "y_norm_bottom": 0.1561,
+          "method": "pymupdf",
+          "text": "homepage block (still live): \"YouTube views 4K+ · subscribers 1K\".",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 14,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            143.21,
+            158.3,
+            156.27
+          ],
+          "y_norm_top": 0.1701,
+          "y_norm_bottom": 0.1856,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "قوائم التشغيل / Playlists",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "Playlists /"
+            ]
+          }
+        },
+        {
+          "page": 14,
+          "kind": "table",
+          "bbox": [
+            48.39,
+            163.0,
+            546.39,
+            349.87
+          ],
+          "y_norm_top": 0.1936,
+          "y_norm_bottom": 0.4156,
+          "method": "pdfplumber+ocr",
+          "text": "",
+          "rows": [
+            [
+              "Playlist",
+              "approx. videos"
+            ],
+            [
+              "Designing Machine Learning Systems بالعربي | Book Club — Chip Huyen",
+              "~11"
+            ],
+            [
+              "MLOps LLMOps Concepts",
+              "~35"
+            ],
+            [
+              "MLOps MENA | Paper Club",
+              "3"
+            ],
+            [
+              "K8s Mastery Course",
+              "3"
+            ],
+            [
+              "MLOps Interview Questions (with answers)",
+              "6"
+            ],
+            [
+              "AI Architecture Design - Eng Sameh",
+              "6"
+            ],
+            [
+              "MLOps MENA | Industry Sessions",
+              "2"
+            ],
+            [
+              "Community Participation - AI Concepts and Theory / - AI Projects",
+              "6 / 3"
+            ],
+            [
+              "AI Engineering concepts",
+              "3"
+            ],
+            [
+              "The MLOps Practitioner Course",
+              "n/a"
+            ]
+          ],
+          "meta": {
+            "table_index": 0
+          }
+        },
+        {
+          "page": 14,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            358.46,
+            176.08,
+            371.52
+          ],
+          "y_norm_top": 0.4258,
+          "y_norm_bottom": 0.4413,
+          "method": "pymupdf",
+          "text": "Notable recent videos",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 14,
+          "kind": "text",
+          "bbox": [
+            73.69,
+            376.53,
+            539.71,
+            495.82
+          ],
+          "y_norm_top": 0.4472,
+          "y_norm_bottom": 0.5889,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "Session 4 RAG Chatbot System Design: Ingestion, Chunking, Vector DB & Guardrails — ~1.1K views\nBook Club 000 — How to read a technical book — 1,124 views\n\nSession 5 RAG Chatbot Deployment View: Perspectives, Groq LLMs, Chat History & Context\nEngineering — ~0.77k views\n\nPaper Club #2 | Attention Is All You Need (Part 1) — 07لا مشاهدة\n\n200 OK, Wrong Answer: Why ML Models Fail Silently — MLOps LLMOps Concepts ٠ 54 01/10\nSession 6 RAG Evaluation & GPU Capacity Planning (AI Architecture Design, Eng. Sameh Amin) —\nDec 8th 2026",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "753"
+            ],
+            "raw_latin_spans": [
+              "Session 4 RAG Chatbot System Design: Ingestion, Chunking, Vector DB & Guardrails — ~1.1K views",
+              "Book Club 000 – How to read a technical book — 1,124 views",
+              "Session 5 RAG Chatbot Deployment View: Perspectives, Groq LLMs, Chat History & Context",
+              "Engineering — ~0.77k views",
+              "Paper Club #2 | Attention Is All You Need (Part 1) —",
+              "200 OK, Wrong Answer: Why ML Models Fail Silently — MLOps LLMOps Concepts · S4 01/10",
+              "Session 6 RAG Evaluation & GPU Capacity Planning (AI Architecture Design, Eng. Sameh Amin) —",
+              "Dec 8th 2026"
+            ]
+          }
+        },
+        {
+          "page": 14,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            501.78,
+            536.68,
+            528.07
+          ],
+          "y_norm_top": 0.596,
+          "y_norm_bottom": 0.6272,
+          "method": "pymupdf",
+          "text": "Series naming: \"MLOps LLMOps Concepts · S<season> <ep>/<total>\" — season 4 running in December\n2026. Also \"Kubernetes Mastery 04/5\".",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 14,
+          "kind": "text",
+          "bbox": [
+            58.96,
+            533.76,
+            547.07,
+            555.11
+          ],
+          "y_norm_top": 0.634,
+          "y_norm_bottom": 0.6593,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "وصف القناة: معظم المهندسين بيعرفوا يدرّبوا موديل, بس قليل جداً اللي بيعرف ينشره aba في ال production إحنا",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "production"
+            ]
+          }
+        },
+        {
+          "page": 14,
+          "kind": "text",
+          "bbox": [
+            435.09,
+            553.26,
+            547.07,
+            575.01
+          ],
+          "y_norm_top": 0.6571,
+          "y_norm_bottom": 0.683,
+          "method": "pymupdf+ocr(ara)",
+          "text": "موجودين عشان الفجوة دي.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 14,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.08,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 14 / 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 15,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps MENA Knowledge Base\nclubs.docx",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 15,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            56.92,
+            413.15,
+            72.82
+          ],
+          "y_norm_top": 0.0676,
+          "y_norm_bottom": 0.0865,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "نادي الكتاب ونادي الأوراق البحثية / Book Club & Paper Club .10",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "10. Book Club & Paper Club /"
+            ]
+          }
+        },
+        {
+          "page": 15,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            82.46,
+            109.09,
+            95.52
+          ],
+          "y_norm_top": 0.0979,
+          "y_norm_bottom": 0.1135,
+          "method": "pymupdf",
+          "text": "Book Club",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 15,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            100.53,
+            517.96,
+            134.2
+          ],
+          "y_norm_top": 0.1194,
+          "y_norm_bottom": 0.1594,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "The MLOps MENA Book Club reads \"Designing Machine Learning Systems\" by Chip Huyen\n(O'Reilly, 2022). النقاش بالعربي (مصري) مع المصطلحات بالإنجليزي. والمقدّم م. أحمد عبدالعال. Presenter: Eng.",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "The MLOps MENA Book Club reads",
+              "\"Designing Machine Learning Systems\" by Chip Huyen",
+              "(O'Reilly, 2022).",
+              "Presenter: Eng."
+            ]
+          }
+        },
+        {
+          "page": 15,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            134.28,
+            128.42,
+            146.32
+          ],
+          "y_norm_top": 0.1595,
+          "y_norm_bottom": 0.1738,
+          "method": "pymupdf",
+          "text": "Ahmed Abdelaal.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 15,
+          "kind": "table",
+          "bbox": [
+            48.39,
+            154.25,
+            546.39,
+            351.37
+          ],
+          "y_norm_top": 0.1832,
+          "y_norm_bottom": 0.4173,
+          "method": "pdfplumber+ocr",
+          "text": "",
+          "rows": [
+            [
+              "Ep.",
+              "Topic",
+              "Published"
+            ],
+            [
+              "000",
+              "إزاي تقر كتاب تقني؟ قبل وأثناء وبعد القراءة",
+              "10/11/2026"
+            ],
+            [
+              "001",
+              "Why was this book written? The history of AI",
+              "—"
+            ],
+            [
+              "002",
+              "Who is Chip Huyen? And why you should read DMLS",
+              "—"
+            ],
+            [
+              "003",
+              "The Model Is Not the System: MLOps and ML System Design",
+              "—"
+            ],
+            [
+              "004",
+              "Does your problem actually need ML?",
+              "—"
+            ],
+            [
+              "005",
+              "When is ML worth it… and when is it a waste?",
+              "—"
+            ],
+            [
+              "006",
+              "How do companies actually make money from ML?",
+              "—"
+            ],
+            [
+              "007",
+              "Research ولا Production - آخر جزء في الشابتر الأول",
+              "2026-12-04"
+            ],
+            [
+              "008",
+              "Business Objectives vs ML Objectives — Chapter 2, part 1",
+              "7١71 ديسمبر /"
+            ]
+          ],
+          "meta": {
+            "table_index": 0,
+            "cell_raw_digits": {
+              "9,2": [
+                "2026",
+                "8"
+              ]
+            }
+          }
+        },
+        {
+          "page": 15,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            356.76,
+            387.12,
+            378.11
+          ],
+          "y_norm_top": 0.4237,
+          "y_norm_bottom": 0.4491,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "Fixed weekly day / time: not announced publicly. ميعاد ثابت: غير معلن.",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "Fixed weekly day / time:",
+              "not announced publicly"
+            ]
+          }
+        },
+        {
+          "page": 15,
+          "kind": "image_ocr",
+          "bbox": [
+            46.6,
+            378.1,
+            549.08,
+            540.87
+          ],
+          "y_norm_top": 0.4491,
+          "y_norm_bottom": 0.6424,
+          "method": "image_ocr",
+          "text": "Paper Club (scan)\n\nPaper Club #1 — KRAG: an AI agent that bui- 148 data pipe- lines automatically\nfrom natural lang- uage. Paper pub- lished March 2026 (Cisco + a university in\nTexas). Presented by Eng. Omar Abdel Hamid, core tearn member. Pub- lished 26 Oct\n2026 ٠+ ~31 rnin.\n\nPaper Club #2 — \"Attention Is A|l You Need\" (Part 1) — Google, 2017, arXiv\n1706.03762 — from linguis- tics to the atten- tion mechanism. Presented by Eng.\nAhmed Abdelaa|. Published YA/))/Y:Y%1 - 2 h 53 min ||\n\nWho leads the Paper Club? — not stated. (Research lead owns \"the papers the\ncomrnunity reads\") ~",
+          "rows": [],
+          "meta": {
+            "xref": 69,
+            "image_index": 0,
+            "width": 2088,
+            "height": 660
+          }
+        },
+        {
+          "page": 15,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.07,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 15 of 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps Mena KB\nv3 FINAL (final_v2).docx",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            56.92,
+            182.8,
+            72.82
+          ],
+          "y_norm_top": 0.0676,
+          "y_norm_bottom": 0.0865,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "الأسئلة الشائعة / FAQ .11",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "11. FAQ /"
+            ]
+          }
+        },
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            80.28,
+            540.55,
+            121.57
+          ],
+          "y_norm_top": 0.0954,
+          "y_norm_bottom": 0.1444,
+          "method": "pymupdf",
+          "text": "A: Yes. Sessions, roadmaps, articles, guides and community support are free. Paid company services fund\nthe free side.\nQ: Is MLOps MENA free?",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            128.28,
+            524.03,
+            183.82
+          ],
+          "y_norm_top": 0.1524,
+          "y_norm_bottom": 0.2183,
+          "method": "pymupdf",
+          "text": "Q: Do I need an ML background?\nA: Not for the community or the roadmaps. The Basic MLOps Engineer Roadmap starts from\nprogramming fundamentals. The MLOps Practitioner course expects basic Python and a model you've\ntrained before.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            261.9,
+            189.51,
+            543.06,
+            210.86
+          ],
+          "y_norm_top": 0.2251,
+          "y_norm_bottom": 0.2505,
+          "method": "pymupdf+ocr(ara)",
+          "text": "ج: أول سيشن بتفضل على يوتيوب دايماً. والباقي بيتشال بعد 98 ساعة.",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "48"
+            ]
+          }
+        },
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            401.73,
+            208.87,
+            547.07,
+            229.39
+          ],
+          "y_norm_top": 0.2481,
+          "y_norm_bottom": 0.2725,
+          "method": "pymupdf+ocr(ara)",
+          "text": "س: هل التسجيلات بتفضل متاحة؟",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            234.03,
+            530.12,
+            275.32
+          ],
+          "y_norm_top": 0.278,
+          "y_norm_bottom": 0.327,
+          "method": "pymupdf",
+          "text": "Q: Which roadmap should I start with?\nA: Can researchers get help? — Yes, with reproducibility, tooling and engineering for publishable work;\nbring the problem to the community channels.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            282.03,
+            528.92,
+            323.32
+          ],
+          "y_norm_top": 0.335,
+          "y_norm_bottom": 0.384,
+          "method": "pymupdf",
+          "text": "Q: Can researchers get help?\nA: New to the field → Basic MLOps Engineer. DevOps/SRE/platform → DevOps to MLOps Transition.\nAlready in MLOps → the Seniors roadmap.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            330.03,
+            470.94,
+            356.32
+          ],
+          "y_norm_top": 0.392,
+          "y_norm_bottom": 0.4232,
+          "method": "pymupdf",
+          "text": "A: Until the course fully ends. Course material also stays available and is resent for review.\nQ: How long does the attendance form stay open?",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            324.23,
+            361.87,
+            547.07,
+            382.34
+          ],
+          "y_norm_top": 0.4298,
+          "y_norm_bottom": 0.4541,
+          "method": "pymupdf+ocr(ara)",
+          "text": "س: طبيعي أحس إني تايه وبسمع مصطلحات جديدة؟",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            80.07,
+            381.51,
+            543.06,
+            402.04
+          ],
+          "y_norm_top": 0.4531,
+          "y_norm_bottom": 0.4775,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "ج: أيوه, ده طبيعي وعلامة oli] بتتقدم. اكتب كل مصطلح, ودوّر على crash course على يوتيوب, أو 1381 ال docs",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "docs",
+              "crash",
+              "course"
+            ]
+          }
+        },
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            442.17,
+            401.76,
+            547.07,
+            422.29
+          ],
+          "y_norm_top": 0.4772,
+          "y_norm_bottom": 0.5016,
+          "method": "pymupdf+ocr(ara)",
+          "text": "الرسمية, أو اسأل المجتمع.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            426.03,
+            538.46,
+            467.32
+          ],
+          "y_norm_top": 0.506,
+          "y_norm_bottom": 0.5551,
+          "method": "pymupdf",
+          "text": "Q: How do I get a certificate for the MLOps Practitioner course?\nA: Watch all required videos to the end (or mark complete) and score at least 80 % on every session quiz.\nIssued automatically. Verify at academy.mlopsmena.com/en/verify-certificate.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            473.01,
+            471.02,
+            494.36
+          ],
+          "y_norm_top": 0.5618,
+          "y_norm_bottom": 0.5872,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "Q: How fast is payment verified? A: usually 1-2 business days. من يوم ليومين عمل. Bale",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "Q: How fast is payment verified?",
+              "usually 1–2 business days."
+            ]
+          }
+        },
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            497.28,
+            435.96,
+            538.57
+          ],
+          "y_norm_top": 0.5907,
+          "y_norm_bottom": 0.6397,
+          "method": "pymupdf",
+          "text": "Q: Where do I ask about booking or courses? A: contact the Academy\n(academy.mlopsmena.com/en/contact). Anything else: the community channels or\nhello@mlopsmena.com.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            545.42,
+            301.96,
+            554.5
+          ],
+          "y_norm_top": 0.6478,
+          "y_norm_bottom": 0.6586,
+          "method": "pymupdf",
+          "text": "[editor: Q/A order got mixed during copy-paste — fix before publishing]",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 16,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.08,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 17 / 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps MENA Knowledge Base\npolicies.html (copy)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            56.92,
+            298.7,
+            72.82
+          ],
+          "y_norm_top": 0.0676,
+          "y_norm_bottom": 0.0865,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "12. Policies — Refunds (سياسة الاسترداد)",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "12. Policies — Refunds ("
+            ]
+          }
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            80.28,
+            534.77,
+            121.57
+          ],
+          "y_norm_top": 0.0954,
+          "y_norm_bottom": 0.1444,
+          "method": "pymupdf",
+          "text": "Paid courses. Full refund any time before the course starts. After the start: full refund if you cancel\nwithin 7 days of the first session (self-paced courses: within 7 days of enrolment), provided no certificate\nhas been issued for that course. After that: no refund. No fees deducted.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            128.28,
+            529.04,
+            154.57
+          ],
+          "y_norm_top": 0.1524,
+          "y_norm_bottom": 0.1836,
+          "method": "pymupdf",
+          "text": "Free courses: nothing to refund; you can withdraw to free your seat. If the academy cancels a course, or\nmoves its start by more than 14 days and the new date doesn't suit you → full refund.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            161.28,
+            546.11,
+            188.32
+          ],
+          "y_norm_top": 0.1916,
+          "y_norm_bottom": 0.2237,
+          "method": "pymupdf",
+          "text": "Consultations: cancel at least 24 hours before the call for a full refund, or move it once to another open slot\nwith the same expert. Later cancellations and missed calls are not refunded.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            194.28,
+            520.12,
+            221.32
+          ],
+          "y_norm_top": 0.2308,
+          "y_norm_bottom": 0.2629,
+          "method": "pymupdf",
+          "text": "Refunds go back to the original payment method (card, InstaPay, mobile wallet) within 14 days of the\nrequest.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            231.71,
+            372.26,
+            244.77
+          ],
+          "y_norm_top": 0.2752,
+          "y_norm_bottom": 0.2907,
+          "method": "pymupdf",
+          "text": "12. Policies — Refunds (pasted again from Arabic page)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            60.91,
+            248.01,
+            547.07,
+            269.76
+          ],
+          "y_norm_top": 0.2946,
+          "y_norm_bottom": 0.3204,
+          "method": "pymupdf+ocr(ara)",
+          "text": "الكورسات المدفوعة: استرداد كامل في أي وقت قبل بداية الكورس. بعد البداية: استرداد كامل لو لغيت خلال ١ أيام من أول",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "7"
+            ]
+          }
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            60.01,
+            268.26,
+            547.07,
+            290.01
+          ],
+          "y_norm_top": 0.3186,
+          "y_norm_bottom": 0.3445,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "سيشن (وللكورسات 561708060: خلال all V من التسجيل) بشرط ما تكونش الشهادة اتصدرت. بعد كده مفيش ls yal",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "7"
+            ],
+            "raw_latin_spans": [
+              "self-paced"
+            ]
+          }
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            50.75,
+            287.76,
+            547.08,
+            309.51
+          ],
+          "y_norm_top": 0.3418,
+          "y_norm_bottom": 0.3676,
+          "method": "pymupdf+ocr(ara)",
+          "text": "ومن غير أي رسوم. لو الأكاديمية لغت الكورس أو أجّلته أكتر من 16 يوم: استرداد كامل. الاستشارات: الإلغاء قبل 14 ساعة على",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "24",
+              "14"
+            ]
+          }
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            524.19,
+            307.26,
+            547.07,
+            325.46
+          ],
+          "y_norm_top": 0.3649,
+          "y_norm_bottom": 0.3866,
+          "method": "pymupdf+ocr(ara)",
+          "text": "الأقل.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            335.96,
+            212.53,
+            349.02
+          ],
+          "y_norm_top": 0.399,
+          "y_norm_bottom": 0.4146,
+          "method": "pymupdf",
+          "text": "Code of conduct (summary)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            73.69,
+            354.03,
+            496.06,
+            395.32
+          ],
+          "y_norm_top": 0.4205,
+          "y_norm_bottom": 0.4695,
+          "method": "pymupdf",
+          "text": "Respect everyone in Arabic and English — disagree with ideas, not people. No harassment,\ndiscrimination, hate speech, sexual content, threats or personal attacks.\nStay on topic; mute your mic unless speaking; ask in chat / Q&A.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            73.69,
+            399.78,
+            537.53,
+            501.07
+          ],
+          "y_norm_top": 0.4748,
+          "y_norm_bottom": 0.5952,
+          "method": "pymupdf",
+          "text": "No advertising, recruiting or self-promotion without the organisers' permission.\nQuizzes and certificate submissions must be your own; undisclosed AI-generated work can cost you\nthe certificate.\nDon't record, screenshot or share others' personal info without consent; don't share session links or\npaid content outside the course.\nReport via the contact page or privately to an organiser; consequences may include a warning or\nremoval.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            510.71,
+            130.48,
+            523.77
+          ],
+          "y_norm_top": 0.6066,
+          "y_norm_bottom": 0.6221,
+          "method": "pymupdf",
+          "text": "Consultations",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            528.78,
+            539.16,
+            563.36
+          ],
+          "y_norm_top": 0.6281,
+          "y_norm_bottom": 0.6691,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "1:1 calls with senior engineers (architecture reviews, career questions, second opinions). Pay by InstaPay\nor mobile wallet — upload screenshot — book after verification. حا ليا مفيش خبراء متاحين للحجز. Prices: not",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "1:1 calls with senior engineers (architecture reviews, career questions, second opinions). Pay by InstaPay",
+              "or mobile wallet",
+              "upload screenshot",
+              "book after verification.",
+              "Prices: not"
+            ]
+          }
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            563.28,
+            415.37,
+            575.32
+          ],
+          "y_norm_top": 0.669,
+          "y_norm_bottom": 0.6833,
+          "method": "pymupdf",
+          "text": "published. Separately: one-to-one mentorship is free for community members.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 17,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.08,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 16 / 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 18,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.08,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps MENA Knowledge Base\nmisc.txt",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 18,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            56.92,
+            333.21,
+            72.82
+          ],
+          "y_norm_top": 0.0676,
+          "y_norm_bottom": 0.0865,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "13. Services for companies (الخدمات للشركات)",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "13. Services for companies ("
+            ]
+          }
+        },
+        {
+          "page": 18,
+          "kind": "text",
+          "bbox": [
+            73.69,
+            80.28,
+            543.57,
+            196.57
+          ],
+          "y_norm_top": 0.0954,
+          "y_norm_bottom": 0.2335,
+          "method": "pymupdf",
+          "text": "Talent outsourcing — vetted AI, MLOps, DevOps and software engineers embedded in your team;\nweekly quality tracking; replacements if a match fails.\nTraining — MLOps and GenAI (RAG and agentic systems) tracks on your stack; live lab-based\ncohorts; on-site in Egypt or remote across the region.\nSoftware project delivery — architecture through production, handover docs, CI/CD, runbooks;\nfixed-scope or dedicated team.\nMLOps consultation — maturity reviews, architecture, cost & performance reviews, hiring\nsupport.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 18,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            202.53,
+            536.8,
+            228.82
+          ],
+          "y_norm_top": 0.2406,
+          "y_norm_bottom": 0.2718,
+          "method": "pymupdf",
+          "text": "Prices: none published; a proposal (named engineers, scope, price) follows an initial call. No open-ended\nretainers.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 18,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            242.17,
+            146.37,
+            258.07
+          ],
+          "y_norm_top": 0.2876,
+          "y_norm_bottom": 0.3065,
+          "method": "pymupdf",
+          "text": "14. Upcoming",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 18,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            263.76,
+            533.85,
+            282.55
+          ],
+          "y_norm_top": 0.3133,
+          "y_norm_bottom": 0.3356,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "Capstone submission deadline: Sunday 13 December, 7:00 pm Cairo time V ديسمبن, الساعة ١“ (الأحد",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "7",
+              "13"
+            ],
+            "raw_latin_spans": [
+              "Capstone submission deadline:",
+              "Sunday 13 December, 7:00 pm Cairo time"
+            ]
+          }
+        },
+        {
+          "page": 18,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            284.01,
+            327.65,
+            304.54
+          ],
+          "y_norm_top": 0.3373,
+          "y_norm_bottom": 0.3617,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "homepage banner, course not named. — مساءً بتوقيت القاهرة)",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "— homepage banner, course not named."
+            ]
+          }
+        },
+        {
+          "page": 18,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            308.28,
+            537.73,
+            320.32
+          ],
+          "y_norm_top": 0.3662,
+          "y_norm_bottom": 0.3805,
+          "method": "pymupdf",
+          "text": "GDG Assiut offline workshop by MLOps MENA: 10/12/2026 (also seen as 12-10-2026 and \"Dec 10th\") at",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 18,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            322.26,
+            526.08,
+            343.09
+          ],
+          "y_norm_top": 0.3828,
+          "y_norm_bottom": 0.4075,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "Badr University in Assiut. ديسمبر في جامعة بدر بأسيوط. ٠١ ورشة أسيوط يوم Final project: a RAG assistant",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "10"
+            ],
+            "raw_latin_spans": [
+              "Badr University in Assiut.",
+              "Final project: a RAG assistant"
+            ]
+          }
+        },
+        {
+          "page": 18,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            342.78,
+            401.41,
+            354.82
+          ],
+          "y_norm_top": 0.4071,
+          "y_norm_bottom": 0.4214,
+          "method": "pymupdf",
+          "text": "about MLOps MENA, deployed as a Telegram bot and/or a website chatbot.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 18,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            368.17,
+            127.03,
+            384.07
+          ],
+          "y_norm_top": 0.4373,
+          "y_norm_bottom": 0.4562,
+          "method": "pymupdf",
+          "text": "15. Contact",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 18,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            390.78,
+            507.44,
+            417.82
+          ],
+          "y_norm_top": 0.4642,
+          "y_norm_bottom": 0.4963,
+          "method": "pymupdf",
+          "text": "Community / general: hello@mlopsmena.com. Academy questions (courses, payments, accounts):\nacademy.mlopsmena.com/en/contact.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 18,
+          "kind": "text",
+          "bbox": [
+            54.6,
+            434.6,
+            533.52,
+            470.46
+          ],
+          "y_norm_top": 0.5162,
+          "y_norm_bottom": 0.5588,
+          "method": "pymupdf",
+          "text": "Terms of use (boilerplate). By accessing this website you agree to be bound by these terms and conditions and all applicable laws and\nregulations. If you do not agree with any of these terms, you are prohibited from using or accessing this site. The materials contained in this\nwebsite are protected by applicable copyright and trademark law. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod\ntempor incididunt ut labore et dolore magna aliqua.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 18,
+          "kind": "text",
+          "bbox": [
+            55.27,
+            756.26,
+            531.96,
+            765.94
+          ],
+          "y_norm_top": 0.8983,
+          "y_norm_bottom": 0.9098,
+          "method": "pymupdf",
+          "text": "🍪 This site uses cookies to give you the best experience. By continuing to browse you agree to our use of cookies.   Accept   Decline",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 18,
+          "kind": "text",
+          "bbox": [
+            55.27,
+            767.01,
+            276.92,
+            787.93
+          ],
+          "y_norm_top": 0.911,
+          "y_norm_bottom": 0.9359,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "يستخدم هذا الموقع ملفات تعريف الارتباط. | Learn more",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "Learn more  |"
+            ]
+          }
+        },
+        {
+          "page": 18,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.08,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 18 / 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "width": 594.96,
+      "height": 841.92,
+      "blocks": [
+        {
+          "page": 19,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            17.12,
+            547.07,
+            25.61
+          ],
+          "y_norm_top": 0.0203,
+          "y_norm_bottom": 0.0304,
+          "method": "pymupdf",
+          "text": "MLOps MENA Knowledge Base\nv3 FINAL (final_v2).docx",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 19,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            56.92,
+            423.74,
+            72.82
+          ],
+          "y_norm_top": 0.0676,
+          "y_norm_bottom": 0.0865,
+          "method": "pymupdf",
+          "text": "Appendix A — About (older copy, kept \"just in case\")",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 19,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            80.19,
+            545.89,
+            123.07
+          ],
+          "y_norm_top": 0.0952,
+          "y_norm_bottom": 0.1462,
+          "method": "pymupdf",
+          "text": "MLOps-MENA is a free community for ML & MLOps engineers in MENA. Homepage\nnumbers at the time: 4K+ engineers on WhatsApp, 900+ on Discord, 5K+ LinkedIn followers, 1.2K+\ncourse students, YouTube 1K subscribers, 4K+ views. Seven roadmaps, 322 curated links. (compare with section",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 19,
+          "kind": "text",
+          "bbox": [
+            54.1,
+            80.23,
+            101.69,
+            93.53
+          ],
+          "y_norm_top": 0.0953,
+          "y_norm_bottom": 0.1111,
+          "method": "pymupdf",
+          "text": "OLD COPY",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 19,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            127.67,
+            304.46,
+            136.75
+          ],
+          "y_norm_top": 0.1516,
+          "y_norm_bottom": 0.1624,
+          "method": "pymupdf",
+          "text": "2: LinkedIn and YouTube numbers are newer there; roadmap count is 8)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 19,
+          "kind": "text",
+          "bbox": [
+            197.59,
+            143.01,
+            547.07,
+            164.76
+          ],
+          "y_norm_top": 0.1699,
+          "y_norm_bottom": 0.1957,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "ام ال اوبس مينا: مجتمع مجاني لمهندسي ال ML في المنطقة. (نسخة قديمة من النص.)",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "ML"
+            ]
+          }
+        },
+        {
+          "page": 19,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            174.67,
+            539.64,
+            190.57
+          ],
+          "y_norm_top": 0.2075,
+          "y_norm_bottom": 0.2263,
+          "method": "pymupdf",
+          "text": "Appendix B — Website \"What's new\" (mlopsmena.com), newest first",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 19,
+          "kind": "text",
+          "bbox": [
+            73.69,
+            197.28,
+            545.69,
+            267.82
+          ],
+          "y_norm_top": 0.2343,
+          "y_norm_bottom": 0.3181,
+          "method": "pymupdf",
+          "text": "Oct-2026 — 5 roadmaps (AI Architecture & Design Patterns; AWS AIF-C01; Classical ML; Deep\nLearning, NLP, CV & GenAI; GPU Utilization), live session \"Introduction to LLM Inference Engines\",\n80 student guides\n09/2026 — Evidently, Langfuse, RAGAS guides; Airflow, ClearML, Docker, DVC, MLflow, GitHub\nActions courses",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 19,
+          "kind": "text",
+          "bbox": [
+            241.78,
+            270.51,
+            544.85,
+            291.86
+          ],
+          "y_norm_top": 0.3213,
+          "y_norm_bottom": 0.3467,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "Introduction to LLMs و Tokenization مقالين: — ٠١776 أغسطس",
+          "rows": [],
+          "meta": {
+            "raw_indic_digits": [
+              "2026"
+            ],
+            "raw_latin_spans": [
+              "Introduction",
+              "to",
+              "LLMs",
+              "Tokenization"
+            ]
+          }
+        },
+        {
+          "page": 19,
+          "kind": "text",
+          "bbox": [
+            73.69,
+            292.53,
+            524.52,
+            334.57
+          ],
+          "y_norm_top": 0.3475,
+          "y_norm_bottom": 0.3974,
+          "method": "pymupdf",
+          "text": "July 2026 — DevOps to MLOps Transition Roadmap (5 phases); MLOps Roadmap for Seniors (7\nspecialisations)\n2026-06 — Basic MLOps Engineer Roadmap (5 phases, zero → job-ready)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 19,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            347.17,
+            509.26,
+            378.82
+          ],
+          "y_norm_top": 0.4124,
+          "y_norm_bottom": 0.4499,
+          "method": "pymupdf",
+          "text": "Appendix C — Glossary (irrelevant to the community, left from a\ntemplate)",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 19,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            386.42,
+            514.06,
+            406.0
+          ],
+          "y_norm_top": 0.459,
+          "y_norm_bottom": 0.4822,
+          "method": "pymupdf",
+          "text": "RAG: retrieval-augmented generation. BM25: a ranking function used by search engines. Chunking: splitting documents into pieces.\nEmbedding: a vector representation of text. This glossary is generic and not about MLOps MENA.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 19,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            411.92,
+            537.53,
+            443.5
+          ],
+          "y_norm_top": 0.4893,
+          "y_norm_bottom": 0.5268,
+          "method": "pymupdf",
+          "text": "Sources used to compile this file: mlopsmena.com (home, team, faq, start-here, roadmaps, whats-new, services), academy.mlopsmena.com\n(home, courses, about, policies, recordings, learning paths, whats-new, consultations), YouTube @MLOpsMENACommunity, LinkedIn\ncompany page. Collected 9–10 Dec 2026.",
+          "rows": [],
+          "meta": {}
+        },
+        {
+          "page": 19,
+          "kind": "text",
+          "bbox": [
+            204.61,
+            472.26,
+            390.65,
+            492.79
+          ],
+          "y_norm_top": 0.5609,
+          "y_norm_bottom": 0.5853,
+          "method": "pymupdf+ocr(ara+eng)",
+          "text": "— end of document — — نهاية المستند —",
+          "rows": [],
+          "meta": {
+            "raw_latin_spans": [
+              "— end of document —"
+            ]
+          }
+        },
+        {
+          "page": 19,
+          "kind": "text",
+          "bbox": [
+            48.19,
+            813.62,
+            547.08,
+            822.11
+          ],
+          "y_norm_top": 0.9664,
+          "y_norm_bottom": 0.9765,
+          "method": "pymupdf",
+          "text": "Internal-ish draft – do not quote\nPage 19 / 19",
+          "rows": [],
+          "meta": {}
+        }
+      ]
+    }
+  ]
+}

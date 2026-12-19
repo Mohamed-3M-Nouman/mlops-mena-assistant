@@ -1,0 +1,53 @@
+{
+  "source_pdf": "mlops-mena-knowledge-base-messy.pdf",
+  "total_pages": 19,
+  "headers_footers_removed": 38,
+  "boilerplate_blocks_removed": 20,
+  "outdated_sections_dropped": [
+    "Page 13: ARCHIVED August 2026 'Upcoming sessions' schedule (all 4 sessions already took place and are now recordings).",
+    "Page 14: OLD YouTube homepage block ('4K+ views · 1K subscribers').",
+    "Page 19: Appendix A — About (OLD COPY with stale 1K YT / 5K LinkedIn / 7 roadmaps)."
+  ],
+  "outdated_table_rows_dropped": [
+    {
+      "Metric": "LinkedIn followers",
+      "Value": "5K+",
+      "Source & Date": "5K+ (homepage)",
+      "Notes": "see next row ↓"
+    },
+    {
+      "Metric": "YouTube subscribers",
+      "Value": "1K",
+      "Source & Date": "homepage (snapshot, older)",
+      "Notes": "OUTDATED?"
+    },
+    {
+      "Metric": "YouTube views",
+      "Value": "4,000+",
+      "Source & Date": "homepage",
+      "Notes": "clearly older than the channel"
+    },
+    {
+      "Metric": "Roadmaps",
+      "Value": "7",
+      "Source & Date": "homepage text (\"Seven roadmaps\")",
+      "Notes": "homepage text says 7 but lists 8 names"
+    }
+  ],
+  "duplicates_removed": [
+    "Page 6: Section 3b Team (v1 older homepage duplicate)",
+    "Page 10: Deduplicated repeated Section 6 course blurbs while preserving unique LLMOps syllabus, Other Courses, and 6.3 Learning Paths.",
+    "Page 17: Section 12 Policies — duplicate Arabic refunds paste merged with English policy."
+  ],
+  "tables_merged": [
+    "Section 2 Statistics (Pages 3–4)",
+    "Section 7 Roadmaps (Pages 11–12, corrected Time<->Level & Res.<->Phases swap; 8 rows, 322 resources)"
+  ],
+  "ocr_scans_repaired": [
+    "Page 6: 3c Team members by team (OCR scan)",
+    "Page 15: Paper Club (OCR scan)"
+  ],
+  "faq_pairs_repaired": 10,
+  "swapped_page_footers_fixed": "PDF Page 16 (printed 17/19) & PDF Page 17 (printed 16/19) anchored to true 1-based PDF indices.",
+  "clean_documents_count": 35
+}
