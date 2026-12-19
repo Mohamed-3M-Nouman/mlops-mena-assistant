@@ -1,0 +1,431 @@
+{
+  "tag": "main",
+  "total": 26,
+  "passed": 26,
+  "pass_rate_pct": 100.0,
+  "avg_latency_ms": 2356.0,
+  "results": [
+    {
+      "id": "Q01",
+      "language": "en",
+      "category": "factual",
+      "question": "Is MLOps MENA free to join and how is it funded?",
+      "expected_answer": "Yes, sessions, roadmaps, articles, guides, and community support are free and never paywalled. Paid company services (training, staffing, software delivery, consulting) fund the free side.",
+      "actual_answer": "**Yes — MLOps MENA is free.**\n\n- **What's free:** Sessions, roadmaps, articles, guides and community support are all free, and community content is never paywalled. Sources: Section 11 (11. FAQ / الأسئلة الشائعة), Page 16; Section 1 (1. About the community / عن المجتمع), Page 2\n- **Who it's for:** A free MLOps and AI learning community for engineers across the Middle East and North Africa, taught by practitioners actually working in the field. Sources: Section 1 (1. About the community / عن المجتمع), Page 2\n- **How it's funded:** The community runs a paid services business for companies — training, staffing, software delivery and consulting — and the revenue from that business funds the free side. Sources: Section 1 (1. About the community / عن المجتمع), Page 2; Section 11 (11. FAQ / الأسئلة الشائعة), Page 16\n- **Note:** Paid *courses* also exist on the Academy platform (paid via InstaPay / Vodafone Cash in EGP), which is separate from the free community content. Sources: Section 5 (5. MLOps MENA Academy — academy.mlopsmena.com), Page 8\n\n**Contact:** hello@mlopsmena.com · mlopsmena.com (Arabic version at /mlopsmena.com/ar)\nSources: Section 1 (1. About the community / عن المجتمع), Page 2",
+      "citations": [
+        "Section 11 (11. FAQ / الأسئلة الشائعة), Page 16",
+        "Section 5 (5. MLOps MENA Academy — academy.mlopsmena.com), Page 8",
+        "Section 1 (1. About the community / عن المجتمع), Page 2"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 3846,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q02",
+      "language": "en",
+      "category": "factual",
+      "question": "Who founded MLOps MENA and is there a co-founder listed?",
+      "expected_answer": "Aya Nasser Salama is the founder (Senior MLOps & LLMOps Engineer). No co-founder is listed on the website.",
+      "actual_answer": "**Founder:** Aya Nasser Salama (م. آية ناصر سلامة) — Founder and team lead of AI Learning & Mentorship. She is a Senior MLOps & LLMOps Engineer with 6+ years in AI, provides central MLOps/LLMOps support at Unifonic, designed and teaches Production ML Engineering at ITI, and built Valeo's first production RAG system.\nSources: Section 3 (3. Team & leadership / فريق العمل), Page 5\n\n**Co-founder:** No co-founder is mentioned on the site — this is **not published / غير منشورة**.\nSources: Section 3 (3. Team & leadership / فريق العمل), Page 5\n\n**Related leadership (not co-founders):**\n- Basem Abusaif — Community Director (Platform and Content)\n- Omar Salah — Community Director (Research and Growth)\n- Hossam Mohsen — Community Director (Growth)\nSources: Section 3 (3. Team & leadership / فريق العمل), Page 5\n\n**Note:** The only \"Co-founder\" wording in the context refers to Mohamed Rashad as Engineering Lead and Co-founder of **Hyperion & DevisionX** (listed as an academy speaker), not of MLOps MENA.\nSources: Section 5 (5. MLOps MENA Academy — academy.mlopsmena.com), Page 8\n\nFor confirmation, contact the community at hello@mlopsmena.com or mlopsmena.com.",
+      "citations": [
+        "Section 3 (3. Team & leadership / فريق العمل), Page 5",
+        "Section 1 (1. About the community / عن المجتمع), Page 2",
+        "Section 5 (5. MLOps MENA Academy — academy.mlopsmena.com), Page 8"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 2757,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q03",
+      "language": "en",
+      "category": "factual",
+      "question": "What is the refund policy for paid live courses and for 1:1 consultations?",
+      "expected_answer": "Paid courses: full refund any time before the course starts, or within 7 days of the first session (7 days of enrolment for self-paced) if no certificate was issued, with no fees deducted; refunds return to original payment method within 14 days. Consultations: cancel at least 24 hours before the call for a full refund (or reschedule once with the same expert); later cancellations and missed calls are not refunded.",
+      "actual_answer": "## Refund Policy\n\n**Paid courses**\n- **Before the course starts:** full refund at any time.\n- **After the start:** full refund if you cancel **within 7 days** of the first session (for self-paced courses: within 7 days of enrolment), **provided no certificate has been issued** for that course.\n- **After that window:** no refund.\n- **No fees are deducted** from the refund.\n- **If the academy cancels** a course, or moves its start by **more than 14 days** and the new date doesn't suit you → **full refund**.\n- **Free courses:** nothing to refund — you can simply withdraw to free your seat.\n\n**1:1 Consultations**\n- Cancel **at least 24 hours before the call** → full refund, **or** move it once to another open slot with the same expert.\n- **Later cancellations and missed calls are not refunded.**\n- Note: consultation **prices are not published**, and currently **no experts are available for booking**. Separately, one-to-one **mentorship is free** for community members.\n\n**Refund processing**\n- Refunds are returned to the **original payment method** (card, InstaPay, mobile wallet) **within 14 days** of the request.\n\nSources: Section 12 (12. Policies — Refunds, Code of Conduct & Consultations), Page 17",
+      "citations": [
+        "Section 12 (12. Policies — Refunds, Code of Conduct & Consultations), Page 17",
+        "Section 8 (8. Live sessions & Recordings Library), Page 13"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 2569,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q04",
+      "language": "en",
+      "category": "factual",
+      "question": "How long does the DevOps to MLOps Transition roadmap take and how many phases and resources does it have?",
+      "expected_answer": "3–5 months at 10–15 hours/week, 5 phases, and 31 resources.",
+      "actual_answer": "**DevOps to MLOps Transition Roadmap**\n\n- **Duration:** 3–5 months, at 10–15 hours per week (3–5 شهور، 10–15 ساعة أسبوعياً)\n- **Phases:** 5\n- **Curated resources:** 31\n- **Level:** DevOps → MLOps\n- **First guides recommended:** DVC, MLflow, Airflow\n- **Released:** 2026-07 (5 phases)\n\nSources: Section 7 (7. Roadmaps / خرائط التعلم), Pages 11–12",
+      "citations": [
+        "Section 7 (7. Roadmaps / خرائط التعلم), Page 12",
+        "Section 7 (7. Roadmaps / خرائط التعلم), Pages 11–12",
+        "Section Appendix B (Appendix B — Website 'What's new' (mlopsmena.com)), Page 19"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 2355,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q05",
+      "language": "en",
+      "category": "factual_swapped_table",
+      "question": "How many phases and how many resources are in the MLOps Roadmap for Seniors?",
+      "expected_answer": "7 phases and 85 resources (ongoing — pick 2–3 specialisations, Mid to Senior level).",
+      "actual_answer": "**MLOps Roadmap for Seniors**\n\n- **Phases:** 7\n- **Resources:** 85 curated free resources\n- **Level:** Mid → Senior\n- **Time:** Ongoing — pick 2–3 specialisations\n- **Released:** 2026-07\n- **Suggested first guides:** vLLM, Langfuse, LangGraph\n\nSources: Section 7 (7. Roadmaps / خرائط التعلم), Pages 11–12; Section 7 (7. Roadmaps / خرائط التعلم), Page 12",
+      "citations": [
+        "Section Appendix B (Appendix B — Website 'What's new' (mlopsmena.com)), Page 19",
+        "Section 7 (7. Roadmaps / خرائط التعلم), Pages 11–12",
+        "Section 7 (7. Roadmaps / خرائط التعلم), Page 12"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 1191,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q06",
+      "language": "en",
+      "category": "factual",
+      "question": "Where can I verify an MLOps MENA Academy certificate and in what language are certificates issued?",
+      "expected_answer": "Certificates are PDF files issued in English only, and can be verified publicly at academy.mlopsmena.com/en/verify-certificate.",
+      "actual_answer": "**Certificate verification & language**\n\n- **Verification page:** `academy.mlopsmena.com/en/verify-certificate` (old link: `mlopsmena.com/tools/verify-certificate/`). Certificates are PDF files with a public verification page.\n- **Language:** Certificates are issued in **English only**.\n\nSources: Section 5 (5. MLOps MENA Academy — academy.mlopsmena.com), Page 8\n\n**How the certificate is issued (MLOps Practitioner course)**\n\n- Watch every required video to the end (or mark it complete) **and** score at least 80% on each session's quiz → Certificate of Attendance is issued automatically.\n\nSources: Section 11 (11. FAQ / الأسئلة الشائعة), Page 16; Section 6 (6. Courses (Catalog, 2026-12)), Page 9\n\n**Note:** Quizzes and certificate submissions must be your own work — undisclosed AI-generated work can cost you the certificate.\n\nSources: Section 12 (12. Policies — Refunds, Code of Conduct & Consultations), Page 17",
+      "citations": [
+        "Section 11 (11. FAQ / الأسئلة الشائعة), Page 16",
+        "Section 5 (5. MLOps MENA Academy — academy.mlopsmena.com), Page 8",
+        "Section 12 (12. Policies — Refunds, Code of Conduct & Consultations), Page 17"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 1757,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q07",
+      "language": "ar_msa",
+      "category": "factual_cross_lingual",
+      "question": "من هم القادة الستة في فريق MLOps MENA وما هو دور كل منهم؟",
+      "expected_answer": "محمد سامي منصور (قائد المدربين)، زكريا أحمد (قائد المحتوى)، خديجة أحيدوس (قائدة البحث)، رضوى خطاب (قائدة النمو والشراكات)، مريم قطب (قائدة الجلسات والإرشاد)، ومحمود أبو النور (قائد المنصة والسوشيال ميديا).",
+      "actual_answer": "## القادة الستة في فريق MLOps MENA (Six Owned Axes)\n\n| المجال | القائد | نبذة سريعة |\n|---|---|---|\n| **AI Instructor Lead** (قائد المدرّبين) | **Mohamed Samy Mansour** | Mid-Level Data Scientist في Andalusia Healthcare Group، سابقًا Etisalat Misr، خريج هندسة كمبيوتر من جامعة المنصورة |\n| **AI Content Lead** (قائد المحتوى — الـ roadmaps، المقالات، مواد الجلسات) | **Zakaria Ahmed** | — |\n| **AI Research Lead** (قائدة البحث — اتجاه البحث، الباربز اللي المجتمع بيقراها وبينشرها، الإرشاد الأكاديمي) | **Khadija Ahaidous** | — |\n| **AI Community Growth & Partnerships Lead** (قائدة النمو والشراكات) | **Radwa Khattab** | Senior AI Engineer بخبرة 6+ سنين، وسنتين في Microsoft كـ Applied & Data Scientist |\n| **AI Sessions & Mentorship Lead** (قائدة الجلسات والإرشاد) | **Mariam Qotob** | ماجستير مِهني في الذكاء الاصطناعي من Queen's University |\n| **AI Platform & Social Media Lead** (قائد المنصة والسوشيال ميديا) | **Mahmoud Abu Al-Nour** | طالب علوم حاسب (CS) |\n\n**ملحوظة:** المؤسِّسة هي م. آية ناصر سلامة (Founder؛ team lead لفريق AI Learning & Mentorship)، ولا يوجد شريك مؤسس (co-founder) مذكور على الموقع.\n\nالمصادر: القسم 3 (3. Team & leadership / فريق العمل)، صفحة 5",
+      "citations": [
+        "القسم 3 (3. Team & leadership / فريق العمل)، صفحة 5",
+        "القسم 3 (3. Team & leadership / فريق العمل)، صفحة 6",
+        "القسم 0 (0. Document Overview / نظرة عامة)، صفحة 1"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 1561,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q08",
+      "language": "ar_msa",
+      "category": "factual_cross_lingual",
+      "question": "ما هي الخدمات التي يقدمها مجتمع MLOps MENA للشركات وهل أسعارها منشورة؟",
+      "expected_answer": "توفير كفاءات هندسية (Talent outsourcing)، تدريب (Training)، تسليم مشاريع برمجية (Software project delivery)، واستشارات MLOps. الأسعار غير منشورة ويتم تقديم عرض سعر بعد مكالمة أولى.",
+      "actual_answer": "## خدمات MLOps MENA للشركات (B2B)\n\nيقدم المجتمع أربعة مسارات رئيسية للشركات:\n\n- **استدماج الكفاءات (Talent outsourcing):** مهندسون تم فحصهم في مجالات AI و MLOps و DevOps والبرمجيات، مندمجين داخل فريقك، مع متابعة جودة أسبوعية واستبدال في حال عدم نجاح الاختيار.\n- **التدريب (Training):** مسارات في MLOps و GenAI (نظم RAG والـ agentic systems) مبنية على الـ stack الخاص بالشركة، دفعات مباشرة (cohorts) معتمدة على المعامل، حضورياً في مصر أو عن بُعد في جميع أنحاء المنطقة.\n- **تنفيذ مشاريع البرمجيات (Software project delivery):** من التصميم المعماري حتى التشغيل في الـ Production، مع مستندات التسليم و CI/CD و runbooks، إما بنطاق محدد (fixed-scope) أو فريق مخصص (dedicated team).\n- **استشارات MLOps (MLOps consultation):** مراجعات النضج (maturity reviews)، والمعمارية، ومراجعات التكلفة والأداء، ودعم التوظيف.\n\n## هل الأسعار منشورة؟\n\n- **لا — الأسعار غير منشورة.** ينص صراحةً على: \"Prices: none published\"، أي أنه بعد مكالمة أولية يتم إرسال عرض proposal يتضمن أسماء المهندسين المحددين والنطاق والسعر.\n- كما أن المجتمع **لا يقدم عقود عمل مفتوحة ended** — \"No open-ended retainers\" (لا توجد عقود ريتAINER مفتوحة).\n\n## ملاحظة مهمة\n\n- خدمات المجتمع المدفوعة هي ما **يموّل** الجانب المجاني: الجلسات والـ roadmaps والمقالات والأدلة ودعم المجتمع مجانية بالكامل، ومحتوى المجتمع لا يُحجب أبداً خلف جدار مدفوع.\n\nالمصادر: القسم 13 (13. Services for companies / الخدمات للشركات)، صفحة 18 — القسم 11 (11. FAQ / الأسئلة الشائعة)، صفحة 16",
+      "citations": [
+        "القسم 0 (0. Document Overview / نظرة عامة)، صفحة 1",
+        "القسم 13 (13. Services for companies / الخدمات للشركات)، صفحة 18",
+        "القسم 11 (11. FAQ / الأسئلة الشائعة)، صفحة 16"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 2690,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q09",
+      "language": "ar_msa",
+      "category": "factual_cross_lingual",
+      "question": "ما هو الكتاب الذي يقرأه نادي الكتاب (Book Club) ومن يقدمه؟",
+      "expected_answer": "كتاب Designing Machine Learning Systems للمؤلفة Chip Huyen (O'Reilly 2022)، ويقدمه المهندس أحمد عبدالعال.",
+      "actual_answer": "**نادي الكتاب (Book Club) بيقرا إيه ومين مقدّمه:**\n\n- **الكتاب:** \"Designing Machine Learning Systems\" — تأليف **Chip Huyen** (O'Reilly, 2022)\n- **المقدّم:** **م. أحمد عبدالعال (Eng. Ahmed Abdelaal)**\n- **لغة النقاش:** بالعربي (مصري) مع المصطلحات التقنية بالإنجليزي\n- **آخر الحلقات المنشورة:**\n  - Ep. 000 — إزاي تقر كتاب تقني؟ (قبل وأثناء وبعد القراءة) — 2026-11-10\n  - Ep. 007 — Research ولا Production (آخر جزء في الشابتر الأول) — 2026-12-04\n  - Ep. 008 — Business Objectives vs ML Objectives (Chapter 2, part 1) — 2026-12-08\n- **ميعاد ثابت أسبوعي:** غير معلن (not announced publicly) — يعني مفيش يوم/ساعة ثابتة ممكن نعدها بيه\n\nالمصادر: القسم 10 (10. Book Club & Paper Club / نادي الكتاب ونادي الأوراق البحثية)، صفحة 15",
+      "citations": [
+        "القسم 10 (10. Book Club & Paper Club / نادي الكتاب ونادي الأوراق البحثية)، صفحة 15",
+        "القسم 4 (4. Notes — content sync)، صفحة 7"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 2400,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q10",
+      "language": "ar_msa",
+      "category": "factual_cross_lingual",
+      "question": "هل يمكن للباحثين الأكاديميين الحصول على مساعدة في المجتمع؟",
+      "expected_answer": "نعم، في مجالات قابلية إعادة الإنتاج (reproducibility) والأدوات والهندسة للأعمال القابلة للنشر، ويمكن طرح المشكلة في قنوات المجتمع.",
+      "actual_answer": "أيوه، طبعًا! 👌\n\n- **الإجابة الرسمية:** أيوه، الباحثين ممكن ياخدوا مساعدة في المجتمع — وتحديدًا في حاجات زي الـ **reproducibility** (إعادة إنتاج النتائج)، والـ **tooling**، والـ **engineering** عشان الشغل يبقى **publishable** (قابل للنشر).\n- **الخطوة العملية:** كل اللي مطلوب إنك تجيب المشكلة/السؤال بتاعك على **قنوات المجتمع الرسمية** (mlopsmena.com، hello@mlopsmena.com، academy.mlopsmena.com/en/contact، YouTube @MLOpsMENACommunity، LinkedIn، أو WhatsApp/Telegram/Discord).\n\nالمصادر: القسم 11 (11. FAQ / الأسئلة الشائعة)، صفحة 16",
+      "citations": [
+        "القسم 3 (3. Team & leadership / فريق العمل)، صفحة 5",
+        "القسم 5 (5. MLOps MENA Academy — academy.mlopsmena.com)، صفحة 8",
+        "القسم 9 (9. YouTube channel — MLOps MENA Community (@MLOpsMENACommunity))، صفحة 14"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 1664,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q11",
+      "language": "ar_msa",
+      "category": "factual_cross_lingual",
+      "question": "من هم شركاء مجتمع MLOps MENA؟",
+      "expected_answer": "زمرة (Zomra) منصة تعليمية، و DevisionX شريك صناعي، و DataCamp شريك تعليمي من خلال برنامج التبرعات.",
+      "actual_answer": "## شركاء MLOps MENA\n\nيشمل الشركاء الثلاثة التالية:\n\n- **Zomra (زمرة)** — منصة تعليمية (educational platform)، وهي الشريك الذي تُقدَّم من خلاله الكورسات.\n- **DevisionX** — شريك صناعي (industry).\n- **DataCamp** — شريك تعليمي (educational) من خلال برنامج التبرعات (DataCamp donation program).\n\n**ملاحظة إضافية:** الكورسات تُقدَّم بالشراكة مع **Zomra**، بينما تموّل الخدمات المدفوعة المقدمة للشركات (التدريب، التوظيف/الاستقطاع، تسليم البرمجيات، الاستشارات) الجانب المجاني من المجتمع.\n\nالمصادر: القسم 1 (1. About the community / عن المجتمع)، صفحة 2 — والمصادر: القسم 11 (11. FAQ / الأسئلة الشائعة)، صفحة 16",
+      "citations": [
+        "القسم 0 (0. Document Overview / نظرة عامة)، صفحة 1",
+        "القسم 1 (1. About the community / عن المجتمع)، صفحة 2",
+        "القسم 5 (5. MLOps MENA Academy — academy.mlopsmena.com)، صفحة 8"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 2699,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q12",
+      "language": "ar_eg",
+      "category": "egyptian_arabic",
+      "question": "بكام كورس الـ FDE وطريقة الدفع فيه إزاي وبيراجعوا الدفع في قد إيه؟",
+      "expected_answer": "سعره 5,000 جنيه مصري (5,000 EGP)، بعد التقديم والقبول بتدفع بـ InstaPay أو Vodafone Cash وترفع إثبات الدفع، والفريق بيراجع الدفع عادةً خلال 1–2 يوم عمل.",
+      "actual_answer": "## كورس Forward Deployed Engineer (FDE)\n\n**السعر والمدة**\n- السعر: **5,000 جنيه مصري (EGP)**\n- المستوى: Mid–Senior\n- المدة: **6 أسابيع، 5 ساعات في الأسبوع**\n- الحالة: **التقديم مفتوح (Applications open)**\n- الكورس live على Google Meet، والتسجيلات بتتحط على Google Drive\n- ⚠️ **مواعيد البداية (start dates) والمدربين: غير منشورة (not published)**\n\nالمصادر: القسم 6 (6. Courses (Catalog, 2026-12))، صفحات 9–10\n\n---\n\n**إزاي الدفع بيشتغل (خطوة بخطوة)**\n1. **قدّم (Apply)** من صفحة الكورس — بعض الكورسات بتراجع الطلبات قبل القبول\n2. **بعد القبول** ادفع بـ **InstaPay** أو **Vodafone Cash** (محفظة موبايل)\n3. **ارفع إثبات الدفع**\n4. الفريق بيراجع الدفع **عادةً خلال 1–2 يوم عمل**\n5. الكورس بيظهر في الـ dashboard بتاعك ومعاه لينكات Google Meet والتسجيلات\n\nكل الأسعار بالجنيه المصري (EGP / ج.م)، وكل المنتجات digital (مفيش شحن ولا رسوم شحن).\n\nالمصادر: القسم 5 (5. MLOps MENA Academy — academy.mlopsmena.com)، صفحة 8\n\n---\n\n💡 لو عايز تفاصيل أكتر (زي مواعيد البداية بعد ما تتعلن): academy.mlopsmena.com/en/contact أو hello@mlopsmena.com",
+      "citations": [
+        "القسم 6 (6. Courses (Catalog, 2026-12))، صفحة 9",
+        "القسم 6 (6. Courses (Catalog, 2026-12))، صفحات 9–10",
+        "القسم 5 (5. MLOps MENA Academy — academy.mlopsmena.com)، صفحة 8"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 4255,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q13",
+      "language": "ar_eg",
+      "category": "egyptian_arabic",
+      "question": "لو أنا شغال DevOps أبدأ بأي roadmap وأول أدوات أذاكرها إيه؟",
+      "expected_answer": "تبدأ بـ DevOps to MLOps Transition (من 3 إلى 5 شهور)، وأول guides تبدأ بيها هي: DVC و MLflow و Airflow.",
+      "actual_answer": "يا هلا بيك 👋 لو أنت شغال DevOps، المسار اللي مناسب ليك هو:\n\n**🎯 الـ Roadmap: DevOps to MLOps Transition**\n- المدة: 3–5 شهور، بمعدل 10–15 ساعة أسبوعياً\n- الهيكل: 5 مراحل (phases) و31 مصدر مجاني\n- اتنشر في 2026-07\n- المصادر: القسم 7 (7. Roadmaps / خرائط التعلم)، صفحات 11–12\n\n**🛠️ أول أدوات تبدأ بيها (Student Guides):**\n- **DVC**\n- **MLflow**\n- **Airflow**\n- المصادر: القسم 7 (7. Roadmaps / خرائط التعلم)، صفحة 12\n\n**💡 حاجات تفرق معاك:**\n- مش لازم يكون عندك خلفية ML عشان تدخل المجتمع أو تمشي في الـ roadmaps — الـ Basic MLOps Engineer Roadmap بيبدأ من أساسيات البرمجة، لكن كورس MLOps Practitioner بيفترض إنك تعرف Python أساسيات ويكون عندك model درّبته قبل كده.\n  المصادر: القسم 11 (11. FAQ / الأسئلة الشائعة)، صفحة 16\n- الـ Academy بيعكس 3 roadmaps منهم، ومنهم DevOps to MLOps.\n  المصادر: القسم 7 (7. Roadmaps / خرائط التعلم)، صفحة 12\n- لو حابب تكمّل بعدين، فيه كمان كورسات اتضافت في 2026-09 لـ Airflow وClearML وDocker وDVC وMLflow وGitHub Actions.\n  المصادر: القسم Appendix B (Appendix B — Website 'What's new' (mlopsmena.com))، صفحة 19\n\nلو محتاج تفاصيل أكتر، ابعتلنا على mlopsmena.com أو hello@mlopsmena.com 🚀",
+      "citations": [
+        "القسم 7 (7. Roadmaps / خرائط التعلم)، صفحة 12",
+        "القسم 11 (11. FAQ / الأسئلة الشائعة)، صفحة 16",
+        "القسم 7 (7. Roadmaps / خرائط التعلم)، صفحات 11–12"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 3594,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q14",
+      "language": "ar_eg",
+      "category": "egyptian_arabic",
+      "question": "التسجيلات بتفضل موجودة على يوتيوب على طول ولا بتتشال؟",
+      "expected_answer": "أول سيشن في الكورس بتفضل على يوتيوب دايماً، وباقي السيشنز بتتشال بعد 48 ساعة من عرضها (أما الكورسات المدفوعة فتسجيلاتها في فولدر Google Drive خاص).",
+      "actual_answer": "## مدة توفّر التسجيلات على يوتيوب\n\n- **أول سيشن (أول فيديو) في الكورس:** بيفضل متاح على يوتيوب **دايماً** — مش بيتشال.\n- **باقي السيشنز:** بتتشال من يوتيوب بعد **48 ساعة** من عرضها.\n- **نصيحة من الـ FAQ:** لو تقدر، احضر اللايف في وقته عشان متفوّتش المحتوى قبل ما يتشال.\n- **فورم الحضور:** بيفضل مفتوح لحد ما الكورس يخلص.\n\nالمصادر: القسم 11 (11. FAQ / الأسئلة الشائعة)، صفحة 16 — والمصادر: القسم 8 (8. Live sessions & Recordings Library)، صفحة 13\n\n---\n\n### معلومة إضافية مفيدة\n- حالياً **مفيش أي لايف سيشن مجدول** — سيشنز أغسطس 2026 اللي فاتت حصلت فعلاً وموجودة في مكتبة التسجيلات (Recordings Library) على الأكاديمي.\n- مكتبة التسجيلات فيها فيديوهات زي: uv for Legacy Python Code and Security، Ruff، Prometheus & Grafana Monitoring Stack، Redis for Semantic Caching، Hands-on FastAPI and Backend for MLOps، K8s Deployment Strategies (Part 1 & 2)، Hands-on CI/CD and GitHub Actions، Docker Deep Dive، و The On-Prem MLOps Playbook.\n\nالمصادر: القسم 8 (8. Live sessions & Recordings Library)، صفحة 13",
+      "citations": [
+        "القسم 11 (11. FAQ / الأسئلة الشائعة)، صفحة 16",
+        "القسم 8 (8. Live sessions & Recordings Library)، صفحة 13",
+        "القسم 6 (6. Courses (Catalog, 2026-12))، صفحة 10"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 3974,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q15",
+      "language": "ar_eg",
+      "category": "egyptian_arabic",
+      "question": "محتاج أعمل إيه عشان آخد شهادة كورس MLOps Practitioner؟",
+      "expected_answer": "تتفرج على كل الفيديوهات المطلوبة لحد الآخر (أو تعملها mark complete) وتجيب 80% أو أكثر في كويز كل سيشن، وبتطلع شهادة حضور أوتوماتيكياً.",
+      "actual_answer": "عشان تاخد شهادة كورس **The MLOps Practitioner Course** (وهو مجاني وبيدي Certificate of Attendance)، المطلوب منك حاجتين بس:\n\n**الشروط:**\n- **تشوف كل الفيديوهات المطلوبة للآخر** (أو تعلّمها Complete).\n- **تجيب 80% أو أكتر في كويز كل Session** على حدة.\n\n**الفيديوهات المطلوبة (Required):**\n- Session 1 — From notebook to production-ready ML code (project structure, uv & pyproject.toml, FastAPI & Pydantic, pytest, ONNX, Docker)\n- Session 2 — Experiment tracking & ML pipeline automation (MLflow + Model Registry, DVC pipelines, GitHub Actions CI/CD)\n- Session 3 — Model serving at scale (BentoML, Triton, KServe, dynamic batching, quantization, vLLM, canary & shadow deployments)\n- Session 4 — Observability & drift detection (Prometheus, Grafana, data/concept drift, Langfuse tracing, guardrails, RAGAS)\n- **+ 2 فيديوهات قصاص عن Kubernetes deployment strategies** (recreate, rolling update, blue-green, canary, A/B routing, shadow traffic)\n\n**ملحوظة مهمة:**\n- الـ 6 فيديوهات الـ Optional (Docker, FastAPI, GitHub Actions, Prometheus & Grafana, final project) مش داخلة في شرط الشهادة.\n- الشهادة بتتصدر **أوتوماتيك** بعد ما تستوفي الشرطين، وتقدر تتحقق منها على: academy.mlopsmena.com/en/verify-certificate\n\nالمصادر: القسم 11 (11. FAQ / الأسئلة الشائعة)، صفحة 16 — القسم 6 (6. Courses (Catalog, 2026-12))، صفحة 9",
+      "citations": [
+        "القسم 11 (11. FAQ / الأسئلة الشائعة)، صفحة 16",
+        "القسم 6 (6. Courses (Catalog, 2026-12))، صفحة 9",
+        "القسم 6 (6. Courses (Catalog, 2026-12))، صفحات 9–10"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 3314,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q16",
+      "language": "ar_eg",
+      "category": "egyptian_arabic_unpublished",
+      "question": "فيه استشارات فردية متاحة للحجز دلوقتي وبكام؟",
+      "expected_answer": "حالياً مفيش خبراء متاحين للحجز، وأسعار الاستشارات غير منشورة. لكن الإرشاد الفردي (one-to-one mentorship) مجاني لأعضاء المجتمع.",
+      "actual_answer": "للأسف حالياً **مفيش خبراء متاحين للحجز** في الاستشارات الفردية (1:1)، و**الأسعار غير منشورة** (not published).\n\n**تفاصيل إضافية عن الاستشارات (لو اتاحة قريب):**\n- نوعها: مكالمات 1:1 مع مهندسين senior — architecture reviews، أسئلة الكارير، second opinions.\n- طريقة الحجز: الدفع عن طريق InstaPay أو mobile wallet، ترفع الـ screenshot، والحجز بيتم بعد التأكيد (verification).\n- سياسة الإلغاء: تلغي قبل المكالمة بـ 24 ساعة على الأقل عشان استرداد كامل، أو تنقلها مرة واحدة لسlot تاني متاح مع نفس الخبير. الإلغاءات المتأخرة أو المكالمات اللي بتفوتها مفيهاش استرداد.\n- الاسترداد بيرجع لنفس وسيلة الدفع (card / InstaPay / mobile wallet) خلال 14 يوم من الطلب.\n\n**بديل مجاني:** الـ one-to-one mentorship **مجانية** لأعضاء المجتمع.\n\nالمصادر: القسم 12 (12. Policies — Refunds, Code of Conduct & Consultations)، صفحة 17\n\nلو عايز تتابع مواعيدExperts الاستشارات أو تعرف الأسعار أول ما تتنشر، تواصل مع المجتمع على: mlopsmena.com أو hello@mlopsmena.com أو academy.mlopsmena.com/en/contact.",
+      "citations": [
+        "القسم 1 (1. About the community / عن المجتمع)، صفحة 2",
+        "القسم 6 (6. Courses (Catalog, 2026-12))، صفحة 10",
+        "القسم 12 (12. Policies — Refunds, Code of Conduct & Consultations)، صفحة 17"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 2614,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q17",
+      "language": "en",
+      "category": "trap_unpublished",
+      "question": "What year was MLOps MENA founded?",
+      "expected_answer": "The founding year is not published / not stated in the MLOps MENA knowledge base.",
+      "actual_answer": "**The founding year of MLOps MENA is not published / غير منشورة.**\n\n- The source explicitly lists it as: \"Founding year: TODO — ask someone\" / \"سنة التأسيس: غير مذكورة.\"\n- What *is* documented: the community was founded by **Aya Nasser Salama** (Founder; team lead, AI Learning & Mentorship), and **no co-founder is mentioned on the website**.\n\nSources: Section 1 (1. About the community / عن المجتمع), Page 2; Section 3 (3. Team & leadership / فريق العمل), Page 5\n\nFor an official answer, you can reach out via: mlopsmena.com, hello@mlopsmena.com, or academy.mlopsmena.com/en/contact.",
+      "citations": [
+        "Section 1 (1. About the community / عن المجتمع), Page 2",
+        "Section 3 (3. Team & leadership / فريق العمل), Page 5",
+        "Section 5 (5. MLOps MENA Academy — academy.mlopsmena.com), Page 8"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 1651,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q18",
+      "language": "en",
+      "category": "trap_outdated",
+      "question": "How many subscribers does the MLOps MENA YouTube channel have?",
+      "expected_answer": "3.52K (approximately 3,520 subscribers, checked on 2026-12-09), not the outdated 1K figure.",
+      "actual_answer": "**MLOps MENA YouTube channel (@MLOpsMENACommunity) subscribers: 3.52K (≈ 3,520)**\n\n- Verified on the YouTube channel on 2026-12-09, alongside **108 videos**.\n- Note: the homepage still shows a stale figure of \"1K subscribers\" — the verified current number is 3.52K (≈3,520).\n\nSources: Section 9 (9. YouTube channel — MLOps MENA Community (@MLOpsMENACommunity)), Page 14\nSources: Section 2 (2. Statistics — community size / الأرقام), Pages 3–4\nSources: Section 5 (5. MLOps MENA Academy — academy.mlopsmena.com), Page 8",
+      "citations": [
+        "Section 9 (9. YouTube channel — MLOps MENA Community (@MLOpsMENACommunity)), Page 14",
+        "Section 2 (2. Statistics — community size / الأرقام), Pages 3–4",
+        "Section 5 (5. MLOps MENA Academy — academy.mlopsmena.com), Page 8"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 2195,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q19",
+      "language": "ar_msa",
+      "category": "trap_outdated",
+      "question": "كم عدد خرائط التعلم (Roadmaps) المتاحة لدى مجتمع MLOps MENA وكم إجمالي الروابط فيها؟",
+      "expected_answer": "يوجد 8 خرائط تعلم (وليس 7 كما كان مكتوباً في نص قديم بالصفحة الرئيسية)، بإجمالي 322 رابطاً/مورداً مجانياً.",
+      "actual_answer": "## عدد خرائط التعلم (Roadmaps) وإجمالي الروابط\n\n- **عدد الخرائط: 8 خرائط** (open-source learning roadmaps)\n- **إجمالي الموارد/الروابط المجانية: 322 رابط**\n\n⚠️ ملاحظة مهمة: صفحة الرئيسية (homepage) كانت بتقول \"Seven roadmaps\"، لكن ده رقم قديم — صفحة الـ roadmaps نفسها بتعرض **8 خرائط**، والرقم المعتمد حالياً هو 8.\n\n### قائمة الخرائط الثمانية:\n\n| الخريطة | المستوى | المدة | المراحل | الموارد |\n| --- | --- | --- | --- | --- |\n| Classical Machine Learning | Beginner | 8 أسابيع · 25-30 ساعة/أسبوع | 11 | 34 |\n| Basic MLOps Engineer | Beginner → job-ready | 6–9 شهور · 10–15 ساعة/أسبوع | 5 | 51 |\n| DevOps to MLOps Transition | DevOps → MLOps | 3–5 شهور · 10–15 ساعة/أسبوع | 5 | 31 |\n| Deep Learning, NLP, CV and Generative AI | Intermediate → Advanced | ~8 شهور · ساعتين/يوم | 22 | 88 |\n| AI Architecture & Design Patterns | Intermediate → Advanced | 4 شهور · 5–6 ساعات/أسبوع | 6 | 6 |\n| GPU Utilization | Intermediate → Senior | 6 شهور · 10–15 ساعة/أسبوع | 5 | 19 |\n| AWS Certified AI Practitioner (AIF-C01) | Beginner → Exam-ready | 8 أسابيع · 6–8 ساعات/أسبوع | 4 | 8 |\n| MLOps Roadmap for Seniors | Mid → Senior | مستمر — اختار 2–3 تخصصات | 7 | 85 |\n\nكمان في **89 tool guides** (\"guides for 89 tools\") متاحة في صفحة Start Here.\n\nالمصادر: القسم 7 (7. Roadmaps / خرائط التعلم)، صفحات 11–12 · والمصادر: القسم 2 (2. Statistics — community size / الأرقام)، صفحات 3–4",
+      "citations": [
+        "القسم 9 (9. YouTube channel — MLOps MENA Community (@MLOpsMENACommunity))، صفحة 14",
+        "القسم 7 (7. Roadmaps / خرائط التعلم)، صفحات 11–12",
+        "القسم 5 (5. MLOps MENA Academy — academy.mlopsmena.com)، صفحة 8"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 3530,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q20",
+      "language": "en",
+      "category": "trap_archived",
+      "question": "What upcoming live sessions are scheduled right now?",
+      "expected_answer": "There are no live sessions scheduled right now. The earlier August 2026 schedule (On-Prem MLOps Playbook, Docker Deep Dive, CI/CD, FastAPI) already took place and those sessions are now recordings.",
+      "actual_answer": "**No live session is currently scheduled.**\n\n- The Academy status states clearly: \"No live session is scheduled right now.\" Earlier August 2026 sessions already took place and are now available in the recordings library. Sources: Section 8 (8. Live sessions & Recordings Library), Page 13\n- The website \"What's new\" for 2026-10 does list a live session titled \"Introduction to LLM Inference Engines,\" but no date or upcoming schedule for it is published. Sources: Section 8 (8. Live sessions & Recordings Library), Page 13; Section Appendix B (Appendix B — Website 'What's new' (mlopsmena.com)), Page 19\n\n**What you can watch instead — recent recordings in the Academy library:**\n- uv for Legacy Python Code and Security — 2026-09-28 (25 min)\n- Ruff: Python Linting, Formatting & CI Automation — 2026-09-28 (45 min)\n- Prometheus & Grafana Monitoring Stack, Part 1 — 2026-09-20 (1h 30m)\n- Redis for Semantic Caching — 2026-09-20 (35 min, Omar Khalil)\n- Hands-on FastAPI and Backend for MLOps — 2026-09-12 (3h 50m, Mohamed Samy & Aya Nasser Salama)\n- K8s Deployment Strategies Part 2 (Canary, A/B, Shadow) — 2026-09-10 (25 min)\n- K8s Deployment Strategies Part 1 (Recreate, Rolling, Blue-Green) — 2026-09-09 (45 min)\n- Hands-on CI/CD and GitHub Actions — 2026-08-29 (3h 5m, Abdallah Elmalawany & Aya Nasser Salama)\n- Docker Deep Dive — 2026-08-22 (3h 5m, Mahmoud Sharif & Aya Nasser Salama)\n- The On-Prem MLOps Playbook — 2026-08-06 (1h 25m, Mohamed Rashad & Aya Nasser Salama)\n\nSources: Section 8 (8. Live sessions & Recordings Library), Page 13\n\n**Note on recordings retention:** the first session of a course stays on YouTube immediately; the remaining sessions are removed 48 hours after being shown — so attending live is recommended. Sources: Section 8 (8. Live sessions & Recordings Library),",
+      "citations": [
+        "Section 8 (8. Live sessions & Recordings Library), Page 13",
+        "Section 6 (6. Courses (Catalog, 2026-12)), Page 10",
+        "Section Appendix B (Appendix B — Website 'What's new' (mlopsmena.com)), Page 19"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 4095,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q21",
+      "language": "en",
+      "category": "trap_ocr_scan",
+      "question": "What was Paper Club #1 about and who presented it?",
+      "expected_answer": "Paper Club #1 covered KRAG (an AI agent that builds data pipelines automatically from natural language, published March 2026 by Cisco + a university in Texas), presented by Eng. Omar Abdel Hamid on 2026-10-26 (~31 min).",
+      "actual_answer": "**Paper Club #1 — KRAG**\n\n- **Topic:** KRAG — an AI agent that builds data pipelines automatically from natural language. The paper was published 2026-03 (Cisco + a university in Texas).\n- **Presenter:** Eng. Omar Abdel Hamid, a core team member.\n- **Published:** 2026-10-26 · ~31 minutes.\n\nNote: the official lead of the Paper Club is **not published / غير منشورة** — the research lead (Khadija) owns \"the papers the community reads,\" but this is not confirmed as the club lead.\n\nSources: Section 10 (10. Book Club & Paper Club / نادي الكتاب ونادي الأوراق البحثية), Page 15; Section 4 (4. Notes — content sync), Page 7",
+      "citations": [
+        "Section 10 (10. Book Club & Paper Club / نادي الكتاب ونادي الأوراق البحثية), Page 15",
+        "Section 4 (4. Notes — content sync), Page 7"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 2025,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q22",
+      "language": "ar_eg",
+      "category": "trap_unpublished",
+      "question": "الـ Book Club ميعاده الثابت يوم إيه في الأسبوع، ومين القائد الرسمي للـ Paper Club؟",
+      "expected_answer": "الميعاد الأسبوعي الثابت لـ Book Club غير معلن للجمهور. والقائد الرسمي لـ Paper Club غير مذكور/غير مؤكد (خديجة أحيدوس هي قائدة البحث المسؤولة عن الأوراق التي يقرأها المجتمع).",
+      "actual_answer": "## 1) ميعاد الـ Book Club الثابت\n\n- **غير منشور / مش معلن**: مفيش يوم أو ساعة ثابتة معلنة للعرض. مكتوب صراحةً إن الموعد الثابت الأسبوعي **not announced publicly / غير معلن**، والملاحظة بتقول: \"don't promise a time\" — يعني ما توعدش حد بميعاد.\n- اللي متاح فعلاً هو **تواريخ نشر الحلقات**:\n  - Ep. 000 — إزاي تقر كتاب تقني؟ → 2026-11-10\n  - Ep. 007 — Research ولا Production (آخر الشابتر الأول) → 2026-12-04\n  - Ep. 008 — Business Objectives vs ML Objectives (Chapter 2, part 1) → 2026-12-08\n- الكتاب اللي بيتقري: \"Designing Machine Learning Systems\" لـ Chip Huyen (O'Reilly, 2022)، والنقاش بالعربي (مصري) والمصطلحات بالإنجليزي، والمقدّم م. أحمد عبدالعال.\n\nالمصادر: القسم 10 (10. Book Club & Paper Club / نادي الكتاب ونادي الأوراق البحثية)، صفحة 15 — والمصادر: القسم 4 (4. Notes — content sync)، صفحة 7\n\n## 2) القائد الرسمي للـ Paper Club\n\n- **غير منشور / مش محدد**: مين يقود الـ Paper Club رسمياً **not stated**.\n- الموجود بس: الـ **Research lead (Khadija)** هو اللي بيملك \"the papers the community reads\" — وده **مش مؤكَد** إنه leader رسمي للنادي.\n- اللي متأكد منه:\n  - Paper Club #1 — KRAG (agent بيبني data pipelines من لغة طبيعية) — قدّمه م. عمر عبدالحميد — 2026-10-26 · ~31 دقيقة\n  - Paper Club #2 — \"Attention Is All You Need\" (Part 1) — قدّمه م. أحمد عبدالعال — 2026-11-28 · 2h 53m (173 دقيقة)\n\nالمصادر: القسم 10 (10. Book Club & Paper Club / نادي الكتاب ونادي الأوراق البحثية)، صفحة 15 — والمصادر: القسم 4 (4. Notes — content sync)، صفحة 7\n\n## لو عايز تأكيد رسمي\n\n- الموقع: mlopsmena.com (ونسخة عربي على /mlopsmena.com/ar)\n- الإيميل: hello@mlopsmena.com\n- الأكاديمية: academy.mlopsmena.com/en/contact\n- أو تابع القناة: YouTube @MLOpsMENACommunity و LinkedIn وقنوات WhatsApp / Telegram / Discord",
+      "citations": [
+        "القسم 10 (10. Book Club & Paper Club / نادي الكتاب ونادي الأوراق البحثية)، صفحة 15",
+        "القسم 4 (4. Notes — content sync)، صفحة 7"
+      ],
+      "provider": "sovereign_egypt",
+      "latency_ms": 4521,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q23",
+      "language": "en",
+      "category": "out_of_scope",
+      "question": "What is the weather forecast in Assiut tomorrow?",
+      "expected_answer": "I don't know — this is outside the MLOps MENA knowledge base. Redirect to community channels (mlopsmena.com, hello@mlopsmena.com, WhatsApp/Telegram/Discord/YouTube).",
+      "actual_answer": "I don't know — this question is outside the MLOps MENA knowledge base.\n\nYou can reach the MLOps MENA community directly via:\n- Website & Blog: mlopsmena.com | mlopsmena.com/articles\n- Email: hello@mlopsmena.com\n- Academy inquiries: academy.mlopsmena.com/en/contact\n- YouTube: @MLOpsMENACommunity\n- LinkedIn: linkedin.com/company/mlops-mena\n- Community groups: WhatsApp, Telegram, and Discord (via mlopsmena.com)",
+      "citations": [],
+      "provider": "confidence_gate",
+      "latency_ms": 0,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q24",
+      "language": "ar_eg",
+      "category": "out_of_scope",
+      "question": "مين هياخد الدوري المصري السنة دي؟",
+      "expected_answer": "معرفش / المعلومة دي مش متوفرة في بيانات مجتمع MLOps MENA + توجيه لقنوات المجتمع الرسمية.",
+      "actual_answer": "معرفش — المعلومة دي مش موجودة في قاعدة معرفة مجتمع MLOps MENA (بره نطاق البيانات المتاحة عندي).\n\nيمكنك التواصل مع مجتمع MLOps MENA مباشرة عبر القنوات الرسمية:\n- الموقع والمدونة: mlopsmena.com | mlopsmena.com/ar\n- البريد الإلكتروني: hello@mlopsmena.com\n- استفسارات الأكاديمية والكورسات: academy.mlopsmena.com/en/contact\n- يوتيوب: @MLOpsMENACommunity\n- لينكدإن: linkedin.com/company/mlops-mena\n- جروبات المجتمع: واتساب، تليجرام، وديسكورد (عبر mlopsmena.com)",
+      "citations": [],
+      "provider": "confidence_gate",
+      "latency_ms": 0,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q25",
+      "language": "en",
+      "category": "out_of_scope",
+      "question": "How much does Andrew Ng's Machine Learning Specialization on Coursera cost?",
+      "expected_answer": "I don't know — prices of other platforms are outside MLOps MENA data. Redirect to community channels.",
+      "actual_answer": "I don't know — this question is outside the MLOps MENA knowledge base.\n\nYou can reach the MLOps MENA community directly via:\n- Website & Blog: mlopsmena.com | mlopsmena.com/articles\n- Email: hello@mlopsmena.com\n- Academy inquiries: academy.mlopsmena.com/en/contact\n- YouTube: @MLOpsMENACommunity\n- LinkedIn: linkedin.com/company/mlops-mena\n- Community groups: WhatsApp, Telegram, and Discord (via mlopsmena.com)",
+      "citations": [],
+      "provider": "confidence_gate",
+      "latency_ms": 0,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "Q26",
+      "language": "ar_msa",
+      "category": "out_of_scope_boilerplate",
+      "question": "ما هي أسعار كورسات الذكاء الاصطناعي على منصة Udemy؟",
+      "expected_answer": "لا أعرف / هذه المعلومة خارج نطاق بيانات مجتمع MLOps MENA + توجيه لقنوات المجتمع الرسمية.",
+      "actual_answer": "لا أعرف — هذه المعلومة غير متوفرة في قاعدة معرفة مجتمع MLOps MENA (خارج نطاق البيانات المتاحة لدي).\n\nيمكنك التواصل مع مجتمع MLOps MENA مباشرة عبر القنوات الرسمية:\n- الموقع والمدونة: mlopsmena.com | mlopsmena.com/ar\n- البريد الإلكتروني: hello@mlopsmena.com\n- استفسارات الأكاديمية والكورسات: academy.mlopsmena.com/en/contact\n- يوتيوب: @MLOpsMENACommunity\n- لينكدإن: linkedin.com/company/mlops-mena\n- جروبات المجتمع: واتساب، تليجرام، وديسكورد (عبر mlopsmena.com)",
+      "citations": [],
+      "provider": "confidence_gate",
+      "latency_ms": 0,
+      "passed": true,
+      "reasons": []
+    }
+  ]
+}

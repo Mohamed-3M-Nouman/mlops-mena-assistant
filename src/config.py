@@ -39,9 +39,11 @@ class Settings:
     # Primary LLM: Sovereign Egypt (Qwen Free Tier — 4M free tokens)
     sovereign_api_key: str = field(default_factory=lambda: os.getenv("SOVEREIGN_API_KEY", ""))
     sovereign_base_url: str = field(
-        default_factory=lambda: os.getenv("SOVEREIGN_BASE_URL", "https://api.sovereigneg.com/v1")
+        default_factory=lambda: os.getenv("SOVEREIGN_BASE_URL", "https://backend.sovereigneg.com/v1")
     )
-    sovereign_llm_model: str = field(default_factory=lambda: os.getenv("SOVEREIGN_LLM_MODEL", "qwen"))
+    sovereign_llm_model: str = field(
+        default_factory=lambda: os.getenv("SOVEREIGN_LLM_MODEL", "SovereignEG/Qwen4-35B-A3B")
+    )
 
     # Fallback LLM 1: Groq Free Tier
     groq_api_key: str = field(default_factory=lambda: os.getenv("GROQ_API_KEY", ""))
@@ -58,7 +60,9 @@ class Settings:
     # Embeddings
     embedding_provider: str = field(default_factory=lambda: os.getenv("EMBEDDING_PROVIDER", "local"))
     local_embedding_model: str = field(
-        default_factory=lambda: os.getenv("LOCAL_EMBEDDING_MODEL", "intfloat/multilingual-e5-small")
+        default_factory=lambda: os.getenv(
+            "LOCAL_EMBEDDING_MODEL", "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+        )
     )
     sovereign_embedding_model: str = field(
         default_factory=lambda: os.getenv("SOVEREIGN_EMBEDDING_MODEL", "")

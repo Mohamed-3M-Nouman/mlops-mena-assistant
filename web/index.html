@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MLOps MENA Assistant — Bilingual RAG Chatbot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-badge">M</div>
+        <div>
+          <h1>MLOps MENA Assistant</h1>
+          <p class="subtitle">Grounded Bilingual RAG · عربي (فصحى / مصري) &amp; English · Cited Answers</p>
+        </div>
+      </div>
+      <div class="status-pill" id="status-pill">
+        <span class="dot"></span>
+        <span id="status-text">Checking...</span>
+      </div>
+    </header>
+
+    <section class="suggestions" aria-label="Quick sample questions">
+      <button class="chip" data-q="بكام كورس الـ FDE وطريقة الدفع إزاي؟" dir="rtl">🇪🇬 بكام كورس الـ FDE وطريقة الدفع إزاي؟</button>
+      <button class="chip" data-q="لو أنا شغال DevOps أبدأ بأي roadmap؟" dir="rtl">🇪🇬 لو أنا شغال DevOps أبدأ بأي roadmap؟</button>
+      <button class="chip" data-q="من هم القادة الستة في فريق MLOps MENA؟" dir="rtl">🇸🇦 من هم القادة الستة في الفريق؟</button>
+      <button class="chip" data-q="What is the refund policy for paid courses?">🇬🇧 Refund policy for paid courses?</button>
+      <button class="chip" data-q="What year was MLOps MENA founded?">🔍 Founding year? (Trap test)</button>
+      <button class="chip" data-q="What upcoming live sessions are scheduled right now?">📅 Upcoming live sessions?</button>
+    </section>
+
+    <main class="chat-window" id="chat-window" role="log" aria-live="polite">
+      <div class="message bot" dir="rtl">
+        <div class="bubble">
+          <p>أهلاً بك في مساعد مجتمع <strong>MLOps MENA</strong>! اسألني بالعربي (فصحى أو عامية مصرية) أو بالإنجليزي عن المجتمع، الأكاديمية، الكورسات، خرائط التعلم، نادي الكتاب، نادي الأوراق البحثية، أو الفريق — وكل إجابة فيها المصدر (القسم ورقم الصفحة).</p>
+          <p dir="ltr" style="margin-top: 8px; opacity: 0.9;">Welcome! Ask in English, MSA Arabic, or Egyptian Arabic. Every answer is strictly grounded in the MLOps MENA knowledge base with exact section &amp; page citations.</p>
+        </div>
+      </div>
+    </main>
+
+    <form class="composer" id="chat-form">
+      <textarea
+        id="user-input"
+        rows="1"
+        placeholder="Ask about MLOps MENA... / اسأل عن مجتمع MLOps MENA بالعربي أو المصري..."
+        aria-label="Message input"
+        required
+      ></textarea>
+      <button type="submit" id="send-btn" aria-label="Send message">Send</button>
+    </form>
+
+    <footer class="footer-note">
+      <span>MLOps MENA Community × GDG Assiut</span>
+      <span>·</span>
+      <a href="https://mlopsmena.com" target="_blank" rel="noopener">mlopsmena.com</a>
+      <span>·</span>
+      <a href="mailto:hello@mlopsmena.com">hello@mlopsmena.com</a>
+    </footer>
+  </div>
+
+  <script src="/static/widget.js"></script>
+</body>
+</html>

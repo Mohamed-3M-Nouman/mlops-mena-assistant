@@ -1,0 +1,10 @@
+{
+  "built_at_utc": "2026-12-19T22:47:07.066637+00:00",
+  "num_chunks": 35,
+  "embedding_provider": "local",
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "embedding_dim": 384,
+  "chunks_file": "chunks.jsonl",
+  "faiss_file": "faiss.index",
+  "bm25_file": "bm25.pkl"
+}
