@@ -14,7 +14,7 @@ flowchart TD
         EXT --> CLN["Programmatic Cleaner: Boilerplate, OCR Repair, Normalization, Table Merging, Dedup, FAQ Re-pair"]
         CLN --> OUT["Committed Clean KB (JSONL + Markdown + cleaning_report.json)"]
         OUT --> CHK["Structure-Aware Chunker (Section + True 1-Based PDF Page Metadata)"]
-        CHK --> VEC["FAISS IndexFlatIP (intfloat/multilingual-e5-small, CPU)"]
+        CHK --> VEC["FAISS IndexFlatIP (paraphrase-multilingual-MiniLM-L12-v2, CPU)"]
         CHK --> BM25["BM25Okapi Index (Arabic-Normalized)"]
     end
 
@@ -114,11 +114,11 @@ python -m src.bot.telegram_bot
 | Variable | Required? | Purpose |
 |---|---|---|
 | `SOVEREIGN_API_KEY` | Optional (Primary LLM) | Sovereign Egypt API key for **Qwen Free Tier (4M free tokens)** |
-| `SOVEREIGN_BASE_URL` | Optional | OpenAI-compatible base URL (default: `https://api.sovereigneg.com/v1`) |
+| `SOVEREIGN_BASE_URL` | Optional | OpenAI-compatible base URL (default: `https://backend.sovereigneg.com/v1`) |
 | `SOVEREIGN_LLM_MODEL` | Optional | Free-tier Qwen model identifier on SovereignEG |
 | `GROQ_API_KEY` | Optional (Fallback 1) | Groq Free Tier API key (`llama-3.3-70b-versatile`) |
 | `GEMINI_API_KEY` | Optional (Fallback 2) | Google AI Studio Free Tier API key (`gemini-2.5-flash`) |
-| `EMBEDDING_PROVIDER` | Default: `local` | `local` (`intfloat/multilingual-e5-small`, CPU, `$0`), `sovereign`, or `gemini` |
+| `EMBEDDING_PROVIDER` | Default: `local` | `local` (`sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`, CPU, `$0`), `sovereign`, or `gemini` |
 | `TELEGRAM_BOT_TOKEN` | For Telegram channel | Bot token from `@BotFather` |
 | `TELEGRAM_WEBHOOK_SECRET` | Recommended | Random secret token to authenticate Telegram webhook calls |
 | `PUBLIC_BASE_URL` | For Production Webhook | Public HTTPS URL of the deployed Space (registers webhook automatically on startup) |
@@ -145,7 +145,7 @@ python -m src.bot.telegram_bot
 | Service / Component | Tier & Free Limits | Expected Monthly Cost | What Happens When a Limit Is Hit? |
 |---|---|---:|---|
 | **PDF Extraction & OCR** (`PyMuPDF`, `pdfplumber`, `Tesseract`) | Open-source, runs locally / at build time | **\$0** | No API limit. |
-| **Embeddings** (`intfloat/multilingual-e5-small` on CPU) | Open-source, runs inside container (~470 MB) | **\$0** | No external rate limit. |
+| **Embeddings** (`paraphrase-multilingual-MiniLM-L12-v2` on CPU) | Open-source, runs inside container (~470 MB) | **\$0** | No external rate limit. |
 | **Vector & Sparse Search** (`FAISS CPU` + `rank_bm25`) | Open-source, local index (< 5 MB) | **\$0** | No external rate limit. |
 | **Primary LLM — Sovereign Egypt (Qwen Free Tier)** | **4,000,000 free tokens** (~1,500–2,000 RAG turns) | **\$0** | Automatic instant failover to **Groq Free Tier**. |
 | **Fallback LLM 1 — Groq Free Tier** (`llama-3.3-70b-versatile`) | ~30 req/min, ~1,000 req/day, ~100K tokens/day | **\$0** | Automatic instant failover to **Google Gemini Free Tier**. |
