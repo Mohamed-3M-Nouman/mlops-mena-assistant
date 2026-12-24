@@ -1,0 +1,16 @@
+{
+  "fluid": true,
+  "functions": {
+    "api/index.py": {
+      "maxDuration": 60,
+      "includeFiles": "{data/index/**,web/**}",
+      "excludeFiles": "{data/raw/**,data/processed/**,docs/**,eval/**,frontend/**,tests/**,scripts/**,.venv/**,.tessdata/**}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/api/index.py"
+    }
+  ]
+}

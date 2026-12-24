@@ -2,9 +2,9 @@
 Multi-provider Embedding Wrapper ($0 CPU-friendly by default).
 
 Supports:
-- `local` (default): `intfloat/multilingual-e5-small` via sentence-transformers on CPU
-  (open-source, $0 forever, strong Arabic/Egyptian <-> English cross-lingual retrieval).
-- `sovereign`: OpenAI-compatible embeddings on Sovereign Egypt (when free tier available).
+- `local` (default): `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` via sentence-transformers on CPU
+  (open-source, $0 forever, 384-dim Arabic/Egyptian <-> English cross-lingual retrieval; also auto-prefixes `e5` models).
+- `sovereign`: OpenAI-compatible embeddings on Sovereign Egypt (`qwen3-embedding-8b`, with `bge-m3` fallback).
 - `gemini`: Google Gemini `gemini-embedding-001` free tier via REST API.
 """
 from __future__ import annotations
@@ -38,7 +38,7 @@ class EmbeddingProvider(ABC):
 
 
 class LocalE5Embeddings(EmbeddingProvider):
-    """CPU-friendly open-source multilingual E5 embeddings (with mandatory query/passage prefixes)."""
+    """CPU-friendly open-source multilingual sentence embeddings (auto-adds E5 query/passage prefixes when needed)."""
 
     def __init__(self, model_name: str | None = None) -> None:
         from sentence_transformers import SentenceTransformer
@@ -70,7 +70,7 @@ class LocalE5Embeddings(EmbeddingProvider):
 
 
 class SovereignOpenAIEmbeddings(EmbeddingProvider):
-    """OpenAI-compatible embeddings endpoint for Sovereign Egypt (only use if included in free tier)."""
+    """OpenAI-compatible embeddings endpoint for Sovereign Egypt (`qwen3-embedding-8b`, with `bge-m3` fallback)."""
 
     def __init__(self, model_name: str | None = None) -> None:
         from openai import OpenAI
@@ -78,10 +78,12 @@ class SovereignOpenAIEmbeddings(EmbeddingProvider):
         if not settings.sovereign_api_key:
             raise ValueError("SOVEREIGN_API_KEY is required for EMBEDDING_PROVIDER=sovereign")
         self.provider_name = "sovereign"
-        self.model_name = model_name or settings.sovereign_embedding_model
-        if not self.model_name:
-            raise ValueError("SOVEREIGN_EMBEDDING_MODEL must be set for EMBEDDING_PROVIDER=sovereign")
-        self._client = OpenAI(api_key=settings.sovereign_api_key, base_url=settings.sovereign_base_url)
+        self.model_name = model_name or settings.sovereign_embedding_model or "qwen3-embedding-8b"
+        self._client = OpenAI(
+            api_key=settings.sovereign_api_key,
+            base_url=settings.sovereign_base_url,
+            timeout=15.0,
+        )
 
     def _embed(self, texts: Sequence[str]) -> np.ndarray:
         resp = self._client.embeddings.create(model=self.model_name, input=list(texts))

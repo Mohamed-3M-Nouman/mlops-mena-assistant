@@ -1,0 +1,16 @@
+.venv/
+.tessdata/
+.local_history/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+frontend/
+data/raw/
+data/processed/
+docs/
+eval/
+tests/
+scripts/
+.env
+.env.*
+*.log

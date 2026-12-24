@@ -1,5 +1,5 @@
 """
-Build & persist hybrid retrieval indices (FAISS Dense + BM25 Sparse) from cleaned JSONL.
+Build & persist hybrid retrieval indices (NumPy/FAISS Dense + BM25 Sparse) from cleaned JSONL.
 """
 from __future__ import annotations
 
@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-import faiss
+import numpy as np
 from rank_bm25 import BM25Okapi
 
 from src.config import settings
@@ -33,16 +33,26 @@ def build_indices(
     chunks = build_chunks(clean_jsonl_path=clean_jsonl_path)
     chunks_path = save_chunks(chunks, out_path=index_dir / "chunks.jsonl")
 
-    # 2. Build FAISS dense index (IndexFlatIP on L2-normalized vectors == cosine similarity)
+    # 2. Build dense vectors (vectors.npy + optional FAISS IndexFlatIP when faiss is installed)
     embedder = get_embedding_provider(embedding_provider)
     doc_texts = [c.embed_text for c in chunks]
-    vectors = embedder.embed_documents(doc_texts)
+    vectors = np.asarray(embedder.embed_documents(doc_texts), dtype="float32")
     dim = int(vectors.shape[1])
 
-    faiss_index = faiss.IndexFlatIP(dim)
-    faiss_index.add(vectors)
-    faiss_path = index_dir / "faiss.index"
-    faiss.write_index(faiss_index, str(faiss_path))
+    vectors_path = index_dir / "vectors.npy"
+    np.save(vectors_path, np.asarray(vectors, dtype="float32"))
+
+    faiss_name: str | None
+    try:
+        import faiss
+
+        faiss_index = faiss.IndexFlatIP(dim)
+        faiss_index.add(vectors)
+        faiss_path = index_dir / "faiss.index"
+        faiss.write_index(faiss_index, str(faiss_path))
+        faiss_name = faiss_path.name
+    except ImportError:
+        faiss_name = None
 
     # 3. Build BM25 sparse index on Arabic-normalized search_text
     tokenized_corpus = [tokenize_for_bm25(c.search_text) for c in chunks]
@@ -59,7 +69,8 @@ def build_indices(
         "embedding_model": embedder.model_name,
         "embedding_dim": dim,
         "chunks_file": chunks_path.name,
-        "faiss_file": faiss_path.name,
+        "vectors_file": vectors_path.name,
+        "faiss_file": faiss_name,
         "bm25_file": bm25_path.name,
     }
     meta_path = index_dir / "index_meta.json"

@@ -145,7 +145,7 @@ async def telegram_webhook(
         raise HTTPException(status_code=403, detail="Invalid webhook secret")
     update = await request.json()
     asst = get_assistant()
-    asyncio.create_task(handle_telegram_update(update, asst))
+    await handle_telegram_update(update, asst)
     return {"ok": True}
 
 

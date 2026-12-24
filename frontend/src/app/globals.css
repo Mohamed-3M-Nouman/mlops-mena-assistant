@@ -1,0 +1,400 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ==========================================================================
+   MLOps MENA Visual Identity Tokens (extracted directly from mlopsmena.com)
+   Light Mode default (:root) + Dark Mode (.dark)
+   ========================================================================== */
+:root {
+  --brand-teal: #33cec0;
+  --brand-cyan: #2cacd1;
+  --brand-cyan-bright: #22c3e6;
+  --brand-amber: #ec9723;
+  --brand-amber-light: #f5a623;
+
+  --bg: #fafbfd;
+  --bg-alt: #f3f6fb;
+  --surface: #ffffff;
+  --surface-hover: #ffffff;
+  --surface-2: #f1f5fa;
+  --nav-bg: rgba(255, 255, 255, 0.88);
+
+  --fg: #08142e;
+  --body: #33415a;
+  --muted: #586680;
+  --faint: #6e7c96;
+
+  --line: rgba(15, 33, 64, 0.11);
+  --line-strong: rgba(15, 33, 64, 0.18);
+  --hex: rgba(15, 33, 64, 0.055);
+
+  --c-teal: #0b7a71;
+  --c-cyan: #0e7c99;
+  --c-amber: #a96208;
+  --c-violet: #5b37d4;
+
+  --brandtext-1: #0d9c90;
+  --brandtext-2: #0e7c99;
+  --brandtext-3: #bf7407;
+
+  --glow-1: rgba(51, 206, 192, 0.15);
+  --glow-2: rgba(236, 151, 35, 0.13);
+
+  --card-shadow: 0 1px 2px rgba(15, 33, 64, 0.05), 0 10px 28px -18px rgba(15, 33, 64, 0.18);
+  --card-shadow-hover: 0 6px 24px -10px rgba(14, 124, 153, 0.22);
+
+  --user-bubble-bg: #08142e;
+  --user-bubble-border: transparent;
+  --code-bg: #f1f5fa;
+  --code-border: rgba(15, 33, 64, 0.12);
+  --code-fg: #0e7c99;
+
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #08142e;
+  --bg-alt: #050d1f;
+  --surface: rgba(255, 255, 255, 0.035);
+  --surface-hover: rgba(255, 255, 255, 0.06);
+  --surface-2: #0b1934;
+  --nav-bg: rgba(8, 20, 46, 0.85);
+
+  --fg: #ffffff;
+  --body: #cbd5e1;
+  --muted: #94a3b8;
+  --faint: #7a8aa0;
+
+  --line: rgba(255, 255, 255, 0.1);
+  --line-strong: rgba(255, 255, 255, 0.16);
+  --hex: rgba(255, 255, 255, 0.048);
+
+  --c-teal: #33cec0;
+  --c-cyan: #22c3e6;
+  --c-amber: #f5a623;
+  --c-violet: #a78bfa;
+
+  --brandtext-1: #33cec0;
+  --brandtext-2: #22c3e6;
+  --brandtext-3: #f5a623;
+
+  --glow-1: rgba(51, 206, 192, 0.13);
+  --glow-2: rgba(236, 151, 35, 0.11);
+
+  --card-shadow: none;
+  --card-shadow-hover: 0 18px 46px -22px rgba(44, 172, 209, 0.45);
+
+  --user-bubble-bg: #0f254a;
+  --user-bubble-border: rgba(51, 206, 192, 0.32);
+  --code-bg: rgba(11, 25, 52, 0.9);
+  --code-border: rgba(255, 255, 255, 0.14);
+  --code-fg: #33cec0;
+
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+  overflow-x: hidden;
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans), var(--font-arabic), system-ui, -apple-system, sans-serif;
+}
+
+html[lang="ar"] body {
+  font-family: var(--font-arabic), var(--font-sans), system-ui, -apple-system, sans-serif;
+}
+
+.font-arabic {
+  font-family: var(--font-arabic), var(--font-sans), system-ui, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Signature Brand Gradients & Motifs */
+.brand-gradient {
+  background-image: linear-gradient(100deg, #33cec0, #2cacd1 42%, #ec9723);
+}
+
+.brand-text {
+  background-image: linear-gradient(
+    90deg,
+    var(--brandtext-1),
+    var(--brandtext-2) 45%,
+    var(--brandtext-3)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.dark .brand-text-glow {
+  filter: drop-shadow(0 0 22px rgba(44, 172, 209, 0.35));
+}
+
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+  background-image: linear-gradient(100deg, #33cec0, #2cacd1 42%, #ec9723);
+  color: #050d1f;
+  font-weight: 600;
+  box-shadow: 0 10px 30px -12px rgba(51, 206, 192, 0.72);
+  transition: filter 0.18s ease, transform 0.15s ease, box-shadow 0.18s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  filter: brightness(1.07);
+  transform: translateY(-1px);
+  box-shadow: 0 14px 34px -12px rgba(51, 206, 192, 0.85);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translateY(0) scale(0.985);
+}
+
+.btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.ambient-canvas {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse 75% 48% at 14% -8%, var(--glow-1), transparent 62%),
+    radial-gradient(ellipse 68% 48% at 88% 4%, var(--glow-2), transparent 62%);
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(to right, var(--hex) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--hex) 1px, transparent 1px);
+  background-size: 46px 46px;
+  mask-image: radial-gradient(ellipse 78% 72% at 50% 42%, black 35%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 78% 72% at 50% 42%, black 35%, transparent 100%);
+}
+
+.card-elevated {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--card-shadow);
+  backdrop-filter: blur(8px);
+}
+
+.card-hover {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.card-hover::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 2px;
+  background-image: linear-gradient(90deg, #33cec0, #2cacd1 45%, #ec9723);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.24s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  border-color: rgba(44, 172, 209, 0.42);
+  background-color: var(--surface-hover);
+  box-shadow: var(--card-shadow-hover);
+}
+
+.card-hover:hover::before {
+  transform: scaleX(1);
+}
+
+/* Live Pulse Dot */
+@keyframes livePulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(51, 206, 192, 0.55);
+  }
+  65% {
+    box-shadow: 0 0 0 7px rgba(51, 206, 192, 0);
+  }
+}
+
+.live-dot {
+  background-color: #33cec0;
+  animation: livePulse 2.2s infinite ease-out;
+}
+
+/* Typing indicator */
+@keyframes typingBounce {
+  0%, 80%, 100% {
+    opacity: 0.35;
+    transform: scale(0.82);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+.typing-dot {
+  animation: typingBounce 1.2s infinite ease-in-out;
+}
+.typing-dot:nth-child(2) {
+  animation-delay: 0.18s;
+}
+.typing-dot:nth-child(3) {
+  animation-delay: 0.36s;
+}
+
+/* Subtle Custom Scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: 999px;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* ==========================================================================
+   Rich Grounded Markdown Styling inside Assistant Cards
+   ========================================================================== */
+.markdown-body > *:first-child {
+  margin-top: 0;
+}
+
+.markdown-body > *:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-body p {
+  margin: 0.5em 0;
+  color: var(--body);
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4 {
+  color: var(--fg);
+  font-weight: 700;
+  margin: 0.85em 0 0.35em;
+  line-height: 1.35;
+}
+
+.markdown-body h2 {
+  font-size: 1.04rem;
+}
+
+.markdown-body h3,
+.markdown-body h4 {
+  font-size: 0.96rem;
+}
+
+.markdown-body strong {
+  color: var(--fg);
+  font-weight: 600;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+  margin: 0.5em 0;
+  padding-inline-start: 1.45em;
+  color: var(--body);
+}
+
+.markdown-body ul {
+  list-style-type: disc;
+}
+
+.markdown-body ol {
+  list-style-type: decimal;
+}
+
+.markdown-body li {
+  margin: 0.3em 0;
+}
+
+.markdown-body code {
+  background: var(--code-bg);
+  border: 1px solid var(--code-border);
+  border-radius: 6px;
+  padding: 1px 6px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.84em;
+  color: var(--code-fg);
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.markdown-body a {
+  color: var(--c-cyan);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.markdown-body a:hover {
+  opacity: 0.85;
+}
+
+.markdown-body hr {
+  border: none;
+  border-top: 1px solid var(--line);
+  margin: 0.85em 0;
+}
+
+.markdown-body .md-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 0.75em 0;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+
+.markdown-body table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.markdown-body th,
+.markdown-body td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: start;
+  vertical-align: top;
+  color: var(--body);
+}
+
+.markdown-body th {
+  background-color: var(--surface-2);
+  color: var(--fg);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.markdown-body tr:last-child td {
+  border-bottom: none;
+}

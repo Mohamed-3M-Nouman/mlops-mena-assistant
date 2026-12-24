@@ -45,8 +45,8 @@ class MLOpsMENAAssistant:
     ) -> None:
         self.retriever = retriever or HybridRetriever()
         self.llm = llm_client or MultiProviderLLMClient()
-        # For multilingual-e5 cosine similarity, in-scope queries typically score >= 0.77 while
-        # unrelated OOS queries score lower and have ~0 BM25 overlap. We use a joint gate.
+        # For local multilingual cosine similarity, in-scope queries score clearly higher than
+        # unrelated OOS queries (which also have ~0 BM25 overlap). We use a joint gate.
         self.dense_threshold = dense_threshold if dense_threshold is not None else settings.confidence_threshold
 
     def answer(self, question: str) -> AssistantResponse:

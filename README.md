@@ -14,13 +14,13 @@ flowchart TD
         EXT --> CLN["Programmatic Cleaner: Boilerplate, OCR Repair, Normalization, Table Merging, Dedup, FAQ Re-pair"]
         CLN --> OUT["Committed Clean KB (JSONL + Markdown + cleaning_report.json)"]
         OUT --> CHK["Structure-Aware Chunker (Section + True 1-Based PDF Page Metadata)"]
-        CHK --> VEC["FAISS IndexFlatIP (paraphrase-multilingual-MiniLM-L12-v2, CPU)"]
+        CHK --> VEC["NumPy vectors.npy (SovereignEG qwen3-embedding-8b / local CPU)"]
         CHK --> BM25["BM25Okapi Index (Arabic-Normalized)"]
     end
 
     subgraph Online["2. Online 4-Node Agentic RAG Engine (FastAPI)"]
         USR["User Question (EN / AR MSA / Egyptian AR)"] --> QA["Node 1: Query Analyzer (Language Detect + Bilingual Expansion + OOS Screen)"]
-        QA --> RET["Node 2: Hybrid Retriever (FAISS + BM25 + RRF)"]
+        QA --> RET["Node 2: Hybrid Retriever (NumPy vectors.npy + BM25 + RRF, auto BM25 fallback)"]
         VEC --> RET
         BM25 --> RET
         RET --> GATE{"Confidence Gate"}
@@ -52,8 +52,8 @@ Benchmarking `PyMuPDF` vs `pdfplumber` (`scripts/benchmark_extractors.py`) revea
 
 ## 2. Live Demo & Branches
 
-- **Live Web Chat UI (RTL/LTR):** *(Update with Hugging Face Spaces URL upon deployment)*
-- **Live Telegram Bot:** *(Update with `@YourBotUsername` upon deployment)*
+- **Web Chat UI (RTL/LTR):** Primary UI is `frontend/` (Next.js, Vercel-ready — live URL TBD upon deployment). Legacy `web/` remains intact for local FastAPI serving and tests.
+- **Live Telegram Bot:** [@mlops_mena_assistant_bot](https://t.me/mlops_mena_assistant_bot)
 - **Main Branch (`main`):** Full Agentic RAG + Hybrid Retrieval + Multi-Provider Free-Tier LLM (`SovereignEG Qwen -> Groq -> Gemini`).
 - **No-LLM Bonus Branch (`no-llm`):** Classic Search (**BM25 + TF-IDF**) + Extractive/Templated cited answers with **zero LLM**.
 
@@ -76,17 +76,20 @@ python -m venv .venv
 # Linux / macOS:
 # source .venv/bin/activate
 
-# Install CPU-only PyTorch first (fast & lightweight)
-pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0
+# Lean serverless runtime dependencies (Vercel deployment — no PyTorch/FAISS)
 pip install -r requirements.txt
+
+# Or full local setup (offline PDF/OCR, local CPU embeddings, and pytest)
+pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0
+pip install -r requirements-local.txt
 
 cp .env.example .env
 # Edit .env with your FREE-TIER API keys (at least one of SOVEREIGN_API_KEY, GROQ_API_KEY, or GEMINI_API_KEY)
 ```
 
-### Rebuild Clean Data & FAISS/BM25 Index from the Messy PDF
+### Rebuild Clean Data & NumPy/BM25 Index from the Messy PDF
 ```bash
-# Full end-to-end rebuild (PDF -> OCR -> Clean JSONL/MD -> FAISS + BM25 Index)
+# Full end-to-end rebuild (PDF -> OCR -> Clean JSONL/MD -> NumPy vectors.npy + BM25 Index)
 python scripts/build_pipeline.py
 
 # Or rebuild cleaning + index reusing cached raw extraction:
@@ -115,28 +118,37 @@ python -m src.bot.telegram_bot
 |---|---|---|
 | `SOVEREIGN_API_KEY` | Optional (Primary LLM) | Sovereign Egypt API key for **Qwen Free Tier (4M free tokens)** |
 | `SOVEREIGN_BASE_URL` | Optional | OpenAI-compatible base URL (default: `https://backend.sovereigneg.com/v1`) |
-| `SOVEREIGN_LLM_MODEL` | Optional | Free-tier Qwen model identifier on SovereignEG |
+| `SOVEREIGN_LLM_MODEL` | Optional | Free-tier Qwen model identifier on SovereignEG (default: `SovereignEG/Qwen4-35B-A3B`) |
+| `SOVEREIGN_EMBEDDING_MODEL` | Optional | SovereignEG embedding model (default: `qwen3-embedding-8b`, 4096-dim; fallback: `bge-m3`) |
 | `GROQ_API_KEY` | Optional (Fallback 1) | Groq Free Tier API key (`llama-3.3-70b-versatile`) |
 | `GEMINI_API_KEY` | Optional (Fallback 2) | Google AI Studio Free Tier API key (`gemini-2.5-flash`) |
-| `EMBEDDING_PROVIDER` | Default: `local` | `local` (`sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`, CPU, `$0`), `sovereign`, or `gemini` |
+| `EMBEDDING_PROVIDER` | Default: `local` | `sovereign` (Vercel serverless production via `.env`/Env Vars), `local` (default offline CPU `sentence-transformers`), or `gemini` |
+| `LOCAL_EMBEDDING_MODEL` | Optional | Local SentenceTransformer model (default: `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`, 384-dim) |
 | `TELEGRAM_BOT_TOKEN` | For Telegram channel | Bot token from `@BotFather` |
 | `TELEGRAM_WEBHOOK_SECRET` | Recommended | Random secret token to authenticate Telegram webhook calls |
-| `PUBLIC_BASE_URL` | For Production Webhook | Public HTTPS URL of the deployed Space (registers webhook automatically on startup) |
+| `PUBLIC_BASE_URL` | For Production Webhook | Deployed Vercel Backend HTTPS URL (`https://<your-backend>.vercel.app`, registers webhook automatically on startup) |
 
 ---
 
-## 5. Production Deployment (`$0` on Hugging Face Spaces Docker)
+## 5. Production Deployment (`$0` on Vercel Hobby)
 
-1. Create a new **Hugging Face Space** -> select **Docker (Blank)** -> Hardware: **CPU basic (2 vCPU, 16 GB RAM — Free)**.
-2. Push this repository to the Space (or connect via GitHub Actions).
-3. In Space **Settings -> Variables and secrets**, add:
-   - Secrets: `SOVEREIGN_API_KEY` (and/or `GROQ_API_KEY`, `GEMINI_API_KEY`), `TELEGRAM_BOT_TOKEN`, `TELEGRAM_WEBHOOK_SECRET`.
-   - Variable: `PUBLIC_BASE_URL=https://<your-space>.hf.space`.
-4. On startup, the container automatically serves:
-   - **Web Chat UI (RTL/LTR):** `https://<your-space>.hf.space/`
-   - **Health Check:** `https://<your-space>.hf.space/health`
-   - **Telegram Bot Webhook:** auto-registered at `https://<your-space>.hf.space/api/telegram/webhook`
-5. Keep the Space warm on presentation day using a free 5-minute HTTP monitor (e.g., UptimeRobot pinging `/health`).
+Deploy the backend and frontend as **two Vercel Hobby (`$0/month`) projects** from the same GitHub repository:
+
+### A. Backend (Root Directory: `.`)
+- Uses `api/index.py`, `vercel.json` (Fluid Compute, `maxDuration: 60`), and lean `requirements.txt` (no PyTorch/FAISS).
+- Configure **Environment Variables** in Vercel:
+  - Required: `SOVEREIGN_API_KEY`, `EMBEDDING_PROVIDER=sovereign`, `SOVEREIGN_EMBEDDING_MODEL=qwen3-embedding-8b`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_WEBHOOK_SECRET`, `PUBLIC_BASE_URL=https://<your-backend>.vercel.app`
+  - Optional fallbacks: `GROQ_API_KEY`, `GEMINI_API_KEY`
+- Deployed endpoints:
+  - **Health Check:** `https://<your-backend>.vercel.app/health`
+  - **Chat API:** `https://<your-backend>.vercel.app/api/chat`
+  - **Telegram Bot Webhook:** `https://<your-backend>.vercel.app/api/telegram/webhook`
+- **Telegram Bot (`@mlops_mena_assistant_bot`):** webhook is registered to `https://<your-backend>.vercel.app/api/telegram/webhook` via Telegram `setWebhook` / startup registration.
+
+### B. Frontend (Root Directory: `frontend`)
+- Next.js 15 branded UI (`mlopsmena.com` visual identity with automatic RTL/LTR).
+- Configure **Environment Variable** in Vercel:
+  - `BACKEND_API_URL=https://<your-backend>.vercel.app`
 
 ---
 
@@ -145,12 +157,12 @@ python -m src.bot.telegram_bot
 | Service / Component | Tier & Free Limits | Expected Monthly Cost | What Happens When a Limit Is Hit? |
 |---|---|---:|---|
 | **PDF Extraction & OCR** (`PyMuPDF`, `pdfplumber`, `Tesseract`) | Open-source, runs locally / at build time | **\$0** | No API limit. |
-| **Embeddings** (`paraphrase-multilingual-MiniLM-L12-v2` on CPU) | Open-source, runs inside container (~470 MB) | **\$0** | No external rate limit. |
-| **Vector & Sparse Search** (`FAISS CPU` + `rank_bm25`) | Open-source, local index (< 5 MB) | **\$0** | No external rate limit. |
+| **Embeddings** (`SovereignEG qwen3-embedding-8b`, 4096-dim, `bge-m3` fallback) | `~0.006 EGP` one-time index build (35 chunks) + `~0.06 EGP` per 1,000 queries from SovereignEG gift credit (or `\$0` local CPU fallback) | **\$0** (gift credit) | Automatic graceful fallback to **BM25-only retrieval** in `src/rag/retriever.py` (zero crash, zero stack trace) if the API key is missing, credit runs out, or the API fails. |
+| **Vector & Sparse Search** (`NumPy vectors.npy` + `rank_bm25`) | Open-source, local index (`< 1 MB`: `vectors.npy` 560 KB + `bm25.pkl` 71 KB) | **\$0** | No external rate limit. |
 | **Primary LLM — Sovereign Egypt (Qwen Free Tier)** | **4,000,000 free tokens** (~1,500–2,000 RAG turns) | **\$0** | Automatic instant failover to **Groq Free Tier**. |
 | **Fallback LLM 1 — Groq Free Tier** (`llama-3.3-70b-versatile`) | ~30 req/min, ~1,000 req/day, ~100K tokens/day | **\$0** | Automatic instant failover to **Google Gemini Free Tier**. |
 | **Fallback LLM 2 — Google Gemini Free Tier** (`gemini-2.5-flash`) | ~10–15 req/min, ~250–1,000 req/day | **\$0** | Automatic graceful **Extractive Fallback** (returns top grounded chunks + citations with zero LLM, no crash/stack trace). |
-| **Hosting — Hugging Face Spaces (Docker CPU Basic)** | 2 vCPU, 16 GB RAM, unlimited public traffic | **\$0** | Sleeps after 48h inactivity; prevented via free `/health` ping; wakes automatically on first request. |
+| **Hosting — Vercel Hobby (Python Serverless Backend + Next.js Frontend)** | Fluid Compute, `maxDuration: 60`, no 48-hour sleep | **\$0 / month** | Automatic serverless scaling within Hobby plan limits. |
 | **Telegram Bot API** | Free (up to 30 msg/sec) | **\$0** | Per-user sliding-window rate limit (15 msg/min) returns a polite wait notice. |
 | **Total** | | **\$0 / month** | |
 
@@ -175,6 +187,8 @@ python eval/run_eval.py --tag main
 | **Hallucination Risk** | Very low (strictly grounded + Confidence Gate + Citation Verifier) | **0% generative hallucination** (verbatim extractive snippets only) |
 | **Language Switching & Fluency** | Answers Egyptian Arabic & MSA naturally even when source chunk is English; synthesizes across multiple chunks | Cannot translate English-only source paragraphs into Arabic or paraphrase Egyptian idioms fluently |
 | **Where `no-llm` Is Good Enough** | — | Direct lookups (emails, links, single-table rows, prices, FAQ exact hits, ultra-low-latency / offline deployments) |
+
+> **Note (Serverless Rebuild Verification):** Rebuilding the `main` index with `SovereignEG qwen3-embedding-8b` + `vectors.npy` (`4096-dim`, `< 120 MB` serverless RAM) also achieved **26/26 (100.0%)** in `eval/run_eval.py` (`avg 8956.3 ms`) and **28/28 pytest** passing.
 
 ### Per-Question Comparison (Same 26 Evaluation Questions)
 

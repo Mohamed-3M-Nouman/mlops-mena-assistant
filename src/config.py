@@ -65,19 +65,13 @@ class Settings:
         )
     )
     sovereign_embedding_model: str = field(
-        default_factory=lambda: os.getenv("SOVEREIGN_EMBEDDING_MODEL", "")
+        default_factory=lambda: os.getenv("SOVEREIGN_EMBEDDING_MODEL", "qwen3-embedding-8b")
     )
     gemini_embedding_model: str = field(
         default_factory=lambda: os.getenv("GEMINI_EMBEDDING_MODEL", "gemini-embedding-001")
     )
 
     # Retrieval
-    use_reranker: bool = field(
-        default_factory=lambda: os.getenv("USE_RERANKER", "true").lower() in ("1", "true", "yes")
-    )
-    reranker_model: str = field(
-        default_factory=lambda: os.getenv("RERANKER_MODEL", "BAAI/bge-reranker-v2-m3")
-    )
     retrieval_top_k: int = field(default_factory=lambda: int(os.getenv("RETRIEVAL_TOP_K", "5")))
     confidence_threshold: float = field(
         default_factory=lambda: float(os.getenv("CONFIDENCE_THRESHOLD", "0.35"))

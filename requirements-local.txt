@@ -1,0 +1,21 @@
+# Local/offline development dependencies for MLOps MENA Assistant (CPU-friendly, $0 stack)
+# Note: install CPU-only PyTorch first to avoid downloading heavy CUDA wheels:
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0
+
+-r requirements.txt
+
+# PDF Extraction & OCR
+pymupdf==2.3
+pdfplumber==0.11.11
+pytesseract==0.3.13
+pillow==13.0.0
+python-bidi==0.6.12
+arabic-reshaper==3.1.0
+
+# Local Embeddings, FAISS & Classic Search
+sentence-transformers==6.3.0
+faiss-cpu==1.16.1
+scikit-learn==1.9.1
+
+# Testing
+pytest==9.2.0

@@ -7,7 +7,9 @@ Supports both:
 from __future__ import annotations
 
 import asyncio
+import html
 import logging
+import re
 import time
 from collections import defaultdict
 from typing import Any
@@ -64,19 +66,83 @@ def _is_rate_limited(chat_id: int) -> bool:
     return False
 
 
+_CODE_SPAN_RE = re.compile(r"`([^`\n]+)`")
+_LINK_RE = re.compile(r"\[([^\[\]\n]+)\]\(((?:https?://|mailto:)[^\s)]+)\)", re.IGNORECASE)
+_BOLD_RE = re.compile(r"\*\*(.+?)\*\*")
+_HEADING_RE = re.compile(r"^#{1,6}\s+(.+)$", re.MULTILINE)
+
+
+def _markdown_to_telegram_html(text: str) -> str:
+    """Convert basic Markdown to Telegram-safe HTML without corrupting raw tags or code spans."""
+    escaped = html.escape(text, quote=False)
+
+    code_spans: list[str] = []
+
+    def _protect_code(match: re.Match[str]) -> str:
+        token = f"\x00TG_CODE_{len(code_spans)}\x00"
+        code_spans.append(f"<code>{match.group(1)}</code>")
+        return token
+
+    out = _CODE_SPAN_RE.sub(_protect_code, escaped)
+
+    def _replace_link(match: re.Match[str]) -> str:
+        label = match.group(1)
+        url = match.group(2).replace('"', "&quot;")
+        return f'<a href="{url}">{label}</a>'
+
+    out = _LINK_RE.sub(_replace_link, out)
+    out = _BOLD_RE.sub(r"<b>\1</b>", out)
+
+    def _replace_heading(match: re.Match[str]) -> str:
+        content = match.group(1).replace("<b>", "").replace("</b>", "")
+        return f"<b>{content}</b>"
+
+    out = _HEADING_RE.sub(_replace_heading, out)
+
+    for idx, code_html in enumerate(code_spans):
+        out = out.replace(f"\x00TG_CODE_{idx}\x00", code_html)
+
+    return out
+
+
 async def send_telegram_message(chat_id: int, text: str) -> None:
     if not settings.telegram_bot_token:
         logger.warning("TELEGRAM_BOT_TOKEN is not set; skipping sendMessage.")
         return
     url = f"https://api.telegram.org/bot{settings.telegram_bot_token}/sendMessage"
-    # Telegram message max length is 4096 chars
+    # Telegram message max length is 4096 chars; keep <= 4000 after HTML escaping/conversion.
+    raw_text = text[:4000]
+    html_text = _markdown_to_telegram_html(raw_text)
+    if len(html_text) > 4000:
+        lo, hi = 0, len(raw_text)
+        while lo < hi:
+            mid = (lo + hi + 1) // 2
+            if len(_markdown_to_telegram_html(raw_text[:mid])) <= 4000:
+                lo = mid
+            else:
+                hi = mid - 1
+        raw_text = raw_text[:lo]
+        html_text = _markdown_to_telegram_html(raw_text)
+
     payload = {
         "chat_id": chat_id,
-        "text": text[:4000],
+        "text": html_text,
+        "parse_mode": "HTML",
         "disable_web_page_preview": True,
     }
     async with httpx.AsyncClient(timeout=15.0) as client:
         resp = await client.post(url, json=payload)
+        if resp.status_code == 400:
+            logger.warning(
+                "Telegram HTML sendMessage returned 400 (%s); retrying as plain text.",
+                resp.text[:200],
+            )
+            plain_payload = {
+                "chat_id": chat_id,
+                "text": raw_text,
+                "disable_web_page_preview": True,
+            }
+            resp = await client.post(url, json=plain_payload)
         if resp.status_code != 200:
             logger.error("Telegram sendMessage failed (%s): %s", resp.status_code, resp.text[:200])
 
