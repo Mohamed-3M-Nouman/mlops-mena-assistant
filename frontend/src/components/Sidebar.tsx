@@ -1,63 +1,37 @@
 "use client";
 
 import React from "react";
-import {
-  BookOpen,
-  GitBranch,
-  GraduationCap,
-  Plus,
-  Send,
-  Users,
-  X,
-} from "lucide-react";
-import { COMMUNITY_LINKS, KNOWLEDGE_TOPICS, UI_COPY } from "@/lib/constants";
-import type { HealthApiResponse, TopicId, UiLanguage } from "@/lib/types";
+import { Plus, Send, X } from "lucide-react";
+import { COMMUNITY_LINKS, UI_COPY } from "@/lib/constants";
+import type { HealthApiResponse, UiLanguage } from "@/lib/types";
 import { LogoMark } from "./LogoMark";
 
 interface SidebarProps {
   lang: UiLanguage;
-  activeTopic: TopicId | null;
   health: HealthApiResponse | null;
   healthState: "checking" | "online" | "offline";
   desktopCollapsed: boolean;
   mobileOpen: boolean;
   onCloseMobile: () => void;
   onNewChat: () => void;
-  onSelectTopic: (topicId: TopicId, prompt: string) => void;
 }
-
-const TOPIC_ICON: Record<TopicId, React.ElementType> = {
-  academy: GraduationCap,
-  roadmaps: GitBranch,
-  clubs: BookOpen,
-  team: Users,
-};
-
-const TOPIC_BADGE_CLASS: Record<"teal" | "cyan" | "amber" | "violet", string> = {
-  teal: "bg-[#33cec0]/12 text-[var(--c-teal)]",
-  cyan: "bg-[#2cacd1]/12 text-[var(--c-cyan)]",
-  amber: "bg-[#ec9723]/14 text-[var(--c-amber)]",
-  violet: "bg-[#5b37d4]/12 dark:bg-[#a78bfa]/15 text-[var(--c-violet)]",
-};
 
 export function Sidebar({
   lang,
-  activeTopic,
   health,
   healthState,
   desktopCollapsed,
   mobileOpen,
   onCloseMobile,
   onNewChat,
-  onSelectTopic,
 }: SidebarProps) {
   const copy = UI_COPY[lang];
-  const chunksCount = health?.chunks_indexed ?? 48;
+  const chunksCount = health?.chunks_indexed ?? 35;
 
   const sidebarContent = (
     <div className="flex h-full flex-col bg-[var(--bg-alt)] border-e border-[var(--line)]">
       {/* Brand header */}
-      <div className="flex items-center justify-between px-4 pt-4 pb-3">
+      <div className="flex items-center justify-between px-4 pt-5 pb-4">
         <a
           href={COMMUNITY_LINKS.website}
           target="_blank"
@@ -86,7 +60,7 @@ export function Sidebar({
       </div>
 
       {/* Primary Gradient Pill CTA: + New Chat */}
-      <div className="px-4 pb-4">
+      <div className="px-4">
         <button
           type="button"
           onClick={() => {
@@ -100,51 +74,11 @@ export function Sidebar({
         </button>
       </div>
 
-      {/* Knowledge Topics */}
-      <div className="flex-1 overflow-y-auto px-3 pb-3">
-        <div
-          className={`px-2 pb-2 text-[11px] font-semibold text-[var(--muted)] ${
-            lang === "en" ? "uppercase tracking-[0.14em]" : ""
-          }`}
-        >
-          {copy.topicsHeading}
-        </div>
+      {/* Clean breathing space */}
+      <div className="flex-1" />
 
-        <nav className="space-y-1.5" aria-label={copy.topicsHeading}>
-          {KNOWLEDGE_TOPICS.map((topic) => {
-            const Icon = TOPIC_ICON[topic.id];
-            const isActive = activeTopic === topic.id;
-            const label = lang === "ar" ? topic.labelAr : topic.labelEn;
-            const prompt = lang === "ar" ? topic.promptAr : topic.promptEn;
-
-            return (
-              <button
-                key={topic.id}
-                type="button"
-                onClick={() => {
-                  onSelectTopic(topic.id, prompt);
-                  onCloseMobile();
-                }}
-                className={`w-full flex items-center gap-3 rounded-xl px-2.5 py-2 text-start text-[13.5px] font-medium transition-all cursor-pointer border ${
-                  isActive
-                    ? "bg-[var(--surface)] border-[#2cacd1]/45 text-[var(--c-cyan)] shadow-xs"
-                    : "bg-transparent border-transparent text-[var(--body)] hover:bg-[var(--surface)] hover:border-[var(--line)] hover:text-[var(--fg)]"
-                }`}
-              >
-                <span
-                  className={`h-8 w-8 rounded-lg shrink-0 flex items-center justify-center ${TOPIC_BADGE_CLASS[topic.accent]}`}
-                >
-                  <Icon className="h-4 w-4" />
-                </span>
-                <span className="truncate">{label}</span>
-              </button>
-            );
-          })}
-        </nav>
-      </div>
-
-      {/* Live Knowledge Base Status Card + Spaced Community Links */}
-      <div className="p-3 pt-2 space-y-3">
+      {/* Compact Live Knowledge Base Status Card */}
+      <div className="p-3.5">
         <div className="rounded-2xl border border-[var(--line)] bg-[var(--surface)] p-3.5 shadow-2xs space-y-2.5">
           <div className="flex items-center gap-2 text-xs font-semibold text-[var(--fg)]">
             <span
@@ -181,30 +115,6 @@ export function Sidebar({
             <span>{copy.telegramBot}</span>
           </a>
         </div>
-
-        {/* Fixed QA Finding #1: Clean horizontal spacing & separator between links */}
-        <div
-          dir="ltr"
-          className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 px-1 text-[11.5px] text-[var(--muted)]"
-        >
-          <a
-            href={COMMUNITY_LINKS.website}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-[var(--c-cyan)] transition-colors"
-          >
-            mlopsmena.com
-          </a>
-          <span aria-hidden="true" className="opacity-50">
-            ·
-          </span>
-          <a
-            href={`mailto:${COMMUNITY_LINKS.email}`}
-            className="hover:text-[var(--c-cyan)] transition-colors"
-          >
-            {COMMUNITY_LINKS.email}
-          </a>
-        </div>
       </div>
     </div>
   );
@@ -214,10 +124,10 @@ export function Sidebar({
       {/* Desktop Collapsible Sidebar */}
       <aside
         className={`hidden md:block shrink-0 h-full transition-[width] duration-200 ease-out overflow-hidden ${
-          desktopCollapsed ? "w-0" : "w-[276px]"
+          desktopCollapsed ? "w-0" : "w-[252px]"
         }`}
       >
-        <div className="w-[276px] h-full">{sidebarContent}</div>
+        <div className="w-[252px] h-full">{sidebarContent}</div>
       </aside>
 
       {/* Mobile Slide-Over Drawer */}
@@ -228,7 +138,7 @@ export function Sidebar({
             onClick={onCloseMobile}
             aria-hidden="true"
           />
-          <div className="relative z-10 w-[286px] max-w-[85vw] h-full shadow-2xl">
+          <div className="relative z-10 w-[264px] max-w-[85vw] h-full shadow-2xl">
             {sidebarContent}
           </div>
         </div>

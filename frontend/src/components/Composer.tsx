@@ -1,31 +1,54 @@
 "use client";
 
 import React, { useEffect, useRef } from "react";
-import { ArrowRight } from "lucide-react";
-import { COMMUNITY_LINKS, FOLLOW_UP_CHIPS, UI_COPY } from "@/lib/constants";
+import {
+  ArrowRight,
+  BookOpen,
+  GitBranch,
+  GraduationCap,
+  Users,
+} from "lucide-react";
+import { COMMUNITY_LINKS, KNOWLEDGE_TOPICS, UI_COPY } from "@/lib/constants";
 import { isArabicText } from "@/lib/markdown";
-import type { UiLanguage } from "@/lib/types";
+import type { TopicId, UiLanguage } from "@/lib/types";
 
 interface ComposerProps {
   lang: UiLanguage;
   value: string;
   disabled: boolean;
-  showFollowUps: boolean;
+  showTopics: boolean;
+  activeTopic: TopicId | null;
   onChange: (next: string) => void;
   onSubmit: (question: string) => void;
+  onSelectTopic: (topicId: TopicId, prompt: string) => void;
 }
+
+const TOPIC_ICON: Record<TopicId, React.ElementType> = {
+  academy: GraduationCap,
+  roadmaps: GitBranch,
+  clubs: BookOpen,
+  team: Users,
+};
+
+const TOPIC_ICON_CLASS: Record<"teal" | "cyan" | "amber" | "violet", string> = {
+  teal: "text-[var(--c-teal)]",
+  cyan: "text-[var(--c-cyan)]",
+  amber: "text-[var(--c-amber)]",
+  violet: "text-[var(--c-violet)]",
+};
 
 export function Composer({
   lang,
   value,
   disabled,
-  showFollowUps,
+  showTopics,
+  activeTopic,
   onChange,
   onSubmit,
+  onSelectTopic,
 }: ComposerProps) {
   const textareaRef = useRef<HTMLTextAreaElement>(null);
   const copy = UI_COPY[lang];
-  const followUps = FOLLOW_UP_CHIPS[lang];
   const inputIsRtl = value.trim() ? isArabicText(value) : lang === "ar";
 
   useEffect(() => {
@@ -56,23 +79,35 @@ export function Composer({
   return (
     <div className="shrink-0 px-3 sm:px-6 pt-2 pb-3 bg-gradient-to-t from-[var(--bg)] via-[var(--bg)] to-transparent">
       <div className="mx-auto w-full max-w-[820px]">
-        {/* Optional Follow-Up Chips in Active Chat (Desktop/Tablet) */}
-        {showFollowUps && (
-          <div className="hidden sm:flex flex-wrap items-center gap-2 mb-2.5">
-            {followUps.map((chip) => (
-              <button
-                key={chip.label}
-                type="button"
-                disabled={disabled}
-                dir={chip.dir}
-                onClick={() => onSubmit(chip.question)}
-                className={`rounded-full border border-[var(--line)] bg-[var(--surface)] px-3 py-1 text-xs font-medium text-[var(--body)] hover:border-[#2cacd1]/50 hover:text-[var(--c-cyan)] transition-colors cursor-pointer disabled:opacity-50 ${
-                  chip.dir === "rtl" ? "font-arabic" : ""
-                }`}
-              >
-                {chip.label}
-              </button>
-            ))}
+        {/* Knowledge Topic Pills (moved from Sidebar to area #3) */}
+        {showTopics && (
+          <div
+            className="flex items-center gap-2 mb-2.5 overflow-x-auto sm:flex-wrap no-scrollbar"
+            aria-label={copy.topicsHeading}
+          >
+            {KNOWLEDGE_TOPICS.map((topic) => {
+              const Icon = TOPIC_ICON[topic.id];
+              const isActive = activeTopic === topic.id;
+              const label = lang === "ar" ? topic.labelAr : topic.labelEn;
+              const prompt = lang === "ar" ? topic.promptAr : topic.promptEn;
+
+              return (
+                <button
+                  key={topic.id}
+                  type="button"
+                  disabled={disabled}
+                  onClick={() => onSelectTopic(topic.id, prompt)}
+                  className={`shrink-0 inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-all cursor-pointer disabled:opacity-50 ${
+                    isActive
+                      ? "bg-[var(--surface)] border-[#2cacd1]/55 text-[var(--c-cyan)] shadow-2xs"
+                      : "bg-[var(--surface)] border-[var(--line)] text-[var(--body)] hover:border-[#2cacd1]/45 hover:text-[var(--fg)]"
+                  } ${lang === "ar" ? "font-arabic" : ""}`}
+                >
+                  <Icon className={`h-3.5 w-3.5 shrink-0 ${TOPIC_ICON_CLASS[topic.accent]}`} />
+                  <span>{label}</span>
+                </button>
+              );
+            })}
           </div>
         )}
 

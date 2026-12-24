@@ -3,14 +3,12 @@
 import React from "react";
 import { Menu, Moon, PanelLeft, Sun } from "lucide-react";
 import { UI_COPY } from "@/lib/constants";
-import type { HealthApiResponse, ThemeMode, UiLanguage } from "@/lib/types";
+import type { ThemeMode, UiLanguage } from "@/lib/types";
 import { LogoMark } from "./LogoMark";
 
 interface TopbarProps {
   lang: UiLanguage;
   theme: ThemeMode;
-  health: HealthApiResponse | null;
-  healthState: "checking" | "online" | "offline";
   onToggleDesktopSidebar: () => void;
   onOpenMobileDrawer: () => void;
   onToggleTheme: () => void;
@@ -20,15 +18,12 @@ interface TopbarProps {
 export function Topbar({
   lang,
   theme,
-  health,
-  healthState,
   onToggleDesktopSidebar,
   onOpenMobileDrawer,
   onToggleTheme,
   onToggleLang,
 }: TopbarProps) {
   const copy = UI_COPY[lang];
-  const chunksCount = health?.chunks_indexed ?? 48;
 
   return (
     <header className="sticky top-0 z-30 h-[60px] shrink-0 border-b border-[var(--line)] bg-[var(--nav-bg)] backdrop-blur-md px-3 sm:px-5 flex items-center justify-between gap-2">
@@ -59,52 +54,13 @@ export function Topbar({
           <LogoMark size="sm" />
         </div>
 
-        <div className="flex items-center gap-2 min-w-0">
-          <h1 className="text-[14.5px] sm:text-[15.5px] font-bold text-[var(--fg)] truncate">
-            {copy.appTitle}
-          </h1>
-          {/* Compact Online dot on Mobile */}
-          <span
-            className={`md:hidden h-2 w-2 rounded-full shrink-0 ${
-              healthState === "online"
-                ? "live-dot"
-                : healthState === "checking"
-                  ? "bg-[#ec9723]"
-                  : "bg-rose-500"
-            }`}
-            title={
-              healthState === "online"
-                ? `${copy.onlineLabel} · ${chunksCount} ${copy.chunksSuffix}`
-                : copy.checkingLabel
-            }
-          />
-        </div>
+        <h1 className="text-[14.5px] sm:text-[15.5px] font-bold text-[var(--fg)] truncate">
+          {copy.appTitle}
+        </h1>
       </div>
 
-      {/* End: Live Pill (Desktop) + Theme Toggle + Language Switcher */}
+      {/* End: Theme Toggle + Language Switcher */}
       <div className="flex items-center gap-2 shrink-0">
-        <div
-          className="hidden sm:inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-[var(--surface)] px-3 py-1.5 text-xs font-medium text-[var(--body)]"
-          aria-live="polite"
-        >
-          <span
-            className={`h-2 w-2 rounded-full shrink-0 ${
-              healthState === "online"
-                ? "live-dot"
-                : healthState === "checking"
-                  ? "bg-[#ec9723]"
-                  : "bg-rose-500"
-            }`}
-          />
-          <span>
-            {healthState === "online"
-              ? `${copy.onlineLabel} · ${chunksCount} ${copy.chunksSuffix}`
-              : healthState === "checking"
-                ? copy.checkingLabel
-                : copy.reconnectingLabel}
-          </span>
-        </div>
-
         <button
           type="button"
           onClick={onToggleTheme}

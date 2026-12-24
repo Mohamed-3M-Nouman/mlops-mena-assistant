@@ -207,14 +207,12 @@ export function ChatApp() {
       {/* Collapsible Sidebar (Desktop) + Slide-Over Drawer (Mobile) */}
       <Sidebar
         lang={lang}
-        activeTopic={activeTopic}
         health={health}
         healthState={healthState}
         desktopCollapsed={desktopCollapsed}
         mobileOpen={mobileDrawerOpen}
         onCloseMobile={() => setMobileDrawerOpen(false)}
         onNewChat={handleNewChat}
-        onSelectTopic={(topicId, prompt) => sendQuestion(prompt, topicId)}
       />
 
       {/* Main Chat Workspace */}
@@ -222,8 +220,6 @@ export function ChatApp() {
         <Topbar
           lang={lang}
           theme={theme}
-          health={health}
-          healthState={healthState}
           onToggleDesktopSidebar={() => setDesktopCollapsed((c) => !c)}
           onOpenMobileDrawer={() => setMobileDrawerOpen(true)}
           onToggleTheme={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}
@@ -277,9 +273,11 @@ export function ChatApp() {
           lang={lang}
           value={inputValue}
           disabled={isSending}
-          showFollowUps={messages.length > 0}
+          showTopics={messages.length > 0}
+          activeTopic={activeTopic}
           onChange={setInputValue}
           onSubmit={(q) => sendQuestion(q)}
+          onSelectTopic={(topicId, prompt) => sendQuestion(prompt, topicId)}
         />
       </div>
     </div>
