@@ -24,9 +24,34 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MLOps MENA Assistant — Bilingual Grounded RAG Chatbot",
+  metadataBase: new URL("https://mlops-mena-assistant.vercel.app"),
+  title: "MLOps MENA Assistant",
   description:
-    "Ask the MLOps MENA Community knowledge base in English, MSA Arabic, or Egyptian Arabic. Every answer is strictly grounded with exact section & page citations.",
+    "اسأل مساعد مجتمع MLOps MENA بالعربي أو الإنجليزي عن الأكاديمية، الكورسات، خرائط التعلّم، ونادي الكتاب والأوراق البحثية. Ask about courses, roadmaps, clubs, and community policies.",
+  openGraph: {
+    type: "website",
+    url: "https://mlops-mena-assistant.vercel.app/",
+    siteName: "MLOps MENA",
+    title: "MLOps MENA Assistant",
+    description:
+      "مساعد مجتمع MLOps MENA الذكي — اسأل بالعربي أو الإنجليزي عن الكورسات، خرائط التعلّم، ونادي الكتاب والأوراق البحثية.",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "MLOps MENA Assistant",
+        type: "image/jpeg",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "MLOps MENA Assistant",
+    description:
+      "مساعد مجتمع MLOps MENA الذكي — اسأل بالعربي أو الإنجليزي عن الكورسات، خرائط التعلّم، ونادي الكتاب والأوراق البحثية.",
+    images: ["/og-image.jpg"],
+  },
 };
 
 export const viewport: Viewport = {
