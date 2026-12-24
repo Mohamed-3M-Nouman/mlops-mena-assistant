@@ -25,6 +25,11 @@ CITATION_PRESENT_RE = re.compile(
 )
 
 
+INLINE_SOURCES_LINE_RE = re.compile(
+    r"(?im)^\s*(?:\*\*)?(?:Sources?|المصادر?)\s*:?\s*(?:\*\*)?\s*(?:Section|القسم).*$"
+)
+
+
 def verify_and_format_answer(
     answer: str,
     retrieved_chunks: list[RetrievedChunk],
@@ -32,6 +37,8 @@ def verify_and_format_answer(
 ) -> tuple[str, list[dict[str, object]], bool]:
     """
     Validate citations & refusal hygiene.
+    Structured citations are returned separately so UIs can render them in a dropdown
+    without duplicating raw source lines inside the answer text.
     Returns (cleaned_answer, structured_citations, is_refusal).
     """
     cleaned = re.sub(r"</?context>", "", answer).strip()
@@ -62,10 +69,8 @@ def verify_and_format_answer(
             cleaned = f"{cleaned}\n\n{channels}"
         return cleaned, [], True
 
-    # Ensure every non-refusal grounded answer has explicit Section + Page citation!
-    if citations and not CITATION_PRESENT_RE.search(cleaned):
-        top_labels = " | ".join(str(c["label"]) for c in citations[:2])
-        prefix = "المصادر:" if language != "en" else "Sources:"
-        cleaned = f"{cleaned}\n\n{prefix} {top_labels}"
+    # Strip any standalone inline "Sources: Section ..." / "المصادر: القسم ..." lines
+    cleaned = INLINE_SOURCES_LINE_RE.sub("", cleaned)
+    cleaned = re.sub(r"\n{3,}", "\n\n", cleaned).strip()
 
     return cleaned, citations, False

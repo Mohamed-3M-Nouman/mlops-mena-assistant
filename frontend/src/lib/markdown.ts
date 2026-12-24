@@ -6,6 +6,16 @@ export function isArabicText(text: string): boolean {
   return ARABIC_RE.test(text || "");
 }
 
+export function stripInlineSources(text: string): string {
+  return String(text || "")
+    .replace(
+      /(?:^|\n)\s*(?:\*\*)?(?:Sources?|المصادر?)\s*:?\s*(?:\*\*)?\s*(?:Section|القسم)[^\n]*/gim,
+      ""
+    )
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+}
+
 function escapeHtml(str: string): string {
   return String(str)
     .replace(/&/g, "&amp;")
