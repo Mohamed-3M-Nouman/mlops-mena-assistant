@@ -77,7 +77,7 @@ export function Composer({
   }
 
   return (
-    <div className="shrink-0 px-3 sm:px-6 pt-2 pb-3 bg-gradient-to-t from-[var(--bg)] via-[var(--bg)] to-transparent">
+    <div className="shrink-0 px-2.5 sm:px-6 pt-1.5 sm:pt-2 pb-[max(0.75rem,env(safe-area-inset-bottom))] bg-gradient-to-t from-[var(--bg)] via-[var(--bg)] to-transparent">
       <div className="mx-auto w-full max-w-[820px]">
         {/* Knowledge Topic Pills (moved from Sidebar to area #3) */}
         {showTopics && (
@@ -126,7 +126,7 @@ export function Composer({
             placeholder={copy.inputPlaceholder}
             aria-label={copy.inputPlaceholder}
             maxLength={1200}
-            className={`flex-1 bg-transparent text-[14.5px] sm:text-[15px] leading-relaxed text-[var(--fg)] placeholder:text-[var(--faint)] resize-none outline-none py-2 max-h-[128px] ${
+            className={`flex-1 bg-transparent text-[16px] sm:text-[15px] leading-relaxed text-[var(--fg)] placeholder:text-[var(--faint)] resize-none outline-none py-2 max-h-[128px] ${
               inputIsRtl ? "font-arabic" : ""
             }`}
           />

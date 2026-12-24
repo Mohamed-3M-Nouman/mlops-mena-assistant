@@ -24,26 +24,26 @@ export function Topbar({
   const copy = UI_COPY[lang];
 
   return (
-    <header className="sticky top-0 z-30 h-[60px] shrink-0 border-b border-[var(--line)] bg-[var(--nav-bg)] backdrop-blur-md px-3 sm:px-5 flex items-center justify-between gap-2">
+    <header className="sticky top-0 z-30 h-[54px] sm:h-[60px] shrink-0 border-b border-[var(--line)] bg-[var(--nav-bg)] backdrop-blur-md px-2.5 sm:px-5 flex items-center justify-between gap-1.5 sm:gap-2">
       {/* Start: Compact Logo (Mobile) + Title */}
-      <div className="flex items-center gap-2.5 min-w-0">
+      <div className="flex items-center gap-2 sm:gap-2.5 min-w-0">
         <div className="md:hidden shrink-0">
           <LogoMark size="sm" />
         </div>
 
-        <h1 className="text-[14.5px] sm:text-[15.5px] font-bold text-[var(--fg)] truncate">
+        <h1 className="text-[13.5px] sm:text-[15.5px] font-bold text-[var(--fg)] truncate">
           {copy.appTitle}
         </h1>
       </div>
 
       {/* End: Mobile Quick Actions + Theme Toggle + Language Switcher */}
-      <div className="flex items-center gap-2 shrink-0">
+      <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
         <button
           type="button"
           onClick={onNewChat}
           title={copy.newChat}
           aria-label={copy.newChat}
-          className="md:hidden btn-primary h-9 w-9 rounded-full flex items-center justify-center cursor-pointer"
+          className="md:hidden btn-primary h-8 w-8 sm:h-9 sm:w-9 rounded-full flex items-center justify-center cursor-pointer"
         >
           <Plus className="h-4 w-4 stroke-[2.5]" />
         </button>
@@ -54,9 +54,9 @@ export function Topbar({
           rel="noopener noreferrer"
           title={copy.telegramBot}
           aria-label={copy.telegramBot}
-          className="md:hidden h-9 w-9 rounded-full border border-[var(--line)] bg-[var(--surface)] text-[var(--c-cyan)] hover:border-[#2cacd1]/55 flex items-center justify-center transition-colors"
+          className="md:hidden h-8 w-8 sm:h-9 sm:w-9 rounded-full border border-[var(--line)] bg-[var(--surface)] text-[var(--c-cyan)] hover:border-[#2cacd1]/55 flex items-center justify-center transition-colors"
         >
-          <Send className="h-4 w-4" />
+          <Send className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
         </a>
 
         <button
@@ -64,7 +64,7 @@ export function Topbar({
           onClick={onToggleTheme}
           aria-label={copy.toggleThemeLabel}
           title={copy.toggleThemeLabel}
-          className="h-9 w-9 rounded-full border border-[var(--line)] bg-[var(--surface)] text-[var(--fg)] hover:border-[#2cacd1]/50 hover:text-[var(--c-cyan)] flex items-center justify-center transition-colors cursor-pointer"
+          className="h-8 w-8 sm:h-9 sm:w-9 rounded-full border border-[var(--line)] bg-[var(--surface)] text-[var(--fg)] hover:border-[#2cacd1]/50 hover:text-[var(--c-cyan)] flex items-center justify-center transition-colors cursor-pointer"
         >
           {theme === "dark" ? (
             <Sun className="h-4 w-4 text-[#f5a623]" />
@@ -76,7 +76,7 @@ export function Topbar({
         <button
           type="button"
           onClick={onToggleLang}
-          className={`h-9 rounded-full border border-[var(--line)] bg-[var(--surface)] px-3.5 text-xs font-semibold text-[var(--fg)] hover:border-[#2cacd1]/50 hover:text-[var(--c-cyan)] transition-colors cursor-pointer ${
+          className={`h-8 sm:h-9 rounded-full border border-[var(--line)] bg-[var(--surface)] px-2.5 sm:px-3.5 text-[11.5px] sm:text-xs font-semibold text-[var(--fg)] hover:border-[#2cacd1]/50 hover:text-[var(--c-cyan)] transition-colors cursor-pointer ${
             lang === "en" ? "font-arabic" : ""
           }`}
         >

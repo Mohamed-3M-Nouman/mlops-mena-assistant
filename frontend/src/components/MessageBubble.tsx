@@ -56,7 +56,7 @@ export function MessageBubble({ message }: MessageBubbleProps) {
     <div className="flex justify-start w-full">
       <article
         dir={message.isRtl ? "rtl" : "ltr"}
-        className={`card-elevated w-full max-w-[96%] sm:max-w-[90%] rounded-2xl rounded-es-sm p-4 sm:p-5 ${
+        className={`card-elevated w-full max-w-full sm:max-w-[90%] rounded-2xl rounded-es-sm p-3.5 sm:p-5 ${
           message.isRtl ? "font-arabic text-right" : "text-left"
         }`}
       >
@@ -79,7 +79,7 @@ export function MessageBubble({ message }: MessageBubbleProps) {
             {/* Telemetry Metadata + Collapsible Sources Dropdown */}
             {!message.isError && (message.provider || uniqueCitations.length > 0) && (
               <div className="mt-4 pt-3 border-t border-[var(--line)]">
-                <div className="flex items-center justify-between gap-3">
+                <div className="flex flex-wrap items-center justify-between gap-2.5">
                   <div className="font-mono-tech text-[11.5px] text-[var(--muted)]">
                     {message.provider ? (
                       <bdi dir="ltr">

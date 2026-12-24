@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useCallback, useEffect, useRef, useState } from "react";
-import { MOBILE_QUICK_CHIPS, UI_COPY } from "@/lib/constants";
+import { UI_COPY } from "@/lib/constants";
 import { isArabicText } from "@/lib/markdown";
 import type {
   ChatApiResponse,
@@ -219,31 +219,6 @@ export function ChatApp() {
           onToggleTheme={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}
           onToggleLang={() => setLang((l) => (l === "en" ? "ar" : "en"))}
         />
-
-        {/* Mobile Horizontal Swipeable Quick Chips (QA Fix #3: explicit dir per chip) */}
-        <div
-          className="md:hidden shrink-0 border-b border-[var(--line)] bg-[var(--bg-alt)]/65 px-3 py-2 flex items-center gap-2 overflow-x-auto no-scrollbar"
-          aria-label="Quick sample prompts"
-        >
-          {MOBILE_QUICK_CHIPS.map((chip) => (
-            <button
-              key={chip.id}
-              type="button"
-              disabled={isSending}
-              dir={chip.dir}
-              onClick={() => sendQuestion(chip.question)}
-              className={`shrink-0 inline-flex items-center gap-1.5 rounded-full border border-[var(--line)] bg-[var(--surface)] px-3 py-1 text-xs font-medium text-[var(--fg)] hover:border-[#2cacd1]/50 transition-colors cursor-pointer disabled:opacity-50 ${
-                chip.dir === "rtl" ? "font-arabic" : ""
-              }`}
-            >
-              <span className="text-[var(--c-cyan)] font-semibold">{chip.tag}</span>
-              <span className="opacity-45" aria-hidden="true">
-                ·
-              </span>
-              <span>{chip.shortLabel}</span>
-            </button>
-          ))}
-        </div>
 
         {/* Scrollable Workspace: Welcome Hero OR Active Conversation Stream */}
         <main className="flex-1 overflow-y-auto flex flex-col" role="log" aria-live="polite">
