@@ -52,7 +52,8 @@ Benchmarking `PyMuPDF` vs `pdfplumber` (`scripts/benchmark_extractors.py`) revea
 
 ## 2. Live Demo & Branches
 
-- **Web Chat UI (RTL/LTR):** Primary UI is `frontend/` (Next.js, Vercel-ready — live URL TBD upon deployment). Legacy `web/` remains intact for local FastAPI serving and tests.
+- **Live Web Chat UI (Next.js — RTL/LTR & Light/Dark):** https://mlops-mena-assistant.vercel.app
+- **Live Backend API (FastAPI on Vercel):** https://mlops-mena-assistant-api.vercel.app (`/health`, `/api/chat`, `/api/telegram/webhook`)
 - **Live Telegram Bot:** [@mlops_mena_assistant_bot](https://t.me/mlops_mena_assistant_bot)
 - **Main Branch (`main`):** Full Agentic RAG + Hybrid Retrieval + Multi-Provider Free-Tier LLM (`SovereignEG Qwen -> Groq -> Gemini`).
 - **No-LLM Bonus Branch (`no-llm`):** Classic Search (**BM25 + TF-IDF**) + Extractive/Templated cited answers with **zero LLM**.

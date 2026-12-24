@@ -158,6 +158,26 @@ async def send_typing_action(chat_id: int) -> None:
         pass
 
 
+def _format_telegram_reply(answer: str, citations: list[dict[str, Any]], is_rtl: bool) -> str:
+    """Append a compact deduplicated sources footer for Telegram messages."""
+    if not citations:
+        return answer
+    seen: set[str] = set()
+    labels: list[str] = []
+    for c in citations:
+        label = str(c.get("label") or "").strip()
+        if label and label not in seen:
+            seen.add(label)
+            labels.append(label)
+        if len(labels) >= 3:
+            break
+    if not labels:
+        return answer
+    heading = "📄 **المصادر:**" if is_rtl else "📄 **Sources:**"
+    bullets = "\n".join(f"• {lbl}" for lbl in labels)
+    return f"{answer.rstrip()}\n\n{heading}\n{bullets}"
+
+
 async def handle_telegram_update(update: dict[str, Any], assistant: MLOpsMENAAssistant) -> None:
     """Process an incoming Telegram Update JSON safely without exposing stack traces."""
     message = update.get("message") or update.get("edited_message")
@@ -190,7 +210,8 @@ async def handle_telegram_update(update: dict[str, Any], assistant: MLOpsMENAAss
     await send_typing_action(chat_id)
     try:
         res = await asyncio.to_thread(assistant.answer, text)
-        await send_telegram_message(chat_id, res.answer)
+        reply_text = _format_telegram_reply(res.answer, res.citations, res.is_rtl)
+        await send_telegram_message(chat_id, reply_text)
     except Exception as exc:
         logger.exception("Error handling Telegram message: %s", exc)
         await send_telegram_message(
