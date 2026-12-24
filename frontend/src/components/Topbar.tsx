@@ -1,16 +1,15 @@
 "use client";
 
 import React from "react";
-import { Menu, Moon, PanelLeft, Sun } from "lucide-react";
-import { UI_COPY } from "@/lib/constants";
+import { Moon, Plus, Send, Sun } from "lucide-react";
+import { COMMUNITY_LINKS, UI_COPY } from "@/lib/constants";
 import type { ThemeMode, UiLanguage } from "@/lib/types";
 import { LogoMark } from "./LogoMark";
 
 interface TopbarProps {
   lang: UiLanguage;
   theme: ThemeMode;
-  onToggleDesktopSidebar: () => void;
-  onOpenMobileDrawer: () => void;
+  onNewChat: () => void;
   onToggleTheme: () => void;
   onToggleLang: () => void;
 }
@@ -18,8 +17,7 @@ interface TopbarProps {
 export function Topbar({
   lang,
   theme,
-  onToggleDesktopSidebar,
-  onOpenMobileDrawer,
+  onNewChat,
   onToggleTheme,
   onToggleLang,
 }: TopbarProps) {
@@ -27,29 +25,8 @@ export function Topbar({
 
   return (
     <header className="sticky top-0 z-30 h-[60px] shrink-0 border-b border-[var(--line)] bg-[var(--nav-bg)] backdrop-blur-md px-3 sm:px-5 flex items-center justify-between gap-2">
-      {/* Start: Sidebar toggle + Title */}
+      {/* Start: Compact Logo (Mobile) + Title */}
       <div className="flex items-center gap-2.5 min-w-0">
-        {/* Mobile Hamburger */}
-        <button
-          type="button"
-          onClick={onOpenMobileDrawer}
-          aria-label={copy.toggleSidebarLabel}
-          className="md:hidden h-9 w-9 shrink-0 rounded-full border border-[var(--line)] bg-[var(--surface)] text-[var(--fg)] hover:border-[#2cacd1]/50 flex items-center justify-center transition-colors cursor-pointer"
-        >
-          <Menu className="h-4 w-4" />
-        </button>
-
-        {/* Desktop Sidebar Toggle */}
-        <button
-          type="button"
-          onClick={onToggleDesktopSidebar}
-          aria-label={copy.toggleSidebarLabel}
-          className="hidden md:flex h-9 w-9 shrink-0 rounded-full border border-[var(--line)] bg-[var(--surface)] text-[var(--muted)] hover:text-[var(--fg)] hover:border-[#2cacd1]/50 items-center justify-center transition-colors cursor-pointer"
-        >
-          <PanelLeft className="h-4 w-4 rtl:-scale-x-100" />
-        </button>
-
-        {/* Compact Logo on Mobile */}
         <div className="md:hidden shrink-0">
           <LogoMark size="sm" />
         </div>
@@ -59,8 +36,29 @@ export function Topbar({
         </h1>
       </div>
 
-      {/* End: Theme Toggle + Language Switcher */}
+      {/* End: Mobile Quick Actions + Theme Toggle + Language Switcher */}
       <div className="flex items-center gap-2 shrink-0">
+        <button
+          type="button"
+          onClick={onNewChat}
+          title={copy.newChat}
+          aria-label={copy.newChat}
+          className="md:hidden btn-primary h-9 w-9 rounded-full flex items-center justify-center cursor-pointer"
+        >
+          <Plus className="h-4 w-4 stroke-[2.5]" />
+        </button>
+
+        <a
+          href={COMMUNITY_LINKS.telegram}
+          target="_blank"
+          rel="noopener noreferrer"
+          title={copy.telegramBot}
+          aria-label={copy.telegramBot}
+          className="md:hidden h-9 w-9 rounded-full border border-[var(--line)] bg-[var(--surface)] text-[var(--c-cyan)] hover:border-[#2cacd1]/55 flex items-center justify-center transition-colors"
+        >
+          <Send className="h-4 w-4" />
+        </a>
+
         <button
           type="button"
           onClick={onToggleTheme}

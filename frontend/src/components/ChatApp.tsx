@@ -20,8 +20,6 @@ import { WelcomeHero } from "./WelcomeHero";
 export function ChatApp() {
   const [lang, setLang] = useState<UiLanguage>("en");
   const [theme, setTheme] = useState<ThemeMode>("light");
-  const [desktopCollapsed, setDesktopCollapsed] = useState(false);
-  const [mobileDrawerOpen, setMobileDrawerOpen] = useState(false);
   const [activeTopic, setActiveTopic] = useState<TopicId | null>(null);
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [inputValue, setInputValue] = useState("");
@@ -204,14 +202,11 @@ export function ChatApp() {
 
   return (
     <div className="flex h-[100dvh] w-full overflow-hidden ambient-canvas">
-      {/* Collapsible Sidebar (Desktop) + Slide-Over Drawer (Mobile) */}
+      {/* Fixed Slim Icon Rail (Desktop) */}
       <Sidebar
         lang={lang}
         health={health}
         healthState={healthState}
-        desktopCollapsed={desktopCollapsed}
-        mobileOpen={mobileDrawerOpen}
-        onCloseMobile={() => setMobileDrawerOpen(false)}
         onNewChat={handleNewChat}
       />
 
@@ -220,8 +215,7 @@ export function ChatApp() {
         <Topbar
           lang={lang}
           theme={theme}
-          onToggleDesktopSidebar={() => setDesktopCollapsed((c) => !c)}
-          onOpenMobileDrawer={() => setMobileDrawerOpen(true)}
+          onNewChat={handleNewChat}
           onToggleTheme={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}
           onToggleLang={() => setLang((l) => (l === "en" ? "ar" : "en"))}
         />
