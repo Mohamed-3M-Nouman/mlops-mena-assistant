@@ -7,7 +7,7 @@ const BACKEND_API_URL = (
 export const dynamic = "force-dynamic";
 
 export async function POST(request: NextRequest) {
-  let body: { message?: unknown };
+  let body: { message?: unknown; history?: unknown };
   try {
     body = await request.json();
   } catch {
@@ -25,6 +25,22 @@ export async function POST(request: NextRequest) {
     );
   }
 
+  const safeHistory: Array<{ role: "user" | "assistant"; content: string }> = [];
+  if (Array.isArray(body?.history)) {
+    for (const item of body.history.slice(-6)) {
+      if (!item || typeof item !== "object") continue;
+      const role = (item as { role?: unknown }).role;
+      const content = (item as { content?: unknown }).content;
+      if (
+        (role === "user" || role === "assistant") &&
+        typeof content === "string" &&
+        content.trim()
+      ) {
+        safeHistory.push({ role, content: content.trim().slice(0, 1200) });
+      }
+    }
+  }
+
   try {
     const upstream = await fetch(`${BACKEND_API_URL}/api/chat`, {
       method: "POST",
@@ -32,7 +48,7 @@ export async function POST(request: NextRequest) {
         "Content-Type": "application/json",
         Accept: "application/json",
       },
-      body: JSON.stringify({ message: rawMessage }),
+      body: JSON.stringify({ message: rawMessage, history: safeHistory }),
       cache: "no-store",
       signal: AbortSignal.timeout(45_000),
     });

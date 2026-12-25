@@ -56,7 +56,7 @@ Benchmarking `PyMuPDF` vs `pdfplumber` (`scripts/benchmark_extractors.py`) revea
 - **Live Backend API (FastAPI on Vercel):** https://mlops-mena-assistant-api.vercel.app (`/health`, `/api/chat`, `/api/telegram/webhook`)
 - **Live Telegram Bot:** [@mlops_mena_assistant_bot](https://t.me/mlops_mena_assistant_bot)
 - **Main Branch (`main`):** Full Agentic RAG + Hybrid Retrieval + Multi-Provider Free-Tier LLM (`SovereignEG Qwen -> Groq -> Gemini`).
-- **No-LLM Bonus Branch (`no-llm`):** Classic Search (**BM25 + TF-IDF**) + Extractive/Templated cited answers with **zero LLM**.
+- **No-LLM Bonus Branch ([`no-llm`](https://github.com/Mohamed-3M-Nouman/mlops-mena-assistant/tree/no-llm)):** Classic Search (**BM25 + TF-IDF**) + Extractive/Templated cited answers with **zero LLM**.
 
 ---
 

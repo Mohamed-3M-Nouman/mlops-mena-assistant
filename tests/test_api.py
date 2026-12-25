@@ -50,3 +50,23 @@ def test_chat_in_scope_bilingual_with_citations() -> None:
     assert data["is_rtl"] is True
     assert len(data["citations"]) >= 1
     assert "5,000" in data["answer"] or "5000" in data["answer"] or "EGP" in data["answer"]
+
+
+def test_chat_accepts_history_for_followup() -> None:
+    payload = {
+        "message": "ومدته قد إيه؟",
+        "history": [
+            {"role": "user", "content": "بكام كورس الـ FDE؟"},
+            {
+                "role": "assistant",
+                "content": "سعر كورس Forward Deployed Engineer (FDE) هو 5,000 جنيه مصري.",
+            },
+        ],
+    }
+    resp = client.post("/api/chat", json=payload)
+    assert resp.status_code == 200
+    data = resp.json()
+    assert data["is_refusal"] is False
+    assert data["is_rtl"] is True
+    assert len(data["citations"]) >= 1
+    assert any(str(c.get("section_number")) == "6" for c in data["citations"])

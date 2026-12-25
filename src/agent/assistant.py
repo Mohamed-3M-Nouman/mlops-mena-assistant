@@ -49,7 +49,11 @@ class MLOpsMENAAssistant:
         # unrelated OOS queries (which also have ~0 BM25 overlap). We use a joint gate.
         self.dense_threshold = dense_threshold if dense_threshold is not None else settings.confidence_threshold
 
-    def answer(self, question: str) -> AssistantResponse:
+    def answer(
+        self,
+        question: str,
+        history: list[dict[str, str]] | None = None,
+    ) -> AssistantResponse:
         t0 = time.perf_counter()
         q = (question or "").strip()
         if not q:
@@ -62,6 +66,19 @@ class MLOpsMENAAssistant:
                 model="none",
                 latency_ms=0,
             )
+
+        # Normalize short-term conversation history (max last 6 valid messages)
+        safe_history: list[dict[str, str]] = []
+        for turn in (history or [])[-6:]:
+            role = str(turn.get("role") or "").strip().lower()
+            content = str(turn.get("content") or "").strip()
+            if role in ("user", "assistant") and content:
+                safe_history.append({"role": role, "content": content[:600]})
+
+        prev_user_q = next(
+            (t["content"] for t in reversed(safe_history) if t["role"] == "user"),
+            "",
+        )
 
         # Node 1: Query Analyzer
         analysis = analyze_query(q)
@@ -79,10 +96,22 @@ class MLOpsMENAAssistant:
                 latency_ms=int((time.perf_counter() - t0) * 1000),
             )
 
+        # Follow-up carry-over (0 ms extra LLM call): blend previous user turn into retrieval expansion
+        expanded_queries = list(analysis.expanded_queries)
+        if prev_user_q:
+            combined_q = f"{prev_user_q} {q}".strip()
+            if combined_q not in expanded_queries:
+                expanded_queries.append(combined_q)
+            if not analysis.expanded_queries:
+                prev_analysis = analyze_query(prev_user_q)
+                for pq in prev_analysis.expanded_queries:
+                    if pq not in expanded_queries:
+                        expanded_queries.append(pq)
+
         # Node 2: Hybrid Retrieval
         chunks = self.retriever.retrieve(
             q,
-            expanded_queries=analysis.expanded_queries,
+            expanded_queries=expanded_queries,
             top_k=settings.retrieval_top_k,
         )
         top_dense = max((c.dense_score for c in chunks), default=0.0)
@@ -111,6 +140,7 @@ class MLOpsMENAAssistant:
             user_prompt=user_prompt,
             retrieved_chunks=chunks,
             language=analysis.language,
+            history=safe_history,
         )
 
         # Node 4: Citation & Grounding Verifier

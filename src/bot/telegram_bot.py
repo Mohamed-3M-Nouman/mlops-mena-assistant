@@ -26,6 +26,12 @@ logger = logging.getLogger(__name__)
 _CHAT_TIMESTAMPS: dict[int, list[float]] = defaultdict(list)
 MAX_MSGS_PER_MIN = 15
 
+# Short-term in-memory conversation history per chat_id (last 6 msgs / 3 turns, 20m TTL)
+_CHAT_HISTORY: dict[int, list[dict[str, str]]] = {}
+_CHAT_LAST_ACTIVE: dict[int, float] = {}
+HISTORY_TTL_SEC = 1200
+MAX_HISTORY_TURNS = 6
+
 WELCOME_TEXT = (
     "👋 أهلاً بك في مساعد مجتمع **MLOps MENA**!\n"
     "Welcome to the **MLOps MENA** Community Assistant!\n\n"
@@ -190,7 +196,19 @@ async def handle_telegram_update(update: dict[str, Any], assistant: MLOpsMENAAss
         return
 
     cmd = text.split()[0].lower().split("@")[0]
+    if cmd == "/new":
+        _CHAT_HISTORY.pop(chat_id, None)
+        _CHAT_LAST_ACTIVE.pop(chat_id, None)
+        await send_telegram_message(
+            chat_id,
+            "🔄 تم بدء محادثة جديدة! اسألني أي سؤال عن مجتمع MLOps MENA.\n"
+            "Started a new conversation! Ask me anything about MLOps MENA.",
+        )
+        return
     if cmd in ("/start", "/help"):
+        if cmd == "/start":
+            _CHAT_HISTORY.pop(chat_id, None)
+            _CHAT_LAST_ACTIVE.pop(chat_id, None)
         await send_telegram_message(chat_id, WELCOME_TEXT)
         return
     if cmd == "/examples":
@@ -207,11 +225,23 @@ async def handle_telegram_update(update: dict[str, Any], assistant: MLOpsMENAAss
         )
         return
 
+    now = time.time()
+    if now - _CHAT_LAST_ACTIVE.get(chat_id, 0.0) > HISTORY_TTL_SEC:
+        _CHAT_HISTORY.pop(chat_id, None)
+    history = list(_CHAT_HISTORY.get(chat_id, []))
+
     await send_typing_action(chat_id)
     try:
-        res = await asyncio.to_thread(assistant.answer, text)
+        res = await asyncio.to_thread(assistant.answer, text, history)
         reply_text = _format_telegram_reply(res.answer, res.citations, res.is_rtl)
         await send_telegram_message(chat_id, reply_text)
+
+        updated = history + [
+            {"role": "user", "content": text[:600]},
+            {"role": "assistant", "content": res.answer[:600]},
+        ]
+        _CHAT_HISTORY[chat_id] = updated[-MAX_HISTORY_TURNS:]
+        _CHAT_LAST_ACTIVE[chat_id] = now
     except Exception as exc:
         logger.exception("Error handling Telegram message: %s", exc)
         await send_telegram_message(

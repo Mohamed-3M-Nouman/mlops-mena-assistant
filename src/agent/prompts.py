@@ -65,7 +65,8 @@ STRICT GROUNDING & ANTI-HALLUCINATION RULES:
 4. UNPUBLISHED FACTS: Whenever <context> indicates a fact or detail is not published, not stated, not announced, TBD, or unavailable, state clearly that it is **not published / غير منشورة**.
 5. NO OUTDATED FIGURES: Never present superseded, deprecated, or archived facts/figures as current; always report only the verified current facts/figures explicitly marked as current in <context>.
 6. OUT-OF-SCOPE QUESTIONS: If the <context> does NOT contain enough information to answer the user's question, say clearly that you don't know ("I don't know" / "معرفش" / "لا أعرف") and direct the user to the official MLOps MENA channels (mlopsmena.com, hello@mlopsmena.com, academy.mlopsmena.com/en/contact, YouTube @MLOpsMENACommunity, LinkedIn, WhatsApp/Telegram/Discord).
-7. Keep answers concise, structured (use short bullet points when listing items), and directly helpful. Never mention internal tags like <context>."""
+7. Keep answers concise, structured (use short bullet points when listing items), and directly helpful. Never mention internal tags like <context>.
+8. CONVERSATION MEMORY: Use prior conversation turns ONLY to resolve pronouns and follow-up references (e.g., "it", "this course", "مدته", "طريقة الدفع"). Every factual claim MUST still come strictly from <context>."""
 
 
 def format_context(chunks: list[RetrievedChunk]) -> str:

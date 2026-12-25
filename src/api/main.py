@@ -12,7 +12,7 @@ import time
 from collections import defaultdict
 from contextlib import asynccontextmanager
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
 
 from fastapi import FastAPI, Header, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
@@ -25,6 +25,9 @@ from src.bot.telegram_bot import handle_telegram_update, register_webhook
 from src.config import PROJECT_ROOT, settings
 
 logging.basicConfig(level=getattr(logging, settings.log_level.upper(), logging.INFO))
+# Prevent httpx/httpcore from logging Telegram Bot API URLs (which contain the bot token)
+logging.getLogger("httpx").setLevel(logging.WARNING)
+logging.getLogger("httpcore").setLevel(logging.WARNING)
 logger = logging.getLogger("mlops_mena_api")
 
 WEB_DIR = PROJECT_ROOT / "web"
@@ -87,8 +90,14 @@ async def global_exception_handler(_request: Request, exc: Exception) -> JSONRes
     )
 
 
+class ChatHistoryTurn(BaseModel):
+    role: Literal["user", "assistant"]
+    content: str = Field(..., min_length=1, max_length=2000)
+
+
 class ChatRequest(BaseModel):
     message: str = Field(..., min_length=1, max_length=1200)
+    history: list[ChatHistoryTurn] = Field(default_factory=list, max_length=12)
 
 
 def _check_ip_rate_limit(ip: str) -> bool:
@@ -132,7 +141,8 @@ async def chat_endpoint(payload: ChatRequest, request: Request) -> dict[str, Any
             detail="Rate limit exceeded (25 requests/minute). Please wait a moment.",
         )
     asst = get_assistant()
-    result = await asyncio.to_thread(asst.answer, payload.message)
+    history = [turn.model_dump() for turn in payload.history[-6:]]
+    result = await asyncio.to_thread(asst.answer, payload.message, history)
     return result.to_dict()
 
 

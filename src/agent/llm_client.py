@@ -55,33 +55,56 @@ class MultiProviderLLMClient:
             else None
         )
 
+    @staticmethod
+    def _sanitize_history(history: list[dict[str, str]] | None) -> list[dict[str, str]]:
+        if not history:
+            return []
+        cleaned: list[dict[str, str]] = []
+        for turn in history[-6:]:
+            role = str(turn.get("role") or "").strip().lower()
+            content = str(turn.get("content") or "").strip()
+            if role in ("user", "assistant") and content:
+                cleaned.append({"role": role, "content": content[:600]})
+        return cleaned
+
     def _call_openai_compat(
         self,
         client: OpenAI,
         model: str,
         system_prompt: str,
         user_prompt: str,
+        history: list[dict[str, str]] | None = None,
     ) -> str:
+        messages = [{"role": "system", "content": system_prompt}]
+        messages.extend(history or [])
+        messages.append({"role": "user", "content": user_prompt})
         resp = client.chat.completions.create(
             model=model,
-            messages=[
-                {"role": "system", "content": system_prompt},
-                {"role": "user", "content": user_prompt},
-            ],
+            messages=messages,
             temperature=0.1,
             max_tokens=700,
         )
         content = resp.choices[0].message.content or ""
         return content.strip()
 
-    def _call_gemini_rest(self, system_prompt: str, user_prompt: str) -> str:
+    def _call_gemini_rest(
+        self,
+        system_prompt: str,
+        user_prompt: str,
+        history: list[dict[str, str]] | None = None,
+    ) -> str:
         url = (
             f"https://generativelanguage.googleapis.com/v1beta/models/"
             f"{settings.gemini_llm_model}:generateContent?key={settings.gemini_api_key}"
         )
+        contents: list[dict[str, object]] = []
+        for turn in history or []:
+            gemini_role = "model" if turn["role"] == "assistant" else "user"
+            contents.append({"role": gemini_role, "parts": [{"text": turn["content"]}]})
+        contents.append({"role": "user", "parts": [{"text": user_prompt}]})
         payload = {
             "system_instruction": {"parts": [{"text": system_prompt}]},
-            "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
+            "contents": contents,
             "generationConfig": {"temperature": 0.1, "maxOutputTokens": 700},
         }
         resp = httpx.post(url, json=payload, timeout=25.0)
@@ -111,15 +134,21 @@ class MultiProviderLLMClient:
         user_prompt: str,
         retrieved_chunks: list[RetrievedChunk],
         language: str,
+        history: list[dict[str, str]] | None = None,
     ) -> LLMResult:
         errors: list[str] = []
+        safe_history = self._sanitize_history(history)
         t0 = time.perf_counter()
 
         # 1. Primary: Sovereign Egypt (Qwen Free Tier — 4M tokens)
         if self._sovereign_client is not None:
             try:
                 text = self._call_openai_compat(
-                    self._sovereign_client, settings.sovereign_llm_model, system_prompt, user_prompt
+                    self._sovereign_client,
+                    settings.sovereign_llm_model,
+                    system_prompt,
+                    user_prompt,
+                    history=safe_history,
                 )
                 if text:
                     return LLMResult(
@@ -138,7 +167,11 @@ class MultiProviderLLMClient:
         if self._groq_client is not None:
             try:
                 text = self._call_openai_compat(
-                    self._groq_client, settings.groq_llm_model, system_prompt, user_prompt
+                    self._groq_client,
+                    settings.groq_llm_model,
+                    system_prompt,
+                    user_prompt,
+                    history=safe_history,
                 )
                 if text:
                     return LLMResult(
@@ -156,7 +189,7 @@ class MultiProviderLLMClient:
         # 3. Fallback 2: Google Gemini Free Tier
         if settings.gemini_api_key:
             try:
-                text = self._call_gemini_rest(system_prompt, user_prompt)
+                text = self._call_gemini_rest(system_prompt, user_prompt, history=safe_history)
                 if text:
                     return LLMResult(
                         text=text,

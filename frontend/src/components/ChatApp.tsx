@@ -106,6 +106,14 @@ export function ChatApp() {
 
       if (topicId) setActiveTopic(topicId);
 
+      const historyPayload = messages
+        .filter((m) => !m.isLoading && !m.isError && m.content.trim())
+        .slice(-6)
+        .map((m) => ({
+          role: m.role,
+          content: m.content.trim().slice(0, 600),
+        }));
+
       const qIsRtl = isArabicText(q);
       const userId = `u-${Date.now()}`;
       const loadingId = `a-loading-${Date.now()}`;
@@ -129,7 +137,7 @@ export function ChatApp() {
         const resp = await fetch("/api/chat", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ message: q }),
+          body: JSON.stringify({ message: q, history: historyPayload }),
         });
 
         const data = (await resp.json()) as ChatApiResponse & {
@@ -191,7 +199,7 @@ export function ChatApp() {
         setIsSending(false);
       }
     },
-    [isSending, lang]
+    [isSending, lang, messages]
   );
 
   function handleNewChat() {
