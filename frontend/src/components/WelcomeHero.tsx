@@ -7,6 +7,7 @@ import type { TopicId, UiLanguage } from "@/lib/types";
 import { HexMotifs } from "./HexMotifs";
 
 interface WelcomeHeroProps {
+  mode?: "ai" | "no-llm";
   lang: UiLanguage;
   onSelectPrompt: (question: string, topicId: TopicId) => void;
 }
@@ -31,8 +32,11 @@ const TAG_STYLE: Record<"amber" | "cyan" | "teal", string> = {
   teal: "border-[#33cec0]/35 bg-[#33cec0]/12 text-[var(--c-teal)]",
 };
 
-export function WelcomeHero({ lang, onSelectPrompt }: WelcomeHeroProps) {
+export function WelcomeHero({ mode = "ai", lang, onSelectPrompt }: WelcomeHeroProps) {
   const copy = UI_COPY[lang];
+  const isNoLlm = mode === "no-llm";
+  const eyebrow = isNoLlm ? copy.noLlmEyebrow : copy.eyebrow;
+  const heroSubtitle = isNoLlm ? copy.noLlmHeroSubtitle : copy.heroSubtitle;
 
   return (
     <section className="relative flex-1 flex flex-col items-center justify-start sm:justify-center px-3.5 sm:px-6 py-5 sm:py-12">
@@ -51,7 +55,7 @@ export function WelcomeHero({ lang, onSelectPrompt }: WelcomeHeroProps) {
               lang === "en" ? "uppercase tracking-[0.18em]" : ""
             }`}
           >
-            {copy.eyebrow}
+            {eyebrow}
           </span>
         </div>
 
@@ -63,7 +67,7 @@ export function WelcomeHero({ lang, onSelectPrompt }: WelcomeHeroProps) {
 
         {/* Concise Bilingual Subtitle */}
         <p className="mt-2.5 sm:mt-3.5 text-[13.5px] sm:text-[15.5px] leading-relaxed text-[var(--muted)] max-w-xl">
-          {copy.heroSubtitle}
+          {heroSubtitle}
         </p>
 
         {/* 2x2 Quick Prompt Card Grid */}

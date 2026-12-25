@@ -17,7 +17,13 @@ import { Sidebar } from "./Sidebar";
 import { Topbar } from "./Topbar";
 import { WelcomeHero } from "./WelcomeHero";
 
-export function ChatApp() {
+export type AssistantMode = "ai" | "no-llm";
+
+export function ChatApp({ mode = "ai" }: { mode?: AssistantMode } = {}) {
+  const isNoLlm = mode === "no-llm";
+  const healthEndpoint = isNoLlm ? "/api/health/no-llm" : "/api/health";
+  const chatEndpoint = isNoLlm ? "/api/chat/no-llm" : "/api/chat";
+
   const [lang, setLang] = useState<UiLanguage>("en");
   const [theme, setTheme] = useState<ThemeMode>("light");
   const [activeTopic, setActiveTopic] = useState<TopicId | null>(null);
@@ -72,12 +78,12 @@ export function ChatApp() {
     }
   }, [lang]);
 
-  // Fetch /api/health on mount
+  // Fetch health endpoint on mount
   useEffect(() => {
     let active = true;
     async function loadHealth() {
       try {
-        const res = await fetch("/api/health", { cache: "no-store" });
+        const res = await fetch(healthEndpoint, { cache: "no-store" });
         if (!res.ok) throw new Error("unhealthy");
         const data: HealthApiResponse = await res.json();
         if (active) {
@@ -92,7 +98,7 @@ export function ChatApp() {
     return () => {
       active = false;
     };
-  }, []);
+  }, [healthEndpoint]);
 
   // Auto-scroll to latest message
   useEffect(() => {
@@ -134,10 +140,13 @@ export function ChatApp() {
       setIsSending(true);
 
       try {
-        const resp = await fetch("/api/chat", {
+        const payload = isNoLlm
+          ? { message: q }
+          : { message: q, history: historyPayload };
+        const resp = await fetch(chatEndpoint, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ message: q, history: historyPayload }),
+          body: JSON.stringify(payload),
         });
 
         const data = (await resp.json()) as ChatApiResponse & {
@@ -199,7 +208,7 @@ export function ChatApp() {
         setIsSending(false);
       }
     },
-    [isSending, lang, messages]
+    [chatEndpoint, isNoLlm, isSending, lang, messages]
   );
 
   function handleNewChat() {
@@ -212,6 +221,7 @@ export function ChatApp() {
     <div className="flex h-[100dvh] w-full overflow-hidden ambient-canvas">
       {/* Fixed Slim Icon Rail (Desktop) */}
       <Sidebar
+        mode={mode}
         lang={lang}
         health={health}
         healthState={healthState}
@@ -221,6 +231,7 @@ export function ChatApp() {
       {/* Main Chat Workspace */}
       <div className="flex-1 flex flex-col min-w-0 h-full overflow-hidden">
         <Topbar
+          mode={mode}
           lang={lang}
           theme={theme}
           onNewChat={handleNewChat}
@@ -232,6 +243,7 @@ export function ChatApp() {
         <main className="flex-1 overflow-y-auto flex flex-col" role="log" aria-live="polite">
           {messages.length === 0 ? (
             <WelcomeHero
+              mode={mode}
               lang={lang}
               onSelectPrompt={(q, topicId) => sendQuestion(q, topicId)}
             />

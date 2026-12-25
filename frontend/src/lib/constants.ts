@@ -122,6 +122,7 @@ export const UI_COPY: Record<
   UiLanguage,
   {
     appTitle: string;
+    noLlmAppTitle: string;
     communitySub: string;
     newChat: string;
     topicsHeading: string;
@@ -133,9 +134,11 @@ export const UI_COPY: Record<
     groundedBadge: string;
     telegramBot: string;
     eyebrow: string;
+    noLlmEyebrow: string;
     heroPrefix: string;
     heroHighlight: string;
     heroSubtitle: string;
+    noLlmHeroSubtitle: string;
     inputPlaceholder: string;
     send: string;
     searchingAr: string;
@@ -153,6 +156,7 @@ export const UI_COPY: Record<
 > = {
   en: {
     appTitle: "MLOps MENA Assistant",
+    noLlmAppTitle: "MLOps MENA Assistant · No-LLM",
     communitySub: "COMMUNITY",
     newChat: "New Chat",
     topicsHeading: "KNOWLEDGE TOPICS",
@@ -164,10 +168,13 @@ export const UI_COPY: Record<
     groundedBadge: "Grounded RAG · Exact Citations",
     telegramBot: "Telegram Bot",
     eyebrow: "MLOPS MENA ASSISTANT",
+    noLlmEyebrow: "NO-LLM EDITION · BM25 + TF-IDF",
     heroPrefix: "Ask the MLOps MENA ",
     heroHighlight: "Knowledge Base",
     heroSubtitle:
       "Ask in English, MSA Arabic, or Egyptian Arabic — every answer is strictly grounded in our community docs with exact section & page citations.",
+    noLlmHeroSubtitle:
+      "Ask in English, MSA Arabic, or Egyptian Arabic — instant extractive answers powered purely by BM25 + TF-IDF with zero LLM calls and exact section & page citations.",
     inputPlaceholder: "Ask in EN or AR… / اسأل بالعربي أو المصري…",
     send: "Send",
     searchingAr: "جاري البحث في قاعدة المعرفة...",
@@ -184,6 +191,7 @@ export const UI_COPY: Record<
   },
   ar: {
     appTitle: "مساعد مجتمع MLOps MENA",
+    noLlmAppTitle: "مساعد MLOps MENA · بدون LLM",
     communitySub: "COMMUNITY",
     newChat: "محادثة جديدة",
     topicsHeading: "موضوعات المعرفة",
@@ -195,10 +203,13 @@ export const UI_COPY: Record<
     groundedBadge: "إجابات موثّقة بالمصدر ورقم الصفحة",
     telegramBot: "بوت تليجرام",
     eyebrow: "مساعد مجتمع MLOPS MENA",
+    noLlmEyebrow: "نسخة بدون LLM · بحث BM25 + TF-IDF",
     heroPrefix: "اسأل قاعدة معرفة ",
     heroHighlight: "MLOps MENA",
     heroSubtitle:
       "اسأل بالعربي (فصحى أو مصري) أو بالإنجليزي عن المجتمع، الأكاديمية، الكورسات، خرائط التعلّم، أو الفريق — كل إجابة موثّقة بالقسم ورقم الصفحة.",
+    noLlmHeroSubtitle:
+      "اسأل بالعربي (فصحى أو مصري) أو بالإنجليزي — إجابات فورية مستخرجة مباشرةً بـ BM25 + TF-IDF بدون أي نموذج لغوي وبالمصدر ورقم الصفحة.",
     inputPlaceholder: "اسأل بالعربي أو المصري أو الإنجليزي...",
     send: "إرسال",
     searchingAr: "جاري البحث في قاعدة المعرفة...",

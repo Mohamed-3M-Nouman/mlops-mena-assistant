@@ -7,13 +7,14 @@ import type { HealthApiResponse, UiLanguage } from "@/lib/types";
 import { LogoMark } from "./LogoMark";
 
 interface SidebarProps {
+  mode?: "ai" | "no-llm";
   lang: UiLanguage;
   health: HealthApiResponse | null;
   healthState: "checking" | "online" | "offline";
   onNewChat: () => void;
 }
 
-export function Sidebar({ lang, health, healthState, onNewChat }: SidebarProps) {
+export function Sidebar({ mode = "ai", lang, health, healthState, onNewChat }: SidebarProps) {
   const copy = UI_COPY[lang];
   const chunksCount = health?.chunks_indexed ?? 35;
 
@@ -55,16 +56,18 @@ export function Sidebar({ lang, health, healthState, onNewChat }: SidebarProps) 
 
       {/* Bottom group: Telegram Bot + Live Status Indicator */}
       <div className="flex flex-col items-center gap-3">
-        <a
-          href={COMMUNITY_LINKS.telegram}
-          target="_blank"
-          rel="noopener noreferrer"
-          title={copy.telegramBot}
-          aria-label={copy.telegramBot}
-          className="h-9 w-9 rounded-full border border-[var(--line)] bg-[var(--surface)] text-[var(--c-cyan)] hover:border-[#2cacd1]/55 flex items-center justify-center transition-colors"
-        >
-          <Send className="h-4 w-4" />
-        </a>
+        {mode !== "no-llm" && (
+          <a
+            href={COMMUNITY_LINKS.telegram}
+            target="_blank"
+            rel="noopener noreferrer"
+            title={copy.telegramBot}
+            aria-label={copy.telegramBot}
+            className="h-9 w-9 rounded-full border border-[var(--line)] bg-[var(--surface)] text-[var(--c-cyan)] hover:border-[#2cacd1]/55 flex items-center justify-center transition-colors"
+          >
+            <Send className="h-4 w-4" />
+          </a>
+        )}
 
         <div
           title={statusTooltip}
