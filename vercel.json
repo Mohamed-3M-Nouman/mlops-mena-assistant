@@ -1,0 +1,11 @@
+{
+  "fluid": true,
+  "regions": ["fra1"],
+  "functions": {
+    "api/index.py": {
+      "maxDuration": 30,
+      "includeFiles": "{data/index/chunks.jsonl,web/**}",
+      "excludeFiles": "{data/raw/**,data/processed/**,data/index/faiss.index,data/index/bm25.pkl,docs/**,eval/**,tests/**,scripts/**,.venv/**,.tessdata/**}"
+    }
+  }
+}

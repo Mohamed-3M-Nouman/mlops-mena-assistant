@@ -4,7 +4,10 @@ for the MLOps MENA Agentic RAG Assistant.
 """
 from __future__ import annotations
 
-from src.rag.retriever import RetrievedChunk
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from src.rag.retriever import RetrievedChunk
 
 COMMUNITY_CHANNELS_EN = (
     "You can reach the MLOps MENA community directly via:\n"

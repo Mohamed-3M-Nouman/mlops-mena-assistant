@@ -1,8 +1,6 @@
 """
-Production FastAPI Server for MLOps MENA Agentic RAG Assistant.
-Serves BOTH production channels from a single $0 container:
-1. Website Chat UI + Embeddable Chat Widget (full Arabic RTL + English LTR support)
-2. Telegram Bot Webhook (POST /api/telegram/webhook)
+Production FastAPI Server for MLOps MENA No-LLM Assistant.
+Serves the classic BM25 + TF-IDF extractive assistant (zero LLM, zero API keys).
 """
 from __future__ import annotations
 
@@ -14,14 +12,13 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Any
 
-from fastapi import FastAPI, Header, HTTPException, Request
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from src.agent.assistant import MLOpsMENAAssistant
-from src.bot.telegram_bot import handle_telegram_update, register_webhook
 from src.config import PROJECT_ROOT, settings
 
 logging.basicConfig(level=getattr(logging, settings.log_level.upper(), logging.INFO))
@@ -49,19 +46,12 @@ async def lifespan(_app: FastAPI):
         logger.info("MLOpsMENAAssistant initialized successfully.")
     except Exception as exc:
         logger.error("Assistant startup initialization failed: %s", exc)
-
-    if settings.telegram_bot_token and settings.public_base_url:
-        try:
-            wh_res = await register_webhook()
-            logger.info("Telegram webhook registration: %s", wh_res)
-        except Exception as exc:
-            logger.warning("Telegram webhook registration failed: %s", exc)
     yield
 
 
 app = FastAPI(
-    title="MLOps MENA Assistant API",
-    description="Bilingual (AR/EN) Agentic RAG assistant for MLOps MENA Community",
+    title="MLOps MENA Assistant API (No-LLM)",
+    description="Bilingual (AR/EN) Classic BM25 + TF-IDF Extractive Assistant for MLOps MENA Community — Zero LLM, Zero API Keys",
     version="1.0.0",
     lifespan=lifespan,
 )
@@ -104,22 +94,14 @@ def _check_ip_rate_limit(ip: str) -> bool:
 @app.get("/health")
 async def health() -> dict[str, Any]:
     asst = get_assistant()
-    configured_llms = [
-        name
-        for name, present in [
-            ("sovereign_egypt", bool(settings.sovereign_api_key)),
-            ("groq", bool(settings.groq_api_key)),
-            ("gemini", bool(settings.gemini_api_key)),
-        ]
-        if present
-    ]
     return {
         "status": "ok",
+        "mode": "no-llm",
         "chunks_indexed": len(asst.retriever.chunks),
         "embedding_provider": asst.retriever.meta.get("embedding_provider"),
         "embedding_model": asst.retriever.meta.get("embedding_model"),
-        "llm_providers_configured": configured_llms,
-        "telegram_configured": bool(settings.telegram_bot_token),
+        "llm_providers_configured": [],
+        "telegram_configured": False,
     }
 
 
@@ -134,19 +116,6 @@ async def chat_endpoint(payload: ChatRequest, request: Request) -> dict[str, Any
     asst = get_assistant()
     result = await asyncio.to_thread(asst.answer, payload.message)
     return result.to_dict()
-
-
-@app.post("/api/telegram/webhook")
-async def telegram_webhook(
-    request: Request,
-    x_telegram_bot_api_secret_token: str | None = Header(default=None),
-) -> dict[str, bool]:
-    if settings.telegram_webhook_secret and x_telegram_bot_api_secret_token != settings.telegram_webhook_secret:
-        raise HTTPException(status_code=403, detail="Invalid webhook secret")
-    update = await request.json()
-    asst = get_assistant()
-    asyncio.create_task(handle_telegram_update(update, asst))
-    return {"ok": True}
 
 
 if WEB_DIR.exists():
