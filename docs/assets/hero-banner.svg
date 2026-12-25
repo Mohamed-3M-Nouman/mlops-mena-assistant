@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="MLOps MENA Assistant — Bilingual Agentic RAG">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08142e"/>
+      <stop offset="55%" stop-color="#07122a"/>
+      <stop offset="100%" stop-color="#050d1f"/>
+    </linearGradient>
+
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#33cec0"/>
+      <stop offset="45%" stop-color="#2cacd1"/>
+      <stop offset="100%" stop-color="#ec9723"/>
+    </linearGradient>
+
+    <linearGradient id="brandShimmer" gradientUnits="userSpaceOnUse" x1="-600" y1="0" x2="1200" y2="0">
+      <stop offset="0%" stop-color="#33cec0"/>
+      <stop offset="35%" stop-color="#22c3e6"/>
+      <stop offset="65%" stop-color="#f5a623"/>
+      <stop offset="100%" stop-color="#33cec0"/>
+      <animate attributeName="x1" values="-1200;1200" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="600;3000" dur="5.5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="15%" cy="10%" r="52%">
+      <stop offset="0%" stop-color="#33cec0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#33cec0" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="88%" cy="15%" r="50%">
+      <stop offset="0%" stop-color="#ec9723" stop-opacity="0.19"/>
+      <stop offset="100%" stop-color="#ec9723" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M 46 0 L 0 0 0 46" fill="none" stroke="rgba(255,255,255,0.048)" stroke-width="1"/>
+    </pattern>
+
+    <radialGradient id="gridMaskGrad" cx="50%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="320" fill="url(#gridMaskGrad)"/>
+    </mask>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="320" rx="22"/>
+    </clipPath>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background -->
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" fill="url(#glowLeft)"/>
+    <rect width="1200" height="320" fill="url(#glowRight)"/>
+    <rect width="1200" height="320" fill="url(#grid)" mask="url(#gridMask)"/>
+
+    <!-- Animated top brand gradient accent bar -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#brandShimmer)"/>
+
+    <!-- Left Hexagonal Node Wireframe (mirrors HexMotifs.tsx) -->
+    <g transform="translate(26, 48)" opacity="0.85">
+      <polygon points="75,26 128,56 128,116 75,146 22,116 22,56" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1.2"/>
+      <polygon points="128,86 181,116 181,176 128,206 75,176 75,116" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1.2"/>
+      <line x1="75" y1="26" x2="128" y2="116" stroke="rgba(51,206,192,0.35)" stroke-width="1.2" stroke-dasharray="4 5">
+        <animate attributeName="stroke-dashoffset" values="0;-18" dur="3.5s" repeatCount="indefinite"/>
+      </line>
+      <circle cx="75" cy="26" r="4" fill="#33cec0" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="128" cy="116" r="4.5" fill="#2cacd1" filter="url(#softGlow)">
+        <animate attributeName="r" values="4;5.2;4" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="22" cy="116" r="3.5" fill="#ec9723">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="128" cy="206" r="3.5" fill="#33cec0" opacity="0.75"/>
+    </g>
+
+    <!-- Right Hexagonal Node Wireframe (mirrors HexMotifs.tsx) -->
+    <g transform="translate(954, 48)" opacity="0.85">
+      <polygon points="145,26 198,56 198,116 145,146 92,116 92,56" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1.2"/>
+      <polygon points="92,86 145,116 145,176 92,206 39,176 39,116" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1.2"/>
+      <line x1="145" y1="26" x2="92" y2="116" stroke="rgba(236,151,35,0.38)" stroke-width="1.2" stroke-dasharray="4 5">
+        <animate attributeName="stroke-dashoffset" values="0;18" dur="3.5s" repeatCount="indefinite"/>
+      </line>
+      <circle cx="145" cy="26" r="4" fill="#ec9723" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="198" cy="116" r="3.5" fill="#33cec0">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="92" cy="116" r="4.5" fill="#f5a623" filter="url(#softGlow)">
+        <animate attributeName="r" values="4;5.2;4" dur="3.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="92" cy="206" r="3.5" fill="#2cacd1" opacity="0.8"/>
+    </g>
+
+    <!-- Stylized Infinity-M Brand Emblem -->
+    <g transform="translate(556, 36)">
+      <path d="M18,22 C18,8 38,8 44,22 C50,36 70,36 70,22 C70,8 50,8 44,22 C38,36 18,36 18,22 Z"
+            fill="none" stroke="url(#brandGrad)" stroke-width="3.2" stroke-linecap="round" opacity="0.95"/>
+      <path d="M23,25 L29,15 L34,23 L39,15" fill="none" stroke="#33cec0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M49,25 L54,15 L59,23 L65,15" fill="none" stroke="#f5a623" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Live Status Eyebrow Pill -->
+    <g transform="translate(425, 86)">
+      <rect x="0" y="0" width="350" height="28" rx="14" fill="rgba(51,206,192,0.08)" stroke="rgba(51,206,192,0.32)" stroke-width="1"/>
+      <circle cx="20" cy="14" r="4" fill="#33cec0">
+        <animate attributeName="opacity" values="1;0.4;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="20" cy="14" r="4" fill="none" stroke="#33cec0" stroke-width="1.5">
+        <animate attributeName="r" values="4;10" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="184" y="18.5" text-anchor="middle" fill="#33cec0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">LIVE · WEB · TELEGRAM · NO-LLM BONUS</text>
+    </g>
+
+    <!-- Main Title -->
+    <text x="600" y="168" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8">
+      MLOps MENA <tspan fill="url(#brandGrad)">Assistant</tspan>
+    </text>
+
+    <!-- Subtitle -->
+    <text x="600" y="205" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="500">
+      Bilingual Agentic RAG  ·  English  ·  MSA Arabic  ·  Egyptian Arabic
+    </text>
+
+    <!-- Animated gradient divider -->
+    <rect x="340" y="224" width="520" height="2" rx="1" fill="url(#brandShimmer)" opacity="0.72"/>
+
+    <!-- Compact Stats Pill Strip -->
+    <g transform="translate(274, 246)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">
+      <!-- Pill 1 -->
+      <rect x="0" y="0" width="150" height="36" rx="10" fill="rgba(255,255,255,0.04)" stroke="rgba(51,206,192,0.3)" stroke-width="1"/>
+      <text x="75" y="22.5" text-anchor="middle" fill="#33cec0">Eval 26/26 · 100%</text>
+
+      <!-- Pill 2 -->
+      <rect x="166" y="0" width="144" height="36" rx="10" fill="rgba(255,255,255,0.04)" stroke="rgba(44,172,209,0.3)" stroke-width="1"/>
+      <text x="238" y="22.5" text-anchor="middle" fill="#22c3e6">29/29 Tests</text>
+
+      <!-- Pill 3 -->
+      <rect x="326" y="0" width="166" height="36" rx="10" fill="rgba(255,255,255,0.04)" stroke="rgba(236,151,35,0.35)" stroke-width="1"/>
+      <text x="409" y="22.5" text-anchor="middle" fill="#f5a623">No-LLM · 9 ms</text>
+
+      <!-- Pill 4 -->
+      <rect x="508" y="0" width="144" height="36" rx="10" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+      <text x="580" y="22.5" text-anchor="middle" fill="#e2e8f0">Cost $0 / mo</text>
+    </g>
+
+    <!-- Subtle outer border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="22" fill="none" stroke="rgba(255,255,255,0.11)" stroke-width="1.5"/>
+  </g>
+</svg>

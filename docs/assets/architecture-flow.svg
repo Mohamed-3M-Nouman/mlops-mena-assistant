@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 355" width="100%" role="img" aria-label="4-Node Agentic RAG Architecture and No-LLM Bonus Branch">
+  <defs>
+    <linearGradient id="bgArch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08142e"/>
+      <stop offset="100%" stop-color="#050d1f"/>
+    </linearGradient>
+
+    <linearGradient id="flowTeal" gradientUnits="userSpaceOnUse" x1="220" y1="0" x2="980" y2="0">
+      <stop offset="0%" stop-color="#33cec0"/>
+      <stop offset="50%" stop-color="#22c3e6"/>
+      <stop offset="100%" stop-color="#ec9723"/>
+    </linearGradient>
+
+    <linearGradient id="flowAmber" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="980" y2="0">
+      <stop offset="0%" stop-color="#2cacd1"/>
+      <stop offset="45%" stop-color="#ec9723"/>
+      <stop offset="100%" stop-color="#f5a623"/>
+    </linearGradient>
+
+    <clipPath id="nodeClip">
+      <rect width="184" height="100" rx="14"/>
+    </clipPath>
+    <clipPath id="bonusClip1">
+      <rect width="380" height="84" rx="14"/>
+    </clipPath>
+    <clipPath id="bonusClip2">
+      <rect width="420" height="84" rx="14"/>
+    </clipPath>
+
+    <filter id="dotGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Card Background -->
+  <rect width="1200" height="355" rx="20" fill="url(#bgArch)" stroke="rgba(255,255,255,0.11)" stroke-width="1.5"/>
+
+  <!-- Header & Legend -->
+  <text x="38" y="42" fill="#ffffff" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700">
+    End-to-End Pipeline · 4-Node Agentic RAG + No-LLM Bonus Branch
+  </text>
+
+  <g transform="translate(830, 30)" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#94a3b8">
+    <circle cx="0" cy="6" r="4.5" fill="#33cec0"/>
+    <text x="12" y="10">Main RAG (main)</text>
+    <circle cx="145" cy="6" r="4.5" fill="#ec9723"/>
+    <text x="157" y="10">No-LLM Bonus (no-llm)</text>
+  </g>
+
+  <line x1="38" y1="58" x2="1162" y2="58" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <!-- Main Connecting Dashed Track + Gap Chevrons -->
+  <line x1="220" y1="128" x2="980" y2="128" stroke="url(#flowTeal)" stroke-width="2.2" stroke-dasharray="6 6" opacity="0.88">
+    <animate attributeName="stroke-dashoffset" values="0;-24" dur="1.4s" repeatCount="indefinite"/>
+  </line>
+  <g fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.95">
+    <polyline points="244,122 251,128 244,134" stroke="#33cec0"/>
+    <polyline points="480,122 487,128 480,134" stroke="#2cacd1"/>
+    <polyline points="716,122 723,128 716,134" stroke="#22c3e6"/>
+    <polyline points="952,122 959,128 952,134" stroke="#ec9723"/>
+  </g>
+
+  <!-- Animated Data Packets on Main Track -->
+  <circle r="5" fill="#33cec0" filter="url(#dotGlow)">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M 220 128 L 980 128"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.92;1" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="4.5" fill="#f5a623" filter="url(#dotGlow)">
+    <animateMotion dur="3.6s" begin="1.8s" repeatCount="indefinite" path="M 220 128 L 980 128"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.92;1" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 1: Offline Ingestion -->
+  <g transform="translate(36, 78)">
+    <g clip-path="url(#nodeClip)">
+      <rect width="184" height="100" rx="14" fill="#0b1934"/>
+      <rect x="0" y="0" width="184" height="4" fill="#33cec0"/>
+    </g>
+    <rect width="184" height="100" rx="14" fill="none" stroke="rgba(51,206,192,0.45)" stroke-width="1.4"/>
+    <text x="16" y="27" fill="#33cec0" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">OFFLINE PIPELINE</text>
+    <text x="16" y="49" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">PDF + OCR + Clean</text>
+    <text x="16" y="69" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">PyMuPDF · pdfplumber</text>
+    <text x="16" y="85" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">OCR ara+eng → 35 chunks</text>
+  </g>
+
+  <!-- Node 2: Query Analyzer -->
+  <g transform="translate(272, 78)">
+    <g clip-path="url(#nodeClip)">
+      <rect width="184" height="100" rx="14" fill="#0b1934"/>
+      <rect x="0" y="0" width="184" height="4" fill="#2cacd1"/>
+    </g>
+    <rect width="184" height="100" rx="14" fill="none" stroke="rgba(44,172,209,0.45)" stroke-width="1.4"/>
+    <text x="16" y="27" fill="#22c3e6" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">NODE 1</text>
+    <text x="16" y="49" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Query Analyzer</text>
+    <text x="16" y="69" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">EN / MSA / Egyptian AR</text>
+    <text x="16" y="85" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Expand · Memory · OOS</text>
+  </g>
+
+  <!-- Node 3: Hybrid Retriever -->
+  <g transform="translate(508, 78)">
+    <g clip-path="url(#nodeClip)">
+      <rect width="184" height="100" rx="14" fill="#0b1934"/>
+      <rect x="0" y="0" width="184" height="4" fill="#33cec0"/>
+    </g>
+    <rect width="184" height="100" rx="14" fill="none" stroke="rgba(51,206,192,0.5)" stroke-width="1.4"/>
+    <text x="16" y="27" fill="#33cec0" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">NODE 2 · AUTO BM25</text>
+    <text x="16" y="49" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Hybrid Retriever</text>
+    <text x="16" y="69" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">qwen3-8b + BM25 + RRF</text>
+    <text x="16" y="85" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Confidence Gate (≥0.35)</text>
+  </g>
+
+  <!-- Node 4: Grounded LLM -->
+  <g transform="translate(744, 78)">
+    <g clip-path="url(#nodeClip)">
+      <rect width="184" height="100" rx="14" fill="#0b1934"/>
+      <rect x="0" y="0" width="184" height="4" fill="#2cacd1"/>
+    </g>
+    <rect width="184" height="100" rx="14" fill="none" stroke="rgba(44,172,209,0.5)" stroke-width="1.4"/>
+    <text x="16" y="27" fill="#22c3e6" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">NODE 3 · 6-MSG MEM</text>
+    <text x="16" y="49" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Grounded LLM</text>
+    <text x="16" y="69" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Qwen4 → Groq → Gemini</text>
+    <text x="16" y="85" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">→ Extractive Fallback</text>
+  </g>
+
+  <!-- Node 5: Verifier & Channels -->
+  <g transform="translate(980, 78)">
+    <g clip-path="url(#nodeClip)">
+      <rect width="184" height="100" rx="14" fill="#0b1934"/>
+      <rect x="0" y="0" width="184" height="4" fill="#ec9723"/>
+    </g>
+    <rect width="184" height="100" rx="14" fill="none" stroke="rgba(236,151,35,0.5)" stroke-width="1.4"/>
+    <text x="16" y="27" fill="#f5a623" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">NODE 4 · LIVE CHANNELS</text>
+    <text x="16" y="49" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Verifier &amp; Output</text>
+    <text x="16" y="69" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Section + PDF Page Cite</text>
+    <text x="16" y="85" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Web UI + Telegram Bot</text>
+  </g>
+
+  <!-- Refusal branch note under Node 3 -->
+  <g transform="translate(520, 190)">
+    <line x1="80" y1="-12" x2="80" y2="6" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <rect x="0" y="6" width="160" height="24" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+    <text x="80" y="22" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">OOS → Safe Refusal + Links</text>
+  </g>
+
+  <!-- Parallel Bonus Track: No-LLM Branch -->
+  <path d="M 128 178 C 128 274, 155 276, 232 276 L 980 276" fill="none" stroke="url(#flowAmber)" stroke-width="2.2" stroke-dasharray="6 6" opacity="0.88">
+    <animate attributeName="stroke-dashoffset" values="0;-24" dur="1.8s" repeatCount="indefinite"/>
+  </path>
+
+  <polyline points="695,270 702,276 695,282" fill="none" stroke="#f5a623" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+
+  <circle r="4.8" fill="#f5a623" filter="url(#dotGlow)">
+    <animateMotion dur="3.0s" repeatCount="indefinite" path="M 128 178 C 128 274, 155 276, 232 276 L 980 276"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3.0s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Bonus Card 1 -->
+  <g transform="translate(272, 234)">
+    <g clip-path="url(#bonusClip1)">
+      <rect width="380" height="84" rx="14" fill="#0b1934"/>
+      <rect x="0" y="0" width="380" height="4" fill="#ec9723"/>
+    </g>
+    <rect width="380" height="84" rx="14" fill="none" stroke="rgba(236,151,35,0.48)" stroke-width="1.4"/>
+    <text x="18" y="26" fill="#f5a623" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">BONUS BRANCH · NO-LLM · ZERO API KEYS</text>
+    <text x="18" y="48" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">BM25Okapi + TF-IDF (word &amp; char_wb n-grams)</text>
+    <text x="18" y="68" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Extractive line/table scorer · &lt;120 MB RAM · 0% hallucination</text>
+  </g>
+
+  <!-- Bonus Card 2 -->
+  <g transform="translate(744, 234)">
+    <g clip-path="url(#bonusClip2)">
+      <rect width="420" height="84" rx="14" fill="#0b1934"/>
+      <rect x="0" y="0" width="420" height="4" fill="#ec9723"/>
+    </g>
+    <rect width="420" height="84" rx="14" fill="none" stroke="rgba(236,151,35,0.48)" stroke-width="1.4"/>
+    <text x="18" y="26" fill="#f5a623" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">STANDALONE DEPLOYMENT · VERCEL fra1</text>
+    <text x="18" y="48" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">/no-llm UI  +  no-llm-api.vercel.app</text>
+    <text x="18" y="68" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">23/26 Eval (88.5%) · 7.5 ms local / 9 ms live · No Telegram</text>
+  </g>
+</svg>
